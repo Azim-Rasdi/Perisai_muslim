@@ -16,6 +16,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowAlarmManager
 
 val ASET = File("src/main/assets")
 fun kandunganUjian() = Kandungan.baca(File(ASET, "doa.json").readText())
@@ -107,10 +108,12 @@ class LogikTest {
 
     @Test fun `peringatan disusun semula selepas telefon dihidupkan`() {
         val am = shadowOf(konteks.getSystemService(Context.ALARM_SERVICE) as AlarmManager)
+        ShadowAlarmManager.setCanScheduleExactAlarms(true)
         PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
         assertEquals(0, am.scheduledAlarms.size)
         buatSimpanan(konteks).tetapkanPeringatan(Waktu.PAGI, Tetap(true, 390))
         PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
         assertEquals(1, am.scheduledAlarms.size)
+        assertEquals("mesti tepat pada masanya", 0L, am.scheduledAlarms.single().windowLengthMs)
     }
 }

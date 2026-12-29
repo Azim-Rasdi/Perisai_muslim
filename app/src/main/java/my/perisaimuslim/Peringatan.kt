@@ -43,7 +43,11 @@ object Peringatan {
                 Intent(k, PenerimaPeringatan::class.java).putExtra(KUNCI, w.kunci),
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
             am.cancel(pi)
-            if (t.hidup) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, masaSeterusnya(Calendar.getInstance(), t.minit), pi)
+            if (!t.hidup) continue
+            val masa = masaSeterusnya(Calendar.getInstance(), t.minit)
+            // Penggera tidak tepat boleh lewat berjam-jam, jadi guna yang tepat jika dibenarkan.
+            if (Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms()) am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, masa, pi)
+            else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, masa, pi)
         }
     }
 

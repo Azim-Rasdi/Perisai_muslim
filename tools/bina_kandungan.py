@@ -21,7 +21,8 @@ EJAAN_MAKSUD = [
     (160, "daln letakkan", "dan letakkan"), (164, "ampunlah", "ampunilah"),
     (165, "meberi", "memberi"), (165, "yang perhi dahulu", "yang pergi dahulu"),
     (166, "keburukkannya", "keburukannya"), (199, "Seisapa", "Sesiapa"),
-    (229, "makan pohonlah", "maka pohonlah"), (239, "ketikat", "ketika"), (255, "merekat yang", "mereka yang"),
+    (229, "makan pohonlah", "maka pohonlah"), (238, "Baginda melakukannya selepas solat subuh)", "Baginda (melakukannya selepas solat subuh)"),
+    (239, "ketikat", "ketika"), (255, "merekat yang", "mereka yang"),
     (264, "sebail-baik", "sebaik-baik"), (266, "menghitun", "menghitung"),
     (267, "makan tahanlah", "maka tahanlah"),
     # Kedua-dua sumber Arab menyebut sepuluh kali (عشر مرات).
