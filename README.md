@@ -20,6 +20,10 @@ gradle :app:assembleRelease
 
 Untuk menandatangani APK, letakkan `kunci.properties` (`fail`, `alias`, `laluan`) di akar projek. Fail kunci tidak disimpan di sini. Kemas kini hanya boleh dipasang di atas versi lama jika menggunakan kunci yang sama.
 
+### Bina di GitHub
+
+Setiap *push* menguji dan membina APK. Buka tab **Actions**, pilih binaan terkini, dan muat turun APK di bahagian **Artifacts** (disimpan 90 hari). Rahsia repositori `KUNCI` ialah zip yang mengandungi `perisai.jks` dan `kunci.properties`, dalam bentuk base64. Tanpanya, APK dinamakan `UJIAN-SAHAJA` dan tidak boleh mengemas kini aplikasi yang sudah dipasang.
+
 ## Sumber
 
 | Bahan | Sumber |
