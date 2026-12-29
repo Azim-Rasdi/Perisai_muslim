@@ -52,18 +52,18 @@ fun Hafazan(sesi: Sesi, s: Simpanan, p: Pemain, kembali: () -> Unit) {
 
     Halaman(kembali, s, bawah = { BarAudio(p, s) }) {
         Column(Modifier.fillMaxSize().verticalScroll(tatal).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Text(sesi.tajuk, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+            Text(sesi.tajuk, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)
             Text("Sudah hafal ${semua.count { it in s.hafal }} daripada ${semua.size}", style = Tulisan.Butang)
             val item = sesi.item.find { it.doa.id == giliran.firstOrNull() }
             if (item == null) {
-                Text("Alhamdulillah, semua doa di sini sudah dihafal.", style = Tulisan.Tajuk, color = Warna.Pain)
+                Text("Alhamdulillah, semua doa di sini sudah dihafal.", style = Tulisan.Tajuk, color = Warna.Utama)
                 Butang("Ulang kaji semua", { giliran = semua; sembunyi = false; langkah++ }, Modifier.fillMaxWidth(), Icons.Filled.Refresh)
                 Butang("Kembali", kembali, Modifier.fillMaxWidth(), penuh = false)
                 return@Column
             }
             if (sembunyi) {
                 Text("Baca dari ingatan. Maksudnya di bawah boleh membantu.",
-                    Modifier.fillMaxWidth().background(Warna.PainLembut, RoundedCornerShape(10.dp)).padding(horizontal = 16.dp, vertical = 48.dp),
+                    Modifier.fillMaxWidth().background(Warna.Lembut, RoundedCornerShape(16.dp)).padding(horizontal = 16.dp, vertical = 48.dp),
                     style = Tulisan.Butang, textAlign = TextAlign.Center)
                 Butang("Tunjukkan teks", { sembunyi = false }, Modifier.fillMaxWidth(), penuh = false)
             } else {

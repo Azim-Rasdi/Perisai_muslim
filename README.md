@@ -6,7 +6,9 @@ Aplikasi Android dalam Bahasa Malaysia untuk membaca, mendengar dan menghafal do
 - Zikir Pagi, Zikir Petang, Sebelum Tidur, Semua Doa (dengan carian), Doa Kegemaran, Sambung Bacaan
 - Butang A− dan A+ sentiasa kelihatan semasa membaca
 - Pembilang zikir, Latih Hafazan dan peringatan harian
-- Tanpa internet, iklan atau akaun
+- Mod cerah dan mod gelap
+- Semakan versi baharu sekali sehari, dengan pautan muat turun
+- Membaca dan mendengar tanpa internet; tiada iklan atau akaun
 
 ## Bina
 
@@ -23,6 +25,15 @@ Untuk menandatangani APK, letakkan `kunci.properties` (`fail`, `alias`, `laluan`
 ### Bina di GitHub
 
 Setiap *push* menguji dan membina APK. Buka tab **Actions**, pilih binaan terkini, dan muat turun APK di bahagian **Artifacts** (disimpan 90 hari). Rahsia repositori `KUNCI` ialah zip yang mengandungi `perisai.jks` dan `kunci.properties`, dalam bentuk base64. Tanpanya, APK dinamakan `UJIAN-SAHAJA` dan tidak boleh mengemas kini aplikasi yang sudah dipasang.
+
+### Terbitkan versi baharu
+
+Aplikasi menyemak keluaran (*release*) terkini di repositori ini (`REPO` dalam `Kemaskini.kt`). Repositori mesti awam supaya telefon boleh menyemak tanpa akaun.
+
+1. Naikkan `versionCode` dan `versionName` dalam `app/build.gradle.kts`, kemudian muat turun APK bertandatangan daripada **Actions**.
+2. Buat *release* baharu dengan tag `v` dan nombor versi, contohnya `v1.3`, dan lampirkan APK.
+
+Jangan sekali-kali lampirkan fail kunci atau letakkannya di dalam repositori.
 
 ## Sumber
 

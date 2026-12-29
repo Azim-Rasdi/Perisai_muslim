@@ -3,16 +3,23 @@ package my.perisaimuslim
 import android.app.AlarmManager
 import android.content.Context
 import android.content.Intent
+import android.os.Looper
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.core.view.WindowCompat
 import androidx.test.core.app.ApplicationProvider
 import java.io.File
 import java.util.Calendar
 import java.util.GregorianCalendar
+import kotlinx.coroutines.runBlocking
+import my.perisaimuslim.ui.Palet
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
@@ -94,6 +101,26 @@ class LogikTest {
         s.lupaTempat("pagi"); assertNull(simpanan().tempat)
     }
 
+    @Test fun `mod paparan mengikut telefon pada asalnya dan pilihan diingati`() {
+        assertEquals(ModPaparan.TELEFON, simpanan().mod)
+        simpanan().tetapkanMod(ModPaparan.GELAP)
+        assertEquals(ModPaparan.GELAP, simpanan().mod)
+    }
+
+    @Test fun `kontras tulisan sekurang-kurangnya 7 dalam mod cerah dan gelap`() {
+        for (p in listOf(Palet.Cerah, Palet.Gelap)) mapOf(
+            "isi" to (p.Dakwat to p.Latar), "pudar" to (p.Pudar to p.Latar), "ralat" to (p.Ralat to p.Latar),
+            "tajuk" to (p.Utama to p.Latar), "butang" to (p.AtasUtama to p.Utama), "kad" to (p.Dakwat to p.Kad), "pudar pada kad" to (p.Pudar to p.Kad),
+            "panel" to (p.Dakwat to p.Lembut), "butang lembut" to (p.AtasLembut to p.Lembut),
+            "aktif" to (p.AtasAktif to p.Aktif),
+            "pagi" to (p.AtasFajar to p.Fajar), "petang" to (p.AtasSenja to p.Senja), "tidur" to (Color.White to p.Malam),
+        ).forEach { (nama, w) ->
+            val (a, b) = listOf(w.first.luminance(), w.second.luminance()).sortedDescending()
+            val k = (a + .05f) / (b + .05f)
+            assertTrue("$nama, gelap=${p.gelap}: $k", k >= 7f)
+        }
+    }
+
     // ---- Peringatan
     @Test fun `masa peringatan seterusnya`() {
         val kini = GregorianCalendar(2026, Calendar.DECEMBER, 31, 6, 30, 0)
@@ -115,5 +142,55 @@ class LogikTest {
         PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
         assertEquals(1, am.scheduledAlarms.size)
         assertEquals("mesti tepat pada masanya", 0L, am.scheduledAlarms.single().windowLengthMs)
+    }
+
+    // ---- Versi baharu
+    private fun json(tag: String, url: String = "https://github.com/${Kemaskini.REPO}/releases/download/$tag/PerisaiMuslim.apk") =
+        """{"tag_name":"$tag","assets":[{"browser_download_url":"https://github.com/${Kemaskini.REPO}/releases/download/$tag/nota.txt"},{"browser_download_url":"$url"}]}"""
+
+    @Test fun `banding nombor versi`() {
+        for ((a, b) in listOf("1.10" to "1.9", "2.0" to "1.9", "1.2.1" to "1.2")) {
+            assertTrue(Kemaskini.lebihBaharu(a, b)); assertFalse(Kemaskini.lebihBaharu(b, a))
+        }
+        assertFalse(Kemaskini.lebihBaharu("1.2", "1.2")); assertFalse(Kemaskini.lebihBaharu("1.2.0", "1.2"))
+    }
+
+    @Test fun `semak sekali sehari, ingat hasil, dan hilang selepas dikemas kini`() = runBlocking {
+        var kali = 0
+        fun buat(versi: String) = Kemaskini(prefs, versi, { hari }) { kali++; json("v1.3") }
+        val a = buat("1.2"); assertNull(a.baharu)
+        a.semakHarian(); a.semakHarian()
+        assertEquals(1, kali); assertEquals("1.3", a.baharu!!.versi); assertTrue(a.baharu!!.pautan.endsWith(".apk"))
+        buat("1.2").let { it.semakHarian(); assertEquals(1, kali); assertEquals("1.3", it.baharu!!.versi) }
+        assertNull(buat("1.3").baharu)
+        hari = "2026-01-02"; a.semakHarian(); assertEquals(2, kali)
+    }
+
+    @Test fun `semakan gagal tidak mengganggu dan dicuba semula`() = runBlocking {
+        val asing = "https://contoh.com/PerisaiMuslim.apk"
+        var jawapan: () -> String = { throw java.io.IOException("tiada internet") }
+        val a = Kemaskini(prefs, "1.2", { hari }) { jawapan() }
+        for (j in listOf(jawapan, { "<html>" }, { json("terkini") }, { json("v1.3", asing) }, { """{"tag_name":"v1.3","assets":[]}""" })) {
+            jawapan = j; a.semakHarian()
+            assertEquals(Semakan.GAGAL, a.semakan); assertNull(a.baharu)
+        }
+        jawapan = { json("v1.3") }; a.semakHarian()
+        assertEquals("1.3", a.baharu!!.versi)
+    }
+
+    // ---- Aplikasi sebenar
+    @Test fun `aplikasi dibuka dalam mod gelap dan memberitahu telefon`() {
+        buatSimpanan(konteks).tetapkanMod(ModPaparan.GELAP)
+        Robolectric.buildActivity(MainActivity::class.java).use { a ->
+            a.setup(); shadowOf(Looper.getMainLooper()).idle()
+            val w = a.get().window
+            assertFalse(WindowCompat.getInsetsController(w, w.decorView).isAppearanceLightStatusBars)
+        }
+        buatSimpanan(konteks).tetapkanMod(ModPaparan.CERAH)
+        Robolectric.buildActivity(MainActivity::class.java).use { a ->
+            a.setup(); shadowOf(Looper.getMainLooper()).idle()
+            val w = a.get().window
+            assertTrue(WindowCompat.getInsetsController(w, w.decorView).isAppearanceLightStatusBars)
+        }
     }
 }

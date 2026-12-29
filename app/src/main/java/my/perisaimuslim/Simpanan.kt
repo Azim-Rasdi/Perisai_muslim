@@ -25,6 +25,12 @@ class Simpanan(private val prefs: SharedPreferences, private val hariIni: () -> 
         prefs.edit { putInt("saiz", tahapSaiz) }
     }
 
+    // ---- Mod cerah atau gelap
+    var mod by mutableStateOf(ModPaparan.entries.find { it.name == prefs.getString("mod", null) } ?: ModPaparan.TELEFON)
+        private set
+
+    fun tetapkanMod(m: ModPaparan) { mod = m; prefs.edit { putString("mod", m.name) } }
+
     // ---- Kegemaran dan hafazan
     var kegemaran by mutableStateOf(bacaSet("kegemaran")); private set
     var hafal by mutableStateOf(bacaSet("hafal")); private set
@@ -117,6 +123,8 @@ class Simpanan(private val prefs: SharedPreferences, private val hariIni: () -> 
     }
 }
 
+enum class ModPaparan(val tajuk: String) { CERAH("Cerah"), GELAP("Gelap"), TELEFON("Ikut tetapan telefon") }
+
 /** Tetapan satu peringatan; [minit] dikira dari tengah malam. */
 data class Tetap(val hidup: Boolean, val minit: Int)
 
@@ -140,6 +148,8 @@ fun masaMelayu(minit: Int): String {
     return "${(jam + 11) % 12 + 1}:${(minit % 60).toString().padStart(2, '0')} $sebutan"
 }
 
-fun buatSimpanan(k: android.content.Context) = Simpanan(k.getSharedPreferences(Simpanan.NAMA, android.content.Context.MODE_PRIVATE)) {
-    java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).format(java.util.Date())
-}
+fun tarikhHariIni(): String = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).format(java.util.Date())
+
+fun prefs(k: android.content.Context): SharedPreferences = k.getSharedPreferences(Simpanan.NAMA, android.content.Context.MODE_PRIVATE)
+
+fun buatSimpanan(k: android.content.Context) = Simpanan(prefs(k), ::tarikhHariIni)

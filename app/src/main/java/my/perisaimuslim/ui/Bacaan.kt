@@ -27,12 +27,15 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.heading
@@ -56,8 +59,18 @@ fun Bacaan(sesi: Sesi, s: Simpanan, p: Pemain, mula: Int, kembali: () -> Unit) {
     val n = sesi.item.size
     KekalkanSkrin()
 
+    // Tamat apabila seluruh bahagian penutup kelihatan, walaupun ruang kosong di bawahnya belum ditatal.
+    val ruang = with(LocalDensity.current) { 16.dp.roundToPx() }
+    val tamat by remember(senarai) {
+        derivedStateOf {
+            val l = senarai.layoutInfo
+            val akhir = l.visibleItemsInfo.lastOrNull()
+            akhir != null && akhir.index == l.totalItemsCount - 1 && akhir.offset + akhir.size - ruang <= l.viewportEndOffset
+        }
+    }
+
     LaunchedEffect(sesi.kunci) {
-        snapshotFlow { senarai.firstVisibleItemIndex - 1 to !senarai.canScrollForward }.collect { (i, tamat) ->
+        snapshotFlow { senarai.firstVisibleItemIndex - 1 to tamat }.collect { (i, tamat) ->
             when {
                 senarai.layoutInfo.totalItemsCount == 0 -> Unit
                 tamat -> s.lupaTempat(sesi.kunci)
@@ -70,11 +83,12 @@ fun Bacaan(sesi: Sesi, s: Simpanan, p: Pemain, mula: Int, kembali: () -> Unit) {
         if (p.berturutan && i >= 0) senarai.animateScrollToItem(i + 1)
     }
 
-    Halaman(kembali, s, bawah = { BarAudio(p, s) }) {
+    val maju = { if (tamat) 1f else if (n == 0) 0f else (senarai.firstVisibleItemIndex - 1).coerceAtLeast(0) / n.toFloat() }
+    Halaman(kembali, s, maju, bawah = { BarAudio(p, s) }) {
         LazyColumn(Modifier.fillMaxSize().testTag("bacaan"), senarai, PaddingValues(bottom = 24.dp)) {
             item {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                    Text(sesi.tajuk, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+                    Text(sesi.tajuk, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)
                     when {
                         n == 0 -> Text("Belum ada doa yang disimpan. Semasa membaca, tekan butang Simpan di bawah mana-mana doa, dan doa itu akan ada di sini.", style = Tulisan.Isi)
                         n > 1 -> Butang("Dengar Semua", { p.main(sesi.item.filter { it.doa.adaAudio }.map { it.doa.id }, berturutan = true) },
@@ -88,7 +102,7 @@ fun Bacaan(sesi: Sesi, s: Simpanan, p: Pemain, mula: Int, kembali: () -> Unit) {
             if (n > 0) item {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text("Alhamdulillah, selesai", Modifier.fillMaxWidth().padding(vertical = 16.dp),
-                        style = Tulisan.Tajuk, color = Warna.Pain, textAlign = TextAlign.Center)
+                        style = Tulisan.Tajuk, color = Warna.Utama, textAlign = TextAlign.Center)
                     Butang("Kembali", kembali, Modifier.fillMaxWidth())
                     Butang("Baca semula dari mula", {
                         s.kosongkanKiraan(sesi.kunci, sesi.item.map { it.doa.id })
@@ -104,16 +118,16 @@ fun Bacaan(sesi: Sesi, s: Simpanan, p: Pemain, mula: Int, kembali: () -> Unit) {
 private fun KadDoa(sesi: Sesi, i: Int, item: Item, s: Simpanan, p: Pemain) {
     val doa = item.doa
     val main = p.idSemasa == doa.id
-    Column(Modifier.fillMaxWidth().padding(bottom = 20.dp)) {
-        Row(Modifier.fillMaxWidth().background(if (main) Warna.Fajar else Warna.Pain).padding(horizontal = 16.dp, vertical = 10.dp)) {
-            val warna = if (main) Warna.FajarTeks else Color.White
+    Kad(Modifier.padding(start = 8.dp, end = 8.dp, bottom = 16.dp), if (main) Warna.Aktif else Warna.Garis, if (main) 3.dp else 1.dp) {
+        Row(Modifier.fillMaxWidth().background(if (main) Warna.Aktif else Warna.Lembut).padding(horizontal = 14.dp, vertical = 10.dp)) {
+            val warna = if (main) Warna.AtasAktif else Warna.AtasLembut
             Text("Doa ${i + 1} daripada ${sesi.item.size}", Modifier.weight(1f).semantics { heading() }, style = Tulisan.Butang, color = warna)
             if (doa.kali > 1) Text("${doa.kali} kali", style = Tulisan.Butang, color = warna)
         }
-        Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Column(Modifier.padding(horizontal = 14.dp, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             TeksArab(item.lafaz.arab, s.skala)
             Text(item.lafaz.maksud, style = Tulisan.maksud(s.skala))
-            Text("Sumber: ${doa.rujukan}", style = Tulisan.rujukan(s.skala))
+            Text("Sumber: ${doa.rujukan}", style = Tulisan.rujukan(s.skala), color = Warna.Pudar)
             NotaRakaman(item)
             if (doa.kali > 1) Pembilang(sesi.kunci, item, s)
             DuaButang { m ->
@@ -141,9 +155,9 @@ private fun Pembilang(kunci: String, item: Item, s: Simpanan) {
             if (cukup || sesudah != sebelum) getar(konteks)
         },
         enabled = !selesai, modifier = Modifier.fillMaxWidth().heightIn(min = 108.dp).testTag("kira-${item.doa.id}"),
-        shape = RoundedCornerShape(16.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = Warna.Fajar, contentColor = Warna.FajarTeks,
-            disabledContainerColor = Warna.PainLembut, disabledContentColor = Warna.Pain),
+        shape = RoundedCornerShape(12.dp),
+        colors = ButtonDefaults.buttonColors(containerColor = Warna.Aktif, contentColor = Warna.AtasAktif,
+            disabledContainerColor = Warna.Lembut, disabledContentColor = Warna.Dakwat),
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             if (selesai) Text("Cukup $sasaran kali", style = Tulisan.Tajuk) else {

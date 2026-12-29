@@ -14,12 +14,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -31,15 +31,20 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import kotlinx.coroutines.launch
+import my.perisaimuslim.Kemaskini
+import my.perisaimuslim.ModPaparan
 import my.perisaimuslim.Peringatan
+import my.perisaimuslim.Semakan
 import my.perisaimuslim.Simpanan
 import my.perisaimuslim.Tetap
 import my.perisaimuslim.Waktu
 import my.perisaimuslim.masaMelayu
 
 @Composable
-fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
+fun Tetapan(s: Simpanan, km: Kemaskini, kembali: () -> Unit, tentang: () -> Unit) {
     val k = LocalContext.current
+    val skop = rememberCoroutineScope()
     var boleh by remember { mutableStateOf(Peringatan.bolehMaklum(k)) }
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { boleh = Peringatan.bolehMaklum(k) }
     val minta = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { boleh = Peringatan.bolehMaklum(k) }
@@ -54,46 +59,65 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Tajuk("Saiz tulisan")
             Text("Tekan A− atau A+ di atas. Beginilah rupa tulisan semasa membaca:", style = Tulisan.Isi)
-            TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
-            Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
-            HorizontalDivider(color = Warna.Pain)
+            Kad { Column(Modifier.padding(14.dp)) {
+                TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
+                Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
+            } }
+
+            Tajuk("Mod paparan")
+            Kad { ModPaparan.entries.forEachIndexed { i, m ->
+                if (i > 0) GarisBaris()
+                BarisPilihan(m.tajuk, s.mod == m) { s.tetapkanMod(m) }
+            } }
 
             Tajuk("Kelajuan rakaman")
-            Pilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
-            Pilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
-            HorizontalDivider(color = Warna.Pain)
+            Kad {
+                BarisPilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
+                GarisBaris()
+                BarisPilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
+            }
 
             Tajuk("Peringatan harian")
             if (!boleh && s.peringatan.values.any { it.hidup }) {
-                Text("Telefon ini belum membenarkan peringatan. Tekan butang di bawah, kemudian hidupkan pemberitahuan untuk Perisai Muslim.", style = Tulisan.Isi, color = Warna.Senja)
+                Text("Telefon ini belum membenarkan peringatan. Tekan butang di bawah, kemudian hidupkan pemberitahuan untuk Perisai Muslim.", style = Tulisan.Isi, color = Warna.Ralat)
                 Butang("Buka tetapan telefon", {
                     k.startActivity(if (Build.VERSION.SDK_INT >= 26)
                         Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, k.packageName)
                     else Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:${k.packageName}")))
                 }, Modifier.fillMaxWidth())
             }
-            for (w in Waktu.entries) {
+            Kad { for (w in Waktu.entries) {
+                if (w != Waktu.entries.first()) GarisBaris()
                 val t = s.peringatan.getValue(w)
-                Pilihan(if (t.hidup) "${w.tajuk}: hidup" else "${w.tajuk}: mati", t.hidup) { ubah(w, t.copy(hidup = !t.hidup)) }
-                if (t.hidup) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BarisSuis(w.tajuk, t.hidup) { ubah(w, t.copy(hidup = it)) }
+                if (t.hidup) Row(Modifier.padding(start = 14.dp, end = 14.dp, bottom = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     val geser = { d: Int -> ubah(w, t.copy(minit = (t.minit + d + 1440) % 1440)) }
-                    Butang("−", { geser(-15) }, Modifier.semantics { contentDescription = "Awalkan 15 minit" })
+                    Butang("−", { geser(-15) }, Modifier.semantics { contentDescription = "Awalkan 15 minit" }, penuh = false)
                     Text(masaMelayu(t.minit), Modifier.weight(1f), style = Tulisan.Butang, textAlign = TextAlign.Center)
-                    Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" })
+                    Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" }, penuh = false)
                 }
+            } }
+
+            Tajuk("Versi")
+            km.baharu?.let { KadVersiBaharu(it) }
+            Kad {
+                IsiBaris("Versi ${km.versi}", Modifier, nota = when {
+                    km.semakan == Semakan.SEDANG -> "Sedang menyemak…"
+                    km.semakan == Semakan.GAGAL -> "Tidak dapat menyemak sekarang. Pastikan internet dihidupkan, kemudian cuba lagi."
+                    km.semakan == Semakan.TERKINI && km.baharu == null -> "Ini versi terkini."
+                    else -> null
+                }) {}
+                GarisBaris()
+                BarisPergi("Semak versi baharu", { skop.launch { km.semak() } })
+                GarisBaris()
+                BarisPergi("Tentang aplikasi ini", tentang)
             }
-            HorizontalDivider(color = Warna.Pain)
-            Butang("Tentang aplikasi ini", tentang, Modifier.fillMaxWidth(), penuh = false)
         }
     }
 }
 
 @Composable
-private fun Pilihan(teks: String, dipilih: Boolean, tekan: () -> Unit) =
-    Butang(if (dipilih) "✓  $teks" else teks, tekan, Modifier.fillMaxWidth(), penuh = dipilih)
-
-@Composable
-private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)
 
 @Composable
 fun Tentang(s: Simpanan, kembali: () -> Unit) = Halaman(kembali, s) {
@@ -106,7 +130,7 @@ fun Tentang(s: Simpanan, kembali: () -> Unit) = Halaman(kembali, s) {
             "Beberapa kesalahan taip dalam teks digital terjemahan telah dibetulkan. Bilangan bagi zikir \"La ilaha illallah wahdahu la syarika lah\" pada waktu pagi dan petang ditulis sepuluh kali, mengikut teks Arab.",
             "Dalam Zikir Petang, enam doa menggunakan lafaz petang seperti nota buku asal. Maksudnya disesuaikan daripada terjemahan lafaz pagi.",
             "Teks Al-Quran telah disemak dengan teks Tanzil. Tulisan Arab: Scheherazade New. Tulisan Melayu: Andika.",
-            "Aplikasi ini tidak menggunakan internet dan tidak mengumpul sebarang maklumat.",
+            "Membaca dan mendengar tidak memerlukan internet. Sekali sehari, jika ada internet, aplikasi ini menyemak versi baharu di GitHub. Kegemaran dan kemajuan disimpan dalam telefon ini dan tidak dihantar.",
         )) Text(p, style = Tulisan.maksud(s.skala))
     }
 }

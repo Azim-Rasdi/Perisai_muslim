@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="hijau">#0A4D43</color>
+    <color name="nila">#4434D4</color>
+    <color name="latar">#FFFFFF</color>
     <style name="Tema" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@android:color/white</item>
-        <item name="android:colorPrimary">@color/hijau</item>
+        <item name="android:windowBackground">@color/latar</item>
+        <item name="android:colorPrimary">@color/nila</item>
     </style>
 </resources>
