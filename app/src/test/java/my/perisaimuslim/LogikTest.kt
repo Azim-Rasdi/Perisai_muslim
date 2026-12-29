@@ -11,6 +11,7 @@ import androidx.test.core.app.ApplicationProvider
 import java.io.File
 import java.util.Calendar
 import java.util.GregorianCalendar
+import kotlinx.coroutines.runBlocking
 import my.perisaimuslim.ui.Palet
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -141,6 +142,40 @@ class LogikTest {
         PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
         assertEquals(1, am.scheduledAlarms.size)
         assertEquals("mesti tepat pada masanya", 0L, am.scheduledAlarms.single().windowLengthMs)
+    }
+
+    // ---- Versi baharu
+    private fun json(tag: String, url: String = "https://github.com/${Kemaskini.REPO}/releases/download/$tag/PerisaiMuslim.apk") =
+        """{"tag_name":"$tag","assets":[{"browser_download_url":"https://github.com/${Kemaskini.REPO}/releases/download/$tag/nota.txt"},{"browser_download_url":"$url"}]}"""
+
+    @Test fun `banding nombor versi`() {
+        for ((a, b) in listOf("1.10" to "1.9", "2.0" to "1.9", "1.2.1" to "1.2")) {
+            assertTrue(Kemaskini.lebihBaharu(a, b)); assertFalse(Kemaskini.lebihBaharu(b, a))
+        }
+        assertFalse(Kemaskini.lebihBaharu("1.2", "1.2")); assertFalse(Kemaskini.lebihBaharu("1.2.0", "1.2"))
+    }
+
+    @Test fun `semak sekali sehari, ingat hasil, dan hilang selepas dikemas kini`() = runBlocking {
+        var kali = 0
+        fun buat(versi: String) = Kemaskini(prefs, versi, { hari }) { kali++; json("v1.3") }
+        val a = buat("1.2"); assertNull(a.baharu)
+        a.semakHarian(); a.semakHarian()
+        assertEquals(1, kali); assertEquals("1.3", a.baharu!!.versi); assertTrue(a.baharu!!.pautan.endsWith(".apk"))
+        buat("1.2").let { it.semakHarian(); assertEquals(1, kali); assertEquals("1.3", it.baharu!!.versi) }
+        assertNull(buat("1.3").baharu)
+        hari = "2026-01-02"; a.semakHarian(); assertEquals(2, kali)
+    }
+
+    @Test fun `semakan gagal tidak mengganggu dan dicuba semula`() = runBlocking {
+        val asing = "https://contoh.com/PerisaiMuslim.apk"
+        var jawapan: () -> String = { throw java.io.IOException("tiada internet") }
+        val a = Kemaskini(prefs, "1.2", { hari }) { jawapan() }
+        for (j in listOf(jawapan, { "<html>" }, { json("terkini") }, { json("v1.3", asing) }, { """{"tag_name":"v1.3","assets":[]}""" })) {
+            jawapan = j; a.semakHarian()
+            assertEquals(Semakan.GAGAL, a.semakan); assertNull(a.baharu)
+        }
+        jawapan = { json("v1.3") }; a.semakHarian()
+        assertEquals("1.3", a.baharu!!.versi)
     }
 
     // ---- Aplikasi sebenar

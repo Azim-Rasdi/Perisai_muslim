@@ -42,10 +42,13 @@ class SkrinTest {
     private val konteks = ApplicationProvider.getApplicationContext<Context>()
     private val s = buatSimpanan(konteks)
 
+    private var jawapan: () -> String = { throw java.io.IOException() }
+    private val km = Kemaskini(prefs(konteks), "1.2", konteks = kotlin.coroutines.EmptyCoroutineContext) { jawapan() }
+
     private fun mula(tulisanTelefon: Float = 1f) = r.setContent {
         val d = LocalDensity.current
         CompositionLocalProvider(LocalDensity provides Density(d.density, tulisanTelefon)) {
-            Aplikasi(kandunganUjian(), s, Pemain(konteks) { s.perlahan })
+            Aplikasi(kandunganUjian(), s, Pemain(konteks) { s.perlahan }, km)
         }
     }
     private fun tekan(teks: String) = r.onNodeWithText(teks).performScrollTo().performClick()
@@ -136,6 +139,19 @@ class SkrinTest {
     @Test @Config(qualifiers = "w360dp-h740dp-night-xhdpi")
     fun `ikut telefon yang dalam mod gelap`() {
         mula(); r.onNodeWithText("Mod gelap").assertIsOn()
+    }
+
+    @Test fun `semak versi dan muat turun`() {
+        mula(); r.onNodeWithText("Versi 1.2").assertExists(); tekan("Tetapan")
+        tekan("Semak versi baharu"); r.onNodeWithText("Tidak dapat menyemak", substring = true).assertExists(); gambar("versi-gagal")
+        fun v(n: String) = """{"tag_name":"v$n","assets":[{"browser_download_url":"https://github.com/${Kemaskini.REPO}/releases/download/v$n/P.apk"}]}"""
+        jawapan = { v("1.2") }; tekan("Semak versi baharu"); r.onNodeWithText("Ini versi terkini.").assertExists()
+        r.onNodeWithText("Muat turun").assertDoesNotExist()
+        jawapan = { v("1.3") }; tekan("Semak versi baharu"); r.onNodeWithText("Ada versi baharu: 1.3").assertExists()
+        r.onNodeWithText("Kembali").performClick(); gambar("versi-baharu")
+        tekan("Muat turun")
+        val i = org.robolectric.Shadows.shadowOf(konteks as android.app.Application).nextStartedActivity
+        assertEquals("https://github.com/${Kemaskini.REPO}/releases/download/v1.3/P.apk", i.dataString)
     }
 
     @Test fun `tetapan peringatan`() {

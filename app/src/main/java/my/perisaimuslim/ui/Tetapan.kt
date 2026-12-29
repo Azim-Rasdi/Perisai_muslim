@@ -19,6 +19,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -30,16 +31,20 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import kotlinx.coroutines.launch
+import my.perisaimuslim.Kemaskini
 import my.perisaimuslim.ModPaparan
 import my.perisaimuslim.Peringatan
+import my.perisaimuslim.Semakan
 import my.perisaimuslim.Simpanan
 import my.perisaimuslim.Tetap
 import my.perisaimuslim.Waktu
 import my.perisaimuslim.masaMelayu
 
 @Composable
-fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
+fun Tetapan(s: Simpanan, km: Kemaskini, kembali: () -> Unit, tentang: () -> Unit) {
     val k = LocalContext.current
+    val skop = rememberCoroutineScope()
     var boleh by remember { mutableStateOf(Peringatan.bolehMaklum(k)) }
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { boleh = Peringatan.bolehMaklum(k) }
     val minta = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { boleh = Peringatan.bolehMaklum(k) }
@@ -92,7 +97,21 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
                     Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" }, penuh = false)
                 }
             } }
-            Kad { BarisPergi("Tentang aplikasi ini", tentang) }
+
+            Tajuk("Versi")
+            km.baharu?.let { KadVersiBaharu(it) }
+            Kad {
+                IsiBaris("Versi ${km.versi}", Modifier, nota = when {
+                    km.semakan == Semakan.SEDANG -> "Sedang menyemak…"
+                    km.semakan == Semakan.GAGAL -> "Tidak dapat menyemak sekarang. Pastikan internet dihidupkan, kemudian cuba lagi."
+                    km.semakan == Semakan.TERKINI && km.baharu == null -> "Ini versi terkini."
+                    else -> null
+                }) {}
+                GarisBaris()
+                BarisPergi("Semak versi baharu", { skop.launch { km.semak() } })
+                GarisBaris()
+                BarisPergi("Tentang aplikasi ini", tentang)
+            }
         }
     }
 }
@@ -111,7 +130,7 @@ fun Tentang(s: Simpanan, kembali: () -> Unit) = Halaman(kembali, s) {
             "Beberapa kesalahan taip dalam teks digital terjemahan telah dibetulkan. Bilangan bagi zikir \"La ilaha illallah wahdahu la syarika lah\" pada waktu pagi dan petang ditulis sepuluh kali, mengikut teks Arab.",
             "Dalam Zikir Petang, enam doa menggunakan lafaz petang seperti nota buku asal. Maksudnya disesuaikan daripada terjemahan lafaz pagi.",
             "Teks Al-Quran telah disemak dengan teks Tanzil. Tulisan Arab: Scheherazade New. Tulisan Melayu: Andika.",
-            "Aplikasi ini tidak menggunakan internet dan tidak mengumpul sebarang maklumat.",
+            "Membaca dan mendengar tidak memerlukan internet. Sekali sehari, jika ada internet, aplikasi ini menyemak versi baharu di GitHub. Kegemaran dan kemajuan disimpan dalam telefon ini dan tidak dihantar.",
         )) Text(p, style = Tulisan.maksud(s.skala))
     }
 }

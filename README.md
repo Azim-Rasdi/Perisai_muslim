@@ -7,7 +7,8 @@ Aplikasi Android dalam Bahasa Malaysia untuk membaca, mendengar dan menghafal do
 - Butang A− dan A+ sentiasa kelihatan semasa membaca
 - Pembilang zikir, Latih Hafazan dan peringatan harian
 - Mod cerah dan mod gelap
-- Tanpa internet, iklan atau akaun
+- Semakan versi baharu sekali sehari, dengan pautan muat turun
+- Membaca dan mendengar tanpa internet; tiada iklan atau akaun
 
 ## Bina
 
@@ -24,6 +25,15 @@ Untuk menandatangani APK, letakkan `kunci.properties` (`fail`, `alias`, `laluan`
 ### Bina di GitHub
 
 Setiap *push* menguji dan membina APK. Buka tab **Actions**, pilih binaan terkini, dan muat turun APK di bahagian **Artifacts** (disimpan 90 hari). Rahsia repositori `KUNCI` ialah zip yang mengandungi `perisai.jks` dan `kunci.properties`, dalam bentuk base64. Tanpanya, APK dinamakan `UJIAN-SAHAJA` dan tidak boleh mengemas kini aplikasi yang sudah dipasang.
+
+### Terbitkan versi baharu
+
+Aplikasi menyemak keluaran (*release*) terkini di repositori awam `Azim-Rasdi/perisai-muslim-muat-turun` (`REPO` dalam `Kemaskini.kt`).
+
+1. Naikkan `versionCode` dan `versionName` dalam `app/build.gradle.kts`, kemudian muat turun APK bertandatangan daripada **Actions**.
+2. Di repositori awam itu, buat *release* baharu dengan tag `v` dan nombor versi, contohnya `v1.3`, dan lampirkan APK.
+
+Jangan sekali-kali letakkan fail kunci di repositori awam.
 
 ## Sumber
 

@@ -148,6 +148,8 @@ fun masaMelayu(minit: Int): String {
     return "${(jam + 11) % 12 + 1}:${(minit % 60).toString().padStart(2, '0')} $sebutan"
 }
 
-fun buatSimpanan(k: android.content.Context) = Simpanan(k.getSharedPreferences(Simpanan.NAMA, android.content.Context.MODE_PRIVATE)) {
-    java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).format(java.util.Date())
-}
+fun tarikhHariIni(): String = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).format(java.util.Date())
+
+fun prefs(k: android.content.Context): SharedPreferences = k.getSharedPreferences(Simpanan.NAMA, android.content.Context.MODE_PRIVATE)
+
+fun buatSimpanan(k: android.content.Context) = Simpanan(prefs(k), ::tarikhHariIni)

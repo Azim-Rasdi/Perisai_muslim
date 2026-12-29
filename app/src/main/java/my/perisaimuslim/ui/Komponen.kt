@@ -41,13 +41,17 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -59,6 +63,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import my.perisaimuslim.Item
+import my.perisaimuslim.Keluaran
 import my.perisaimuslim.Pemain
 import my.perisaimuslim.Simpanan
 
@@ -219,3 +224,18 @@ fun BarisPilihan(teks: String, dipilih: Boolean, pilih: () -> Unit) =
 
 @Composable
 fun GarisBaris() = HorizontalDivider(color = Warna.Garis)
+
+/** Muncul hanya apabila ada versi yang lebih baharu. Pelayar telefon yang memuat turun; aplikasi tidak memasang apa-apa sendiri. */
+@Composable
+fun KadVersiBaharu(k: Keluaran) {
+    val pautan = LocalUriHandler.current
+    var gagal by remember { mutableStateOf(false) }
+    Kad(sempadan = Warna.Aktif, tebal = 3.dp) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Text("Ada versi baharu: ${k.versi}", style = Tulisan.Butang)
+            Text("Tekan Muat turun. Apabila siap, buka fail itu dan tekan Kemas kini. Doa kegemaran dan kemajuan tidak hilang.", style = Tulisan.Isi)
+            Butang("Muat turun", { gagal = runCatching { pautan.openUri(k.pautan) }.isFailure }, Modifier.fillMaxWidth())
+            if (gagal) Text("Pautan tidak dapat dibuka. Telefon ini tiada pelayar internet.", style = Tulisan.Isi, color = Warna.Ralat)
+        }
+    }
+}

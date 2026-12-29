@@ -48,16 +48,18 @@ import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import my.perisaimuslim.Kandungan
+import my.perisaimuslim.Kemaskini
 import my.perisaimuslim.ModPaparan
 import my.perisaimuslim.Pemain
 import my.perisaimuslim.Simpanan
 
 /** Halaman disimpan sebagai teks supaya kekal apabila telefon menutup aplikasi: "baca/pagi/3", "hafaz/bab-1". */
 @Composable
-fun Aplikasi(k: Kandungan, s: Simpanan, p: Pemain, bukaan: String? = null, sudahBuka: () -> Unit = {}) = TemaPerisai(s.mod.gelap()) {
+fun Aplikasi(k: Kandungan, s: Simpanan, p: Pemain, km: Kemaskini, bukaan: String? = null, sudahBuka: () -> Unit = {}) = TemaPerisai(s.mod.gelap()) {
     var timbunan by rememberSaveable { mutableStateOf(listOf("utama")) }
     val pemegang = rememberSaveableStateHolder()
     val pergi = { h: String -> p.henti(); timbunan = timbunan + h }
@@ -80,21 +82,22 @@ fun Aplikasi(k: Kandungan, s: Simpanan, p: Pemain, bukaan: String? = null, sudah
             bah[0] == "hafaz" && sesi != null -> Hafazan(sesi, s, p, kembali)
             bah[0] == "semua" -> Senarai(k, null, { pergi("baca/$it/0") }, kembali)
             bah[0] == "hafazan" -> Senarai(k, s, { pergi("hafaz/$it") }, kembali)
-            bah[0] == "tetapan" -> Tetapan(s, kembali) { pergi("tentang") }
+            bah[0] == "tetapan" -> Tetapan(s, km, kembali) { pergi("tentang") }
             bah[0] == "tentang" -> Tentang(s, kembali)
-            else -> Utama(k, s, pergi)
+            else -> Utama(k, s, km, pergi)
         }
     }
 }
 
 @Composable
-private fun Utama(k: Kandungan, s: Simpanan, pergi: (String) -> Unit) {
+private fun Utama(k: Kandungan, s: Simpanan, km: Kemaskini, pergi: (String) -> Unit) {
     Column(
         Modifier.fillMaxSize().background(Warna.Latar).verticalScroll(rememberScrollState()).jalinanWarna(Warna)
             .safeDrawingPadding().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Text("Perisai Muslim", Modifier.padding(top = 20.dp, bottom = 24.dp), style = Tulisan.Tajuk.copy(fontSize = 34.sp, lineHeight = 42.sp))
+        km.baharu?.let { KadVersiBaharu(it) }
         s.tempat?.let { t ->
             k.sesi(t.kunci, s.kegemaran)?.takeIf { t.indeks < it.item.size }?.let { sesi ->
                 Kad { BarisPergi("Sambung bacaan", { pergi("baca/${t.kunci}/${t.indeks}") }, Icons.Filled.PlayArrow, "${sesi.tajuk}, doa ${t.indeks + 1}") }
@@ -115,6 +118,7 @@ private fun Utama(k: Kandungan, s: Simpanan, pergi: (String) -> Unit) {
             GarisBaris()
             BarisPergi("Tetapan", { pergi("tetapan") }, Icons.Filled.Settings)
         }
+        Text("Versi ${km.versi}", Modifier.fillMaxWidth().padding(vertical = 8.dp), style = Tulisan.Isi, color = Warna.Pudar, textAlign = TextAlign.Center)
     }
 }
 

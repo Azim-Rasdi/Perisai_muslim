@@ -15,6 +15,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.toArgb
 import androidx.core.graphics.drawable.toDrawable
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import my.perisaimuslim.ui.Aplikasi
 import my.perisaimuslim.ui.Palet
 import my.perisaimuslim.ui.gelap
@@ -35,9 +37,11 @@ class MainActivity : ComponentActivity() {
             val gelap = simpanan.mod.gelap()
             LaunchedEffect(gelap) { warnakanBar(gelap) }
             LaunchedEffect(simpanan.mod) { beritahuTelefon(simpanan.mod) }
-            Aplikasi(kandungan, simpanan, pemain, bukaan) { bukaan = null }
+            Aplikasi(kandungan, simpanan, pemain, kemaskini, bukaan) { bukaan = null }
         }
     }
+
+    private val kemaskini by lazy { Kemaskini(prefs(this)) }
 
     /** Ikon jam dan bateri mesti kelihatan pada latar cerah dan gelap. */
     private fun warnakanBar(gelap: Boolean) {
@@ -62,7 +66,7 @@ class MainActivity : ComponentActivity() {
         bukaan = intent.getStringExtra(Peringatan.KUNCI)
     }
 
-    override fun onStart() { super.onStart(); simpanan.segarkanHari() }
+    override fun onStart() { super.onStart(); simpanan.segarkanHari(); lifecycleScope.launch { kemaskini.semakHarian() } }
 
     override fun onStop() { pemain.henti(); super.onStop() }
 }
