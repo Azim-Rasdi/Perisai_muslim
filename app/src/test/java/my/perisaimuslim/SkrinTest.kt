@@ -5,12 +5,14 @@ import android.graphics.Bitmap
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.ViewRootForTest
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertHeightIsAtLeast
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -156,6 +158,7 @@ class SkrinTest {
 
     @Test fun `tetapan peringatan`() {
         mula(); tekan("Tetapan"); gambar("tetapan")
+        r.onAllNodesWithText("Padam").assertCountEquals(3); r.onNodeWithText("Mati").assertDoesNotExist()
         tekan("Zikir Pagi")
         r.onNodeWithContentDescription("Lewatkan 15 minit").performScrollTo().performClick()
         r.onNodeWithText("6:45 pagi").assertExists(); gambar("tetapan-peringatan")

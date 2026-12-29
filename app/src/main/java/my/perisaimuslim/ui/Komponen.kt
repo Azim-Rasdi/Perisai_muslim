@@ -209,7 +209,7 @@ fun BarisPergi(teks: String, tekan: () -> Unit, ikon: ImageVector? = null, nota:
 /** Baris hidup/mati. */
 @Composable
 fun BarisSuis(teks: String, hidup: Boolean, ikon: ImageVector? = null, tukar: (Boolean) -> Unit) =
-    IsiBaris(teks, Modifier.toggleable(hidup, role = Role.Switch, onValueChange = tukar), ikon, if (hidup) "Hidup" else "Mati") {
+    IsiBaris(teks, Modifier.toggleable(hidup, role = Role.Switch, onValueChange = tukar), ikon, if (hidup) "Hidup" else "Padam") {
         Switch(hidup, null, colors = SwitchDefaults.colors(
             checkedThumbColor = Warna.AtasUtama, checkedTrackColor = Warna.Utama,
             uncheckedThumbColor = Warna.Pudar, uncheckedTrackColor = Warna.Latar, uncheckedBorderColor = Warna.Pudar))
