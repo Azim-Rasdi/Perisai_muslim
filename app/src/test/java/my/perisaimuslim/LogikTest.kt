@@ -1,0 +1,116 @@
+package my.perisaimuslim
+
+import android.app.AlarmManager
+import android.content.Context
+import android.content.Intent
+import androidx.test.core.app.ApplicationProvider
+import java.io.File
+import java.util.Calendar
+import java.util.GregorianCalendar
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+
+val ASET = File("src/main/assets")
+fun kandunganUjian() = Kandungan.baca(File(ASET, "doa.json").readText())
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35])
+class LogikTest {
+    private val k = kandunganUjian()
+    private val konteks = ApplicationProvider.getApplicationContext<Context>()
+    private val prefs = konteks.getSharedPreferences("uji", 0)
+    private var hari = "2026-01-01"
+    private fun simpanan() = Simpanan(prefs) { hari }
+
+    // ---- Kandungan
+    @Test fun `semua 132 bab dan 267 doa lengkap`() {
+        assertEquals((1..132).toList(), k.bab.map { it.id })
+        assertEquals((1..267).toList(), k.bab.flatMap { it.doa })
+        for (d in k.doa.values) for (l in listOfNotNull(d.lafaz, d.lafazPetang)) {
+            assertTrue("${d.id}", l.arab.isNotBlank() && l.maksud.isNotBlank() && d.rujukan.isNotBlank())
+            assertFalse("${d.id}", Regex("\\(\\(|\\)\\)|\u0640|\\*").containsMatchIn(l.arab))
+            assertFalse("${d.id}", Regex("salla All|RadiAllah").containsMatchIn(l.maksud + d.rujukan))
+        }
+    }
+
+    @Test fun `hanya doa 153 tiada rakaman`() {
+        for (d in k.doa.values) assertEquals("${d.id}", d.id != 153, File(ASET, "audio/${d.id}.mp3").exists() && d.adaAudio)
+    }
+
+    @Test fun `bilangan zikir betul`() {
+        val kali = mapOf(76 to 3, 83 to 7, 91 to 100, 92 to 10, 93 to 100, 104 to 3, 148 to 7, 106 to 100)
+        for ((id, n) in kali) assertEquals("$id", n, k.doa.getValue(id).kali)
+        assertTrue(k.doa.getValue(92).lafaz.maksud.contains("Sepuluh kali"))
+        assertEquals(Triple("Alhamdulillah", 0, 33), peringkatSemasa(k.doa.getValue(106).peringkat, 33))
+        assertEquals(Triple("Allahu Akbar", 34, 34), peringkatSemasa(k.doa.getValue(106).peringkat, 100))
+    }
+
+    @Test fun `zikir pagi dan petang menggunakan lafaz yang sesuai`() {
+        val pagi = k.sesi("pagi")!!.item; val petang = k.sesi("petang")!!.item
+        assertEquals((75..98) - 97, pagi.map { it.doa.id })
+        assertEquals((75..98) - listOf(93, 94, 95), petang.map { it.doa.id })
+        assertEquals(listOf(77, 78, 80, 81, 89, 90), petang.filter { it.gunaLafazPetang }.map { it.doa.id })
+        assertTrue(petang.first { it.doa.id == 77 }.lafaz.arab.startsWith("أَمْسَيْنَا"))
+        assertTrue(pagi.none { it.gunaLafazPetang })
+    }
+
+    @Test fun `carian mengikut tajuk dan maksud`() {
+        assertTrue(k.cari("makan").isNotEmpty())
+        assertTrue(k.cari("  MASJID masuk ").any { it.tajuk.contains("masjid", true) })
+        assertEquals(132, k.cari("").size)
+        assertTrue(k.cari("zzz").isEmpty())
+    }
+
+    // ---- Simpanan
+    @Test fun `kiraan berhenti pada sasaran, kekal, dan bermula semula esok`() {
+        val s = simpanan()
+        assertEquals(listOf(false, false, true, false), List(4) { s.kira("pagi", 76, 3) })
+        assertEquals(3, simpanan().kiraan("pagi", 76))
+        assertEquals(0, s.kiraan("petang", 76))
+        hari = "2026-01-02"; s.segarkanHari()
+        assertEquals(0, s.kiraan("pagi", 76))
+        assertTrue(prefs.all.keys.none { it.startsWith("kiraan/") })
+    }
+
+    @Test fun `saiz tulisan ada had dan diingati`() {
+        val s = simpanan()
+        repeat(20) { s.ubahSaiz(1) }; assertFalse(s.bolehBesar); assertEquals(Simpanan.SKALA.last(), simpanan().skala)
+        repeat(20) { s.ubahSaiz(-1) }; assertFalse(s.bolehKecil)
+    }
+
+    @Test fun `kegemaran, hafazan dan tempat diingati`() {
+        val s = simpanan()
+        s.tukarKegemaran(5); s.tukarKegemaran(9); s.tukarKegemaran(5); s.tandaHafal(7, true); s.ingatTempat(Tempat("pagi", 4))
+        simpanan().run { assertEquals(setOf(9), kegemaran); assertEquals(setOf(7), hafal); assertEquals(Tempat("pagi", 4), tempat) }
+        s.lupaTempat("petang"); assertEquals(4, s.tempat!!.indeks)
+        s.lupaTempat("pagi"); assertNull(simpanan().tempat)
+    }
+
+    // ---- Peringatan
+    @Test fun `masa peringatan seterusnya`() {
+        val kini = GregorianCalendar(2026, Calendar.DECEMBER, 31, 6, 30, 0)
+        assertEquals(GregorianCalendar(2026, Calendar.DECEMBER, 31, 18, 0, 0).timeInMillis, masaSeterusnya(kini, 18 * 60))
+        assertEquals(GregorianCalendar(2027, Calendar.JANUARY, 1, 6, 30, 0).timeInMillis, masaSeterusnya(kini, 6 * 60 + 30))
+    }
+
+    @Test fun `masa disebut dalam bahasa Melayu`() {
+        assertEquals(listOf("12:00 pagi", "6:30 pagi", "12:15 tengah hari", "6:00 petang", "10:00 malam"),
+            listOf(0, 390, 735, 1080, 1320).map(::masaMelayu))
+    }
+
+    @Test fun `peringatan disusun semula selepas telefon dihidupkan`() {
+        val am = shadowOf(konteks.getSystemService(Context.ALARM_SERVICE) as AlarmManager)
+        PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
+        assertEquals(0, am.scheduledAlarms.size)
+        buatSimpanan(konteks).tetapkanPeringatan(Waktu.PAGI, Tetap(true, 390))
+        PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
+        assertEquals(1, am.scheduledAlarms.size)
+    }
+}

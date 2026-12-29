@@ -8,7 +8,7 @@
 **Spec:** docs/superpowers/specs/2026-12-29-perisai-muslim-design.md
 
 ## Global Constraints
-- All user-visible text is Bahasa Malaysia, in `strings.xml`. No INTERNET permission.
+- All user-visible text is Bahasa Malaysia (single-language app, so strings stay beside their screens). No INTERNET permission.
 - Touch targets at least 56dp; body text at least 20sp at default size; contrast at least 7:1. No icon-only buttons.
 - Execution: native, in session.
 

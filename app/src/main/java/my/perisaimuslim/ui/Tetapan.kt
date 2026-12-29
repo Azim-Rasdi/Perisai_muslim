@@ -1,0 +1,112 @@
+package my.perisaimuslim.ui
+
+import android.Manifest
+import android.content.Intent
+import android.os.Build
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import my.perisaimuslim.Peringatan
+import my.perisaimuslim.Simpanan
+import my.perisaimuslim.Tetap
+import my.perisaimuslim.Waktu
+import my.perisaimuslim.masaMelayu
+
+@Composable
+fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
+    val k = LocalContext.current
+    var boleh by remember { mutableStateOf(Peringatan.bolehMaklum(k)) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { boleh = Peringatan.bolehMaklum(k) }
+    val minta = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { boleh = Peringatan.bolehMaklum(k) }
+
+    fun ubah(w: Waktu, t: Tetap) {
+        s.tetapkanPeringatan(w, t)
+        Peringatan.susun(k, s.peringatan)
+        if (t.hidup && !boleh && Build.VERSION.SDK_INT >= 33) minta.launch(Manifest.permission.POST_NOTIFICATIONS)
+    }
+
+    Halaman(kembali, s) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Tajuk("Saiz tulisan")
+            Text("Tekan A− atau A+ di atas. Beginilah rupa tulisan semasa membaca:", style = Tulisan.Isi)
+            TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
+            Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
+            HorizontalDivider(color = Warna.Pain)
+
+            Tajuk("Kelajuan rakaman")
+            Pilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
+            Pilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
+            HorizontalDivider(color = Warna.Pain)
+
+            Tajuk("Peringatan harian")
+            if (!boleh && s.peringatan.values.any { it.hidup }) {
+                Text("Telefon ini belum membenarkan peringatan. Tekan butang di bawah, kemudian hidupkan pemberitahuan untuk Perisai Muslim.", style = Tulisan.Isi, color = Warna.Senja)
+                Butang("Buka tetapan telefon", {
+                    k.startActivity(if (Build.VERSION.SDK_INT >= 26)
+                        Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, k.packageName)
+                    else Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:${k.packageName}")))
+                }, Modifier.fillMaxWidth())
+            }
+            for (w in Waktu.entries) {
+                val t = s.peringatan.getValue(w)
+                Pilihan(if (t.hidup) "${w.tajuk}: hidup" else "${w.tajuk}: mati", t.hidup) { ubah(w, t.copy(hidup = !t.hidup)) }
+                if (t.hidup) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    val geser = { d: Int -> ubah(w, t.copy(minit = (t.minit + d + 1440) % 1440)) }
+                    Butang("−", { geser(-15) }, Modifier.semantics { contentDescription = "Awalkan 15 minit" })
+                    Text(masaMelayu(t.minit), Modifier.weight(1f), style = Tulisan.Butang, textAlign = TextAlign.Center)
+                    Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" })
+                }
+            }
+            HorizontalDivider(color = Warna.Pain)
+            Butang("Tentang aplikasi ini", tentang, Modifier.fillMaxWidth(), penuh = false)
+        }
+    }
+}
+
+@Composable
+private fun Pilihan(teks: String, dipilih: Boolean, tekan: () -> Unit) =
+    Butang(if (dipilih) "✓  $teks" else teks, tekan, Modifier.fillMaxWidth(), penuh = dipilih)
+
+@Composable
+private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+
+@Composable
+fun Tentang(s: Simpanan, kembali: () -> Unit) = Halaman(kembali, s) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Tajuk("Tentang aplikasi ini")
+        for (p in listOf(
+            "Kandungan daripada buku Hisnul Muslim (Perisai Muslim) karangan Sa'id bin Ali bin Wahf Al-Qahtani.",
+            "Terjemahan Melayu oleh Abdul Basit bin Abdul Rahman, disemak oleh Salehuddin dan Khairil Husaini. Diterbitkan sebagai wakaf lillahi ta'ala.",
+            "Bacaan oleh Hamad Ad-Duraihim.",
+            "Beberapa kesalahan taip dalam teks digital terjemahan telah dibetulkan. Bilangan bagi zikir \"La ilaha illallah wahdahu la syarika lah\" pada waktu pagi dan petang ditulis sepuluh kali, mengikut teks Arab.",
+            "Dalam Zikir Petang, enam doa menggunakan lafaz petang seperti nota buku asal. Maksudnya disesuaikan daripada terjemahan lafaz pagi.",
+            "Teks Al-Quran telah disemak dengan teks Tanzil. Tulisan Arab: Scheherazade New. Tulisan Melayu: Andika.",
+            "Aplikasi ini tidak menggunakan internet dan tidak mengumpul sebarang maklumat.",
+        )) Text(p, style = Tulisan.maksud(s.skala))
+    }
+}

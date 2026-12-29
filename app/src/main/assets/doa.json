@@ -1,0 +1,3304 @@
+{
+ "bab": [
+  {
+   "id": 1,
+   "tajuk": "Doa ketika bangun dari tidur",
+   "doa": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 2,
+   "tajuk": "Doa ketika memakai pakaian",
+   "doa": [
+    5
+   ]
+  },
+  {
+   "id": 3,
+   "tajuk": "Doa ketika memakai pakaian baru",
+   "doa": [
+    6
+   ]
+  },
+  {
+   "id": 4,
+   "tajuk": "Doa apabila melihat orang memakai pakaian baru",
+   "doa": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": 5,
+   "tajuk": "Doa ketika menanggalkan pakaian",
+   "doa": [
+    9
+   ]
+  },
+  {
+   "id": 6,
+   "tajuk": "Doa ketika masuk tandas",
+   "doa": [
+    10
+   ]
+  },
+  {
+   "id": 7,
+   "tajuk": "Doa ketika keluar tandas",
+   "doa": [
+    11
+   ]
+  },
+  {
+   "id": 8,
+   "tajuk": "Bacaan sebelum berwudhu'",
+   "doa": [
+    12
+   ]
+  },
+  {
+   "id": 9,
+   "tajuk": "Bacaan selepas berwudhu'",
+   "doa": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": 10,
+   "tajuk": "Doa ketika keluar rumah",
+   "doa": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": 11,
+   "tajuk": "Doa ketika memasuki rumah",
+   "doa": [
+    18
+   ]
+  },
+  {
+   "id": 12,
+   "tajuk": "Doa pergi ke masjid",
+   "doa": [
+    19
+   ]
+  },
+  {
+   "id": 13,
+   "tajuk": "Doa ketika masuk masjid",
+   "doa": [
+    20
+   ]
+  },
+  {
+   "id": 14,
+   "tajuk": "Doa ketika keluar masjid",
+   "doa": [
+    21
+   ]
+  },
+  {
+   "id": 15,
+   "tajuk": "Bacaan ketika dan selepas azan",
+   "doa": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": 16,
+   "tajuk": "Doa istiftah",
+   "doa": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "id": 17,
+   "tajuk": "Doa ketika rukuk",
+   "doa": [
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "id": 18,
+   "tajuk": "Doa ketika bangun dari rukuk",
+   "doa": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "id": 19,
+   "tajuk": "Doa ketika sujud",
+   "doa": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "id": 20,
+   "tajuk": "Doa ketika duduk antara dua sujud",
+   "doa": [
+    48,
+    49
+   ]
+  },
+  {
+   "id": 21,
+   "tajuk": "Doa ketika sujud tilawah",
+   "doa": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": 22,
+   "tajuk": "Tasyahud (Tahiyat)",
+   "doa": [
+    52
+   ]
+  },
+  {
+   "id": 23,
+   "tajuk": "Selawat ke atas Nabi ﷺ selepas membaca tasyahud",
+   "doa": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": 24,
+   "tajuk": "Doa selepas membaca tasyahud",
+   "doa": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "id": 25,
+   "tajuk": "Zikir selepas solat",
+   "doa": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "id": 26,
+   "tajuk": "Doa solat istikharah",
+   "doa": [
+    74
+   ]
+  },
+  {
+   "id": 27,
+   "tajuk": "Zikir pada waktu pagi dan petang",
+   "doa": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "id": 28,
+   "tajuk": "Bacaan sebelum dan selepas tidur",
+   "doa": [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "id": 29,
+   "tajuk": "Doa apabila membalikkan diri pada waktu malam ketika tidur",
+   "doa": [
+    112
+   ]
+  },
+  {
+   "id": 30,
+   "tajuk": "Doa apabila terganggu dan terkejut ketika tidur atau rasa kesepian",
+   "doa": [
+    113
+   ]
+  },
+  {
+   "id": 31,
+   "tajuk": "Perkara yang perlu dilakukan apabila bermimpi",
+   "doa": [
+    114,
+    115
+   ]
+  },
+  {
+   "id": 32,
+   "tajuk": "Doa qunut solat witir",
+   "doa": [
+    116,
+    117,
+    118
+   ]
+  },
+  {
+   "id": 33,
+   "tajuk": "Bacaan selepas salam solat witir",
+   "doa": [
+    119
+   ]
+  },
+  {
+   "id": 34,
+   "tajuk": "Doa ketika dukacita dan sedih",
+   "doa": [
+    120,
+    121
+   ]
+  },
+  {
+   "id": 35,
+   "tajuk": "Doa ketika ditimpa bencana",
+   "doa": [
+    122,
+    123,
+    124,
+    125
+   ]
+  },
+  {
+   "id": 36,
+   "tajuk": "Doa ketika berhadapan dengan musuh",
+   "doa": [
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "id": 37,
+   "tajuk": "Doa ketika takutkan kezaliman pemerintah",
+   "doa": [
+    129,
+    130
+   ]
+  },
+  {
+   "id": 38,
+   "tajuk": "Doa ke atas musuh",
+   "doa": [
+    131
+   ]
+  },
+  {
+   "id": 39,
+   "tajuk": "Doa apabila takutkan musuh",
+   "doa": [
+    132
+   ]
+  },
+  {
+   "id": 40,
+   "tajuk": "Doa bagi mereka yang was-was dalam beriman",
+   "doa": [
+    133,
+    134,
+    135
+   ]
+  },
+  {
+   "id": 41,
+   "tajuk": "Doa supaya dapat membayar hutang",
+   "doa": [
+    136,
+    137
+   ]
+  },
+  {
+   "id": 42,
+   "tajuk": "Doa untuk menghilangkan was-was",
+   "doa": [
+    138
+   ]
+  },
+  {
+   "id": 43,
+   "tajuk": "Doa untuk memudahkan sebarang urusan",
+   "doa": [
+    139
+   ]
+  },
+  {
+   "id": 44,
+   "tajuk": "Perkara yang perlu diucap dan dilakukan apabila berdosa",
+   "doa": [
+    140
+   ]
+  },
+  {
+   "id": 45,
+   "tajuk": "Doa untuk mengusir syaitan",
+   "doa": [
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "id": 46,
+   "tajuk": "Doa ketika ditimpa sesuatu yang tidak disukai",
+   "doa": [
+    144
+   ]
+  },
+  {
+   "id": 47,
+   "tajuk": "Ucapan tahniah kepada mereka yang mendapat anak",
+   "doa": [
+    145
+   ]
+  },
+  {
+   "id": 48,
+   "tajuk": "Doa perlindungan untuk anak-anak",
+   "doa": [
+    146
+   ]
+  },
+  {
+   "id": 49,
+   "tajuk": "Doa ketika menziarahi orang sakit",
+   "doa": [
+    147,
+    148
+   ]
+  },
+  {
+   "id": 50,
+   "tajuk": "Kelebihan ziarah orang sakit",
+   "doa": [
+    149
+   ]
+  },
+  {
+   "id": 51,
+   "tajuk": "Doa orang sakit yang tidak mungkin sembuh (terasa putus asa)",
+   "doa": [
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "id": 52,
+   "tajuk": "Ajaran kepada orang yang nazak",
+   "doa": [
+    153
+   ]
+  },
+  {
+   "id": 53,
+   "tajuk": "Doa ketika ditimpa musibah",
+   "doa": [
+    154
+   ]
+  },
+  {
+   "id": 54,
+   "tajuk": "Doa ketika menutup mayat",
+   "doa": [
+    155
+   ]
+  },
+  {
+   "id": 55,
+   "tajuk": "Doa solat jenazah",
+   "doa": [
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "id": 56,
+   "tajuk": "Doa solat jenazah kanak-kanak",
+   "doa": [
+    160,
+    161
+   ]
+  },
+  {
+   "id": 57,
+   "tajuk": "Ucapan takziah",
+   "doa": [
+    162
+   ]
+  },
+  {
+   "id": 58,
+   "tajuk": "Doa ketika menurunkan mayat ke dalam kubur",
+   "doa": [
+    163
+   ]
+  },
+  {
+   "id": 59,
+   "tajuk": "Doa selepas mengebumikan mayat",
+   "doa": [
+    164
+   ]
+  },
+  {
+   "id": 60,
+   "tajuk": "Doa ziarah kubur",
+   "doa": [
+    165
+   ]
+  },
+  {
+   "id": 61,
+   "tajuk": "Doa ketika angin ribut",
+   "doa": [
+    166,
+    167
+   ]
+  },
+  {
+   "id": 62,
+   "tajuk": "Doa ketika mendengar guruh",
+   "doa": [
+    168
+   ]
+  },
+  {
+   "id": 63,
+   "tajuk": "Doa istisqa' (minta hujan)",
+   "doa": [
+    169,
+    170,
+    171
+   ]
+  },
+  {
+   "id": 64,
+   "tajuk": "Doa ketika hujan turun",
+   "doa": [
+    172
+   ]
+  },
+  {
+   "id": 65,
+   "tajuk": "Doa selepas hujan turun",
+   "doa": [
+    173
+   ]
+  },
+  {
+   "id": 66,
+   "tajuk": "Doa ketika hujan terlalu lebat",
+   "doa": [
+    174
+   ]
+  },
+  {
+   "id": 67,
+   "tajuk": "Doa ketika melihat anak bulan",
+   "doa": [
+    175
+   ]
+  },
+  {
+   "id": 68,
+   "tajuk": "Doa ketika berbuka puasa",
+   "doa": [
+    176,
+    177
+   ]
+  },
+  {
+   "id": 69,
+   "tajuk": "Doa sebelum makan",
+   "doa": [
+    178,
+    179
+   ]
+  },
+  {
+   "id": 70,
+   "tajuk": "Doa selepas makan",
+   "doa": [
+    180,
+    181
+   ]
+  },
+  {
+   "id": 71,
+   "tajuk": "Doa tetamu untuk tuan makanan",
+   "doa": [
+    182
+   ]
+  },
+  {
+   "id": 72,
+   "tajuk": "Doa tetamu untuk tuan minuman",
+   "doa": [
+    183
+   ]
+  },
+  {
+   "id": 73,
+   "tajuk": "Doa apabila berbuka puasa di rumah orang",
+   "doa": [
+    184
+   ]
+  },
+  {
+   "id": 74,
+   "tajuk": "Doa orang berpuasa apabila diajak makan",
+   "doa": [
+    185
+   ]
+  },
+  {
+   "id": 75,
+   "tajuk": "Ucapan orang yang berpuasa apabila dimaki oleh orang",
+   "doa": [
+    186
+   ]
+  },
+  {
+   "id": 76,
+   "tajuk": "Doa apabila melihat buah masak",
+   "doa": [
+    187
+   ]
+  },
+  {
+   "id": 77,
+   "tajuk": "Doa ketika bersin",
+   "doa": [
+    188
+   ]
+  },
+  {
+   "id": 78,
+   "tajuk": "Ucapan apabila orang kafir bersin",
+   "doa": [
+    189
+   ]
+  },
+  {
+   "id": 79,
+   "tajuk": "Doa kepada pengantin",
+   "doa": [
+    190
+   ]
+  },
+  {
+   "id": 80,
+   "tajuk": "Doa pengantin untuk dirinya",
+   "doa": [
+    191
+   ]
+  },
+  {
+   "id": 81,
+   "tajuk": "Doa sebelum bersetubuh",
+   "doa": [
+    192
+   ]
+  },
+  {
+   "id": 82,
+   "tajuk": "Doa ketika marah",
+   "doa": [
+    193
+   ]
+  },
+  {
+   "id": 83,
+   "tajuk": "Doa ketika melihat orang ditimpa bala",
+   "doa": [
+    194
+   ]
+  },
+  {
+   "id": 84,
+   "tajuk": "Bacaan apabila berada dalam majlis",
+   "doa": [
+    195
+   ]
+  },
+  {
+   "id": 85,
+   "tajuk": "Doa kaffarah (pembersih) majlis",
+   "doa": [
+    196
+   ]
+  },
+  {
+   "id": 86,
+   "tajuk": "Doa kepada mereka yang berkata: 'Semoga Allah mengampunimu'",
+   "doa": [
+    197
+   ]
+  },
+  {
+   "id": 87,
+   "tajuk": "Doa untuk mereka yang berbuat kebaikan kepadamu",
+   "doa": [
+    198
+   ]
+  },
+  {
+   "id": 88,
+   "tajuk": "Bacaan untuk berlindung dari fitnah dajjal",
+   "doa": [
+    199
+   ]
+  },
+  {
+   "id": 89,
+   "tajuk": "Doa kepada mereka yang berkata: 'Aku menyayangimu kerana Allah'",
+   "doa": [
+    200
+   ]
+  },
+  {
+   "id": 90,
+   "tajuk": "Doa kepada mereka yang menawarkan hartanya kepadamu",
+   "doa": [
+    201
+   ]
+  },
+  {
+   "id": 91,
+   "tajuk": "Doa ketika membayar hutang",
+   "doa": [
+    202
+   ]
+  },
+  {
+   "id": 92,
+   "tajuk": "Doa agar terhindar dari syirik",
+   "doa": [
+    203
+   ]
+  },
+  {
+   "id": 93,
+   "tajuk": "Bacaan untuk orang yang berkata: 'Semoga Allah memberkatimu'",
+   "doa": [
+    204
+   ]
+  },
+  {
+   "id": 94,
+   "tajuk": "Doa agar terhindar dari sial",
+   "doa": [
+    205
+   ]
+  },
+  {
+   "id": 95,
+   "tajuk": "Doa naik kenderaan",
+   "doa": [
+    206
+   ]
+  },
+  {
+   "id": 96,
+   "tajuk": "Doa musafir",
+   "doa": [
+    207
+   ]
+  },
+  {
+   "id": 97,
+   "tajuk": "Doa masuk kampung atau bandar",
+   "doa": [
+    208
+   ]
+  },
+  {
+   "id": 98,
+   "tajuk": "Doa masuk pasar",
+   "doa": [
+    209
+   ]
+  },
+  {
+   "id": 99,
+   "tajuk": "Doa apabila kenderaan tergelincir",
+   "doa": [
+    210
+   ]
+  },
+  {
+   "id": 100,
+   "tajuk": "Doa orang bermusafir kepada orang bermukim",
+   "doa": [
+    211
+   ]
+  },
+  {
+   "id": 101,
+   "tajuk": "Doa orang bermukim kepada orang musafir",
+   "doa": [
+    212,
+    213
+   ]
+  },
+  {
+   "id": 102,
+   "tajuk": "Membaca takbir di tempat yang tinggi dan bertasbih ketika turun",
+   "doa": [
+    214
+   ]
+  },
+  {
+   "id": 103,
+   "tajuk": "Doa musafir ketika bermusafir waktu sahur (pagi)",
+   "doa": [
+    215
+   ]
+  },
+  {
+   "id": 104,
+   "tajuk": "Doa apabila berhenti di suatu tempat",
+   "doa": [
+    216
+   ]
+  },
+  {
+   "id": 105,
+   "tajuk": "Doa apabila pulang dari bermusafir",
+   "doa": [
+    217
+   ]
+  },
+  {
+   "id": 106,
+   "tajuk": "Bacaan apabila ada sesuatu yang menyenangkan atau menyusahkan",
+   "doa": [
+    218
+   ]
+  },
+  {
+   "id": 107,
+   "tajuk": "Kelebihan berselawat ke atas Nabi ﷺ",
+   "doa": [
+    219,
+    220,
+    221,
+    222,
+    223
+   ]
+  },
+  {
+   "id": 108,
+   "tajuk": "Mengucap salam",
+   "doa": [
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "id": 109,
+   "tajuk": "Menjawab salam dari orang kafir",
+   "doa": [
+    227
+   ]
+  },
+  {
+   "id": 110,
+   "tajuk": "Doa ketika mendengar kokokan ayam dan laungan keldai",
+   "doa": [
+    228
+   ]
+  },
+  {
+   "id": 111,
+   "tajuk": "Doa ketika mendengar salakan anjing pada waktu malam",
+   "doa": [
+    229
+   ]
+  },
+  {
+   "id": 112,
+   "tajuk": "Doa kepada orang yang dicaci",
+   "doa": [
+    230
+   ]
+  },
+  {
+   "id": 113,
+   "tajuk": "Bacaan apabila memuji seorang",
+   "doa": [
+    231
+   ]
+  },
+  {
+   "id": 114,
+   "tajuk": "Bacaan apabila dipuji",
+   "doa": [
+    232
+   ]
+  },
+  {
+   "id": 115,
+   "tajuk": "Bacaan talbiyah haji dan umrah",
+   "doa": [
+    233
+   ]
+  },
+  {
+   "id": 116,
+   "tajuk": "Bertakbir apabila sampai di Hajar Aswad",
+   "doa": [
+    234
+   ]
+  },
+  {
+   "id": 117,
+   "tajuk": "Bacaan di antara rukun Yamani dan Hajar Aswad",
+   "doa": [
+    235
+   ]
+  },
+  {
+   "id": 118,
+   "tajuk": "Bacaan ketika berada di atas bukit Safa dan Marwah",
+   "doa": [
+    236
+   ]
+  },
+  {
+   "id": 119,
+   "tajuk": "Doa hari Arafah (9 Zulhijjah)",
+   "doa": [
+    237
+   ]
+  },
+  {
+   "id": 120,
+   "tajuk": "Doa di Muzdalifah",
+   "doa": [
+    238
+   ]
+  },
+  {
+   "id": 121,
+   "tajuk": "Bertakbir ketika melontar Jamrah",
+   "doa": [
+    239
+   ]
+  },
+  {
+   "id": 122,
+   "tajuk": "Bacaan ketika kagum terhadap sesuatu",
+   "doa": [
+    240,
+    241
+   ]
+  },
+  {
+   "id": 123,
+   "tajuk": "Perbuatan yang patut dilakukan apabila ada sesuatu yang menggembirakan",
+   "doa": [
+    242
+   ]
+  },
+  {
+   "id": 124,
+   "tajuk": "Bacaan dan perbuatan apabila tubuh merasa sakit",
+   "doa": [
+    243
+   ]
+  },
+  {
+   "id": 125,
+   "tajuk": "Bacaan apabila takut ditimpa bencana",
+   "doa": [
+    244
+   ]
+  },
+  {
+   "id": 126,
+   "tajuk": "Bacaan ketika terkejut",
+   "doa": [
+    245
+   ]
+  },
+  {
+   "id": 127,
+   "tajuk": "Bacaan ketika menyembelih haiwan",
+   "doa": [
+    246
+   ]
+  },
+  {
+   "id": 128,
+   "tajuk": "Bacaan untuk menolak gangguan syaitan",
+   "doa": [
+    247
+   ]
+  },
+  {
+   "id": 129,
+   "tajuk": "Istighfar dan taubat",
+   "doa": [
+    248,
+    249,
+    250,
+    251,
+    252,
+    253
+   ]
+  },
+  {
+   "id": 130,
+   "tajuk": "Kelebihan Tasbih, Tahmid, Tahlil dan Takbir",
+   "doa": [
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265
+   ]
+  },
+  {
+   "id": 131,
+   "tajuk": "Bagaimana cara Nabi bertasbih?",
+   "doa": [
+    266
+   ]
+  },
+  {
+   "id": 132,
+   "tajuk": "Beberapa adab dan kebaikan",
+   "doa": [
+    267
+   ]
+  }
+ ],
+ "doa": [
+  {
+   "id": 1,
+   "arab": "الْحَمْدُ للَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+   "maksud": "Segala puji bagi Allah yang menghidupkan kami selepas mematikan kami dan kepadaNya kami akan kembali",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/113, Muslim 4/2083",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 2,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَريكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ للَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكبَرُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، رَبِّ اغْفرْ لِي",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah yang Esa, tiada sekutu bagiNya, bagiNya kekuasaan dan bagiNya pujian dan Dia berkuasa atas setiap sesuatu. Maha suci Allah, segala puji bagi Allah dan tiada Tuhan yang berhak disembah melainkan Allah, Allah Maha Besar, tiada daya dan upaya melainkan dengan keizinan Allah, Ya Allah ampunilah daku",
+   "rujukan": "Al-Bukhari serta Fathul Bari 3/39 dan lainnya, lafaz hadis riwayat Ibnu Majah. Lihat: Sahih Ibnu Majah 2/335",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 3,
+   "arab": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لي بِذِكْرِهِ",
+   "maksud": "Segala puji bagi Allah yang memberikan nikmat kesihatan kepada tubuhku dan mengembalikan kepadaku rohku dan mengizinkan aku untuk mengingatiNya",
+   "rujukan": "At-Tirmizi 5/473, Lihat: Sahih At-Tirmizi 3/144",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 4,
+   "arab": "﴿ إِنَّ فِي خَلْقِ السَّمَوَاتِ وَالأَرْضِ وَاخْتِلاَفِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لأُوْلِي الألْبَابِ ۝ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَاماً وَقُعُوداً وَعَلَىَ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَوَاتِ وَالأَرْضِ رَبَّنَا مَا خَلَقْتَ هَذا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ۝ رَبَّنَا إِنَّكَ مَن تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ وَمَا لِلظَّالِمِينَ مِنْ أَنصَارٍ ۝ رَّبَّنَا إِنَّنَا سَمِعْنَا مُنَادِياً يُنَادِي لِلإِيمَانِ أَنْ آمِنُواْ بِرَبِّكُمْ فَآمَنَّا رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الأبْرَارِ ۝ رَبَّنَا وَآتِنَا مَا وَعَدتَّنَا عَلَى رُسُلِكَ وَلاَ تُخْزِنَا يَوْمَ الْقِيَامَةِ إِنَّكَ لاَ تُخْلِفُ الْمِيعَادَ ۝ فَاسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّي لاَ أُضِيعُ عَمَلَ عَامِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَى بَعْضُكُم مِّن بَعْضٍ فَالَّذِينَ هَاجَرُواْ وَأُخْرِجُواْ مِن دِيَارِهِمْ وَأُوذُواْ فِي سَبِيلِي وَقَاتَلُواْ وَقُتِلُواْ لأُكَفِّرَنَّ عَنْهُمْ سَيِّئَاتِهِمْ وَلأُدْخِلَنَّهُمْ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الأَنْهَارُ ثَوَاباً مِّن عِندِ اللَّهِ وَاللَّهُ عِندَهُ حُسْنُ الثَّوَابِ ۝ لاَ يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُواْ فِي الْبِلاَدِ ۝ مَتَاعٌ قَلِيلٌ ثُمَّ مَأْوَاهُمْ جَهَنَّمُ وَبِئْسَ الْمِهَادُ ۝ لَكِنِ الَّذِينَ اتَّقَوْاْ رَبَّهُمْ لَهُمْ جَنَّاتٌ تَجْرِي مِنْ تَحْتِهَا الأَنْهَارُ خَالِدِينَ فِيهَا نُزُلاً مِّنْ عِندِ اللَّهِ وَمَا عِندَ اللَّهِ خَيْرٌ لِّلأَبْرَارِ ۝ وَإِنَّ مِنْ أَهْلِ الْكِتَابِ لَمَن يُؤْمِنُ بِاللَّهِ وَمَا أُنزِلَ إِلَيْكُمْ وَمَآ أُنزِلَ إِلَيْهِمْ خَاشِعِينَ لِلَّهِ لاَ يَشْتَرُونَ بِآيَاتِ اللَّهِ ثَمَناً قَلِيلاً أُوْلَئِكَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ إِنَّ اللَّهَ سَرِيعُ الْحِسَابِ ۝ يَا أَيُّهَا الَّذِينَ آمَنُواْ اصْبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَاتَّقُواْ اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ ﴾",
+   "maksud": "Baca Surah Ali 'Imran, ayat 190 hingga 200\n\nMaksudnya:\nSesungguhnya pada kejadian langit dan bumi, dan pada pertukaran malam dan siang, ada tanda-tanda (kekuasaan, kebijaksanaan dan keluasan rahmat Allah) bagi orang-orang yang berakal, (190)\n\n(Iaitu) orang-orang yang menyebut dan mengingati Allah sama ada ketika berdiri, duduk atau berbaring dan mereka memikirkan tentang kejadian langit dan bumi (sambil berkata): Wahai Tuhan kami! Tidaklah Engkau menjadikan semua ini dengan sia-sia, Maha Suci Engkau, maka peliharalah kami dari azab Neraka (191).\n\nWahai Tuhan kami! Sesungguhnya orang-orang yang Engkau telah masukkan ke dalam Neraka maka sesungguhnya Engkau telah menghinakannya dan orang-orang yang zalim tidak ada baginya walaupun seorang penolong (192).\n\nWahai Tuhan kami! Sesungguhnya kami telah mendengar seorang Penyeru (Rasul) yang menyeru kepada keimanan berkata: Berimanlah kamu kepada Tuhan kamu, maka kami pun beriman. Wahai Tuhan kami, ampunkanlah dosa-dosa kami dan hapuskanlah kesalahan-kesalahan kami dan matikanlah kami bersama orang-orang yang baik (yang banyak berbuat kebajikan) (193).\n\nWahai Tuhan kami! Berikanlah kepada kami pahala yang telah Engkau janjikan kepada kami melalui Rasul-rasulMu dan janganlah Engkau hinakan kami pada Hari Kiamat, sesungguhnya Engkau tidak memungkiri janji (194).\n\nMaka Tuhan mereka memperkenankan doa mereka (dengan firmanNya): Sesungguhnya Aku tidak akan mensia-siakan amalan orang-orang yang beramal dari kalangan kamu, sama ada lelaki atau perempuan, (kerana) setengah kamu (adalah keturunan) dari setengahnya yang lain, maka orang-orang yang berhijrah (kerana menyelamatkan agamanya) dan yang diusir keluar dari tempat tinggalnya dan yang disiksa (dengan pelbagai siksaan) kerana menjalankan agamaKu dan yang berperang (untuk mempertahankan Islam) dan yang terbunuh (gugur Syahid dalam perang Sabil), sesungguhnya Aku akan hapuskan kesalahan-kesalahan mereka dan sesungguhnya Aku akan masukkan mereka ke dalam Syurga yang mengalir di bawahnya beberapa sungai, sebagai pahala dari sisi Allah dan di sisi Allah jualah pahala yang sebaik-baiknya (bagi mereka yang beramal soleh) (195).\n\nJangan sekali-kali engkau (wahai Muhammad) terpedaya oleh usaha gerakan orang-orang kafir di dalam negeri (yang membawa keuntungan kepada mereka) (196).\n\n(Semua) itu hanyalah kesenangan yang sedikit, (yang akan lenyap), lalu tempat kembali mereka adalah Neraka Jahannam dan itulah seburuk-buruk tempat tinggal (197).\n\nSebaliknya orang-orang yang bertakwa kepada Tuhan mereka, akan beroleh Syurga-syurga yang mengalir di bawahnya beberapa sungai, mereka kekal di dalamnya sebagai tempat tinggal (yang dikurniakan) oleh Allah dan segala yang ada di sisi Allah adalah lebih baik bagi orang-orang yang berbakti (yang taat, yang banyak berbuat kebajikan) (198).\n\nDan sesungguhnya ada di antara Ahli Kitab (Yahudi dan Nasrani) yang beriman kepada Allah dan (kepada) apa yang diturunkan kepada kamu (Al-Quran) dan juga (kepada) apa yang diturunkan kepada mereka. Mereka tunduk kepada Allah dengan tidak menukarkan ayat-ayat Allah untuk mengambil keuntungan dunia yang sedikit. Mereka itu beroleh pahalanya di sisi Tuhan mereka. Sesungguhnya Allah amat segera perhitungan hisabNya (199).\n\nWahai orang-orang yang beriman! Bersabarlah kamu dan kuatkanlah kesabaranmu dan bersedialah (dengan kekuatan pertahanan di perbatasan) serta bertakwalah kamu kepada Allah semoga kamu berjaya (mencapai kemenangan) (200).",
+   "rujukan": "Al-Bukhari serta Fathul Bari 8/237, Muslim 1/530",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 5,
+   "arab": "الْحَمْدُ للَّهِ الَّذِي كَسَانِي هَذَا (الثَّوْبَ) وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+   "maksud": "Segala puji bagi Allah yang memakaikan aku (pakaian) ini, dan memberi rezeki kepadaku tanpa daya dan kekuatan dariku",
+   "rujukan": "Ahlus Sunan kecuali An-Nasai. Lihat: Irwa' Al-Ghalil 7/47",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 6,
+   "arab": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+   "maksud": "Ya Allah bagiMu segala pujian, Engkaulah yang memakaikannya padaku. Aku memohon kepadaMu kebaikannya dan kebaikan tujuan ia dicipta dan aku memohon perlindungan denganMu daripada kejahatannya dan kejahatan tujuan ia dicipta",
+   "rujukan": "Abu Daud, At-Tirmizi dan Al-Baghawi. Lihat: Mukhtasar Syamail At-Tirmizi susunan Al-Albani 47",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 7,
+   "arab": "تُبْلِي وَيُخْلِفُ اللَّهُ تَعَالَى",
+   "maksud": "Sekiranya rosak, semoga Allah menggantikannya",
+   "rujukan": "Abu Daud 4/41. Lihat: Sahih Abu Daud 2/760",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 8,
+   "arab": "اِلْبَسْ جَدِيداً وَعِشْ حَمِيداً وَمُتْ شَهِيداً",
+   "maksud": "Pakailah pakaian baru dan hiduplah dalam keadaan terpuji dan matilah dalam keadaan syahid",
+   "rujukan": "Ibnu Majah 2/1178, Al-Baghawi 12/41. Lihat: Sahih Ibnu Majah 2/275",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 9,
+   "arab": "بِسْمِ اللَّهِ",
+   "maksud": "Dengan Nama Allah",
+   "rujukan": "At-Tirmizi 2/205 dan lainnya. Lihat: Irwa' Al-Ghalil No. 49, Sahih Al-Jami' 3/203",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 10,
+   "arab": "[بِسْمِ اللَّهِ] اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبْثِ وَالْخَبائِث",
+   "maksud": "Dengan Nama Allah, Ya Allah aku berlindung denganMu daripada syaitan jantan dan syaitan betina",
+   "rujukan": "Al-Bukhari 1/45, Muslim 1/283, tambahan \"Bismillah\" di awalnya dikeluarkan oleh Sa'id Bin Mansur. Lihat: Fathul Bari 1/244",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 11,
+   "arab": "غُفْرَانَكَ",
+   "maksud": "Aku memohon keampunan daripadaMu",
+   "rujukan": "Ashab As-Sunan kecuali An-Nasai dalam Amal al-Yaum wa al-Lailah. Lihat: Takhrij Zadul Ma'ad 2/387",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 12,
+   "arab": "بِسْمِ اللَّهِ",
+   "maksud": "Dengan Nama Allah",
+   "rujukan": "Abu Daud, Ibnu Majah, Ahmad. Lihat: Irwa' Al-Ghalil 1/22",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 13,
+   "arab": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ",
+   "maksud": "Aku mengaku bahawasanya tiada Tuhan yang berhak disembah melainkan Allah Yang Maha Esa, Yang tiada sekutu bagiNya dan aku mengaku bahawasanya Nabi Muhammad itu hambaNya dan pesuruhNya",
+   "rujukan": "Muslim 1/209",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 14,
+   "arab": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+   "maksud": "Ya Allah, jadikanlah aku daripada golongan orang yang bertaubat dan jadikanlah aku daripada golongan orang-orang yang bersih",
+   "rujukan": "At-Tirmizi 1/78, Lihat: Sahih At-Tirmizi 1/18",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 15,
+   "arab": "سُبْحانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَسْتَغْفِرُكَ وَأَتوبُ إِلَيْكَ",
+   "maksud": "Maha Suci Engkau Ya Allah dan segala puji bagi Allah. Aku mengaku bahawasanya tiada Tuhan yang berhak disembah melainkan Engkau. Aku memohon keampunanMu dan aku bertaubat kepadaMu",
+   "rujukan": "An-Nasai dalam al-Yaum wa al-Lailah 173. Lihat: Irwa' Al Ghalil 1/135, 2/94",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 16,
+   "arab": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَاَ حَوْلَ وَلَا قُوَّةَ إِلاَّ بِاللَّهِ",
+   "maksud": "Dengan nama Allah aku bertawakkal kepadaNya dan tiada daya serta upaya kecuali dengan keizinan Allah",
+   "rujukan": "Abu Daud 4/235, At-Tirmizi 5/490. Lihat: Sahih At-Tirmizi 3/151",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 17,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ، أَوْ أُضَلَّ، أَوْ أَزِلَّ، أَوْ أُزَلَّ، أَوْ أَظْلِمَ، أَوْ أُظْلَمَ، أَوْ أَجْهَلَ، أَوْ يُجْهَلَ عَلَيَّ",
+   "maksud": "Ya Allah, aku berlindung denganMu supaya tidak sesat atau disesatkan, menyeleweng atau diselewengkan, berbuat aniaya atau dianiayakan, bodoh atau diperbodohkan ke atasku",
+   "rujukan": "Ahlu as-Sunan. Lihat: Sahih At-Tirmizi 3/152, Sahih Ibnu Majah 2/336",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 18,
+   "arab": "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا، ثُمَّ لِيُسَلِّمْ عَلَى أَهْلِهِ",
+   "maksud": "Dengan nama Allah kami masuk dan dengan nama Allah kami keluar dan kepada Allah kami bertawakkal",
+   "rujukan": "Abu Daud dengan sanad yang sahih 4/325. Muslim No. 2018",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 19,
+   "arab": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُوراً، وَفِي لِسَانِي نُوراً، وَفِي سَمْعِي نُوراً، وَفِي بَصَرِي نُوراً، وَمِنْ فَوْقِي نُوراً، وَمِنْ تَحْتِي نُوراً، وَعَنْ يَمِينِي نُوراً، وَعَنْ شِمَالِي نُوراً، وَمِنْ أَمَامِي نُوراً، وَمِنْ خَلْفِي نُوراً، وَاجْعَلْ فِي نَفْسِي نُوراً، وَأَعْظِمْ لِي نُوراً، وَعَظِّم لِي نُوراً، وَاجْعَلْ لِي نُوراً، وَاجْعَلْنِي نُوراً، اللَّهُمَّ أَعْطِنِي نُوراً، وَاجْعَلْ فِي عَصَبِي نُوراً، وَفِي لَحْمِي نُوراً، وَفِي دَمِي نُوراً، وَفِي شَعْرِي نُوراً، وَفِي بَشَرِي نُوراً [اللَّهُمَّ اجْعَلْ لِي نُوراً فِي قَبْرِي... وَنُوراً فِي عِظَامِي] [وَزِدْنِي نُوراً، وَزِدْنِي نُوراً، وَزِدْنِي نُوراً] [وَهَبْ لِي نُوراً عَلَى نُورٍ]",
+   "maksud": "Ya Allah, jadikanlah pada hatiku cahaya, pada lidahku (percakapanku) cahaya, pada pendengaranku cahaya, pada penglihatanku cahaya, dari atasku cahaya, dari bawahku cahaya, dari kananku cahaya, dari kiriku cahaya, dari hadapanku cahaya dan dari belakangku cahaya. Jadikanlah dalam diriku cahaya, besarkanlah cahaya bagiku dan agungkanlah cahaya bagiku. Jadikanlah bagiku serta jadikanlah diriku cahaya. Ya Allah, berikanlah kepadaku cahaya dan jadikanlah dalam urat sarafku cahaya, dalam dagingku cahaya, dalam darahku cahaya, pada rambutku cahaya dan pada kulitku cahaya. [Ya Allah, jadikanlah bagiku cahaya dalam kuburku...dan cahaya pada tulangku]. [Tambahlah bagiku cahaya, tambahlah bagiku cahaya]. [Berikanlah kepadaku cahaya yang berganda].",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/116 No. 3616. Muslim 1/526, 529 dan 530 No. 763\n\n[At-Tirmizi No. 3419, 5/483]\n\n[Al-Bukhari dalam Al-Adab al-Mufrad 258, No. 695. Lihat: Sahih Al-Adab al-Mufrad No. 536]\n\n[Al-Hafiz Ibnu Hajar menyebutnya dalam Fathul Bari dan merujukkannya kepada Ibni Abi 'Asim dalam kitab 'Al-Doa'. Lihat Fathul Bari 11/118",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 20,
+   "arab": "{(يَبْدَأُ بِرِجْلِهِ الْيُمْنَى)، وَيَقُولُ:} أَعُوذُ بِاللَّهِ العَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ [بِسْمِ اللَّهِ، وَالصَّلَاةُ] [وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ] اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+   "maksud": "Aku berlindung dengan Allah Yang Maha Agung dan dengan wajahNya Yang Mulia dan kekuasaanNya yang kekal dari syaitan yang direjam (a). Dengan nama Allah dan selawat (b) serta salam ke atas Rasulullah (c). Ya Allah bukakanlah kepadaku pintu-pintu rahmatMu (d).",
+   "rujukan": "(a) Abu Daud. Lihat: Sahih al-Jami' No. 4591\n\n(b) Ibnu As-Sunni No. 88 (Al-Albani: Hasan)\n\n(c) Abu Daud 1/126. Lihat Sahih al-Jami' 1/528\n\n(d) Muslim 1/494. Dalam Ibnu Majah dari hadis Fatimah r.a.: Kata Al-Albani: Sahih dengan shawahid. Lihat: Sahih Ibnu Majah 1/128-129",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 21,
+   "arab": "{يَبْدَأُ بِرِجْلِهِ الْيُسْرَى وَيَقُولُ:} بِسْمِ اللَّهِ وَالصّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِك، اللَّهُمَّ اعْصِمْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ",
+   "maksud": "Dengan Nama Allah dan selawat serta salam ke atas Rasulullah. Ya Allah, aku memohon kepadaMu limpah kurniaanMu. Ya Allah, Peliharalah daku dari syaitan yang direjam",
+   "rujukan": "Lihat: Sahih Ibnu Majah 1/129",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 22,
+   "arab": "{يَقُولُ مِثْلَ مَا يَقُولُ المُؤَذِّنُ إِلاَّ فِي} حَيَّ عَلَى الصَّلَاةِ وَحَيَّ عَلَى الْفَلَاحِ {فَيقُولُ:} لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+   "maksud": "Sesiapa yang mendengar azan hendaklah dia mengulangi kalimah yang diucapkan oleh muazzin kecuali ketika \"marilah menunaikan solat\" dan \"marilah menuju kejayaan\". Ketika itu sebutlah \"Tiada daya dan upaya melainkan dengan pertolongan Allah.\"",
+   "rujukan": "Al-Bukhari 1/152, Muslim 1/288",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 23,
+   "arab": "{يَقُولُ:} وَأَنَا أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبَّاً، وَبِمُحَمَّدٍ رَسُولاً، وَبِالْإِسْلاَمِ دِينَاً {يَقُولُ ذَلِكَ عَقِبَ تَشَهُّدِ الْمُؤَذِّنِ}",
+   "maksud": "Aku mengaku bahawa tiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu baginya dan Nabi Muhammad adalah hamba serta utusanNya. Aku redha Allah sebagai Tuhan, Nabi Muhammad sebagai rasul dan Islam sebagai agama",
+   "rujukan": "Muslim 1/290, Ibnu Khuzaimah 1/220",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 24,
+   "arab": "يُصَلِّي عَلَى النَّبِيِّ ﷺ بَعْدَ فَرَاغِهِ مِنْ إِجَابَةِ الْمُؤَذِّنِ",
+   "maksud": "Berselawat ke atas Rasulullah ﷺ selepas mengikuti ucapan muazzin",
+   "rujukan": "Muslim 1/288",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 25,
+   "arab": "{يَقُولُ:} اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلاَةِ الْقَائِمَةِ، آتِ مُحَمَّداً الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامَاً مَحمُوداً الَّذِي وَعَدْتَهُ، [إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ]",
+   "maksud": "Ya Allah, Tuhan yang mensyariatkan seruan azan yang sempurna dan Solat yang akan didirikan, kurniakanlah kepada Nabi Muhammad keutamaan dan kelebihan, kemuliaan dan darjat yang tinggi serta limpahkanlah kepadanya maqam yang terpuji yang telah Engkau janjikannya. Sesungguhnya Engkau tidak menyalahi janji",
+   "rujukan": "Al-Bukhari 1/152. dalam kurungan Riwayat Al-Baihaqi 1/410. Kata Ibnu Baz: Sanadnya Hassan. Lihat: Tuhfah al-Akhyar 38",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 26,
+   "arab": "يَدْعُو لِنَفسِهِ بَيْنَ الْأَذَانِ وَالْإِقَامَةِ فَإِنَّ الدُّعَاءَ حِينَئِذٍ لاَ يُرَدُّ",
+   "maksud": "Berdoalah untuk diri sendiri di antara azan dan iqamat kerana doa pada waktu itu tidak ditolak (akan diperkenankan)",
+   "rujukan": "At-Tirmizi, Abu Daud, Ahmad. Lihat: Irwa' al-Ghalil 1/262",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 27,
+   "arab": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْني مِنْ خَطَايَايَ، بِالثَّلْجِ وَالْماءِ وَالْبَرَدِ",
+   "maksud": "Ya Allah, jauhilah di antaraku dan kesalahanku seperti Engkau jauhkan di antara timur dan barat. Ya Allah, sucikanlah aku dari kesalahanku seperti dibersihkan kain yang putih dari kekotoran. Ya Allah, bersihkanlah aku dari kesalahanku dengan air salji, air dan air sejuk.",
+   "rujukan": "Al-Bukhari 1/181, Muslim 1/419",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 28,
+   "arab": "سُبْحانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلاَ إِلَهَ غَيْرُكَ",
+   "maksud": "Maha Suci Engkau Ya Allah dengan memujiMu, berkat namaMu, tinggi kemulianMu dan tiada Tuhan yang berhak disembah selainMu",
+   "rujukan": "Dikeluarkan oleh Ashab As-Sunan Al-Arbaah. Lihat: Sahih At-Tirmizi 1/77, Sahih Ibnu Majah 1/135",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 29,
+   "arab": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفَاً وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلاَتِي، وَنُسُكِي، وَمَحْيَايَ، وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لاَ شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ. اللَّهُمَّ أَنْتَ المَلِكُ لاَ إِلَهَ إِلاَّ أَنْتَ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي فَاغْفِرْ لِي ذُنُوبي جَمِيعَاً إِنَّهُ لاَ يَغْفِرُ الذُّنوبَ إِلاَّ أَنْتَ. وَاهْدِنِي لِأَحْسَنِ الأَخْلاقِ لاَ يَهْدِي لِأَحْسَنِها إِلاَّ أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا، لاَ يَصْرِفُ عَنِّي سَيِّئَهَا إِلاَّ أَنْتَ، لَبَّيْكَ وَسَعْدَيْكَ، وَالخَيْرُ كُلُّهُ بِيَدَيْكَ، وَالشَّرُّ لَيْسَ إِلَيْكَ، أَنَا بِكَ وَإِلَيْكَ، تَبارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتوبُ إِلَيْكَ",
+   "maksud": "Aku menghadapkan mukaku kepada Tuhan pencipta langit dan bumi dengan berpegang pada agama yang lurus dan aku bukan daripada golongan orang-orang musyrik. Sesungguhnya solatku, ibadatku dan hidupku serta matiku adalah untuk Allah, Tuhan sekalian alam, tiada sekutu bagiNya dan untuk itu aku diperintahkan dan aku termasuk daripada golongan orang muslimin. Ya Allah, Engkau adalah pemerintah, tiada Tuhan yang berhak disembah melainkan Engkau. Engkau Tuhanku dan aku hambaMu, aku telah menzalimi diriku dan mengakui kesalahanku, maka ampunilah semua kesalahanku. Sesungguhnya tiada yang boleh mengampuni kesalahan selain Engkau. Tunjukkan kepadaku akhlak yang baik, tidak ada yang boleh menunjukkan kepadanya kecuali Engkau. Hindarkan aku dari akhlak yang jahat, tiada yang boleh menghindarkanku daripadanya kecuali Engkau. Aku sahut seruanMu, dengan kegembiraan yang berganda-ganda, seluruh kebaikan di kedua tanganMu. Kejahatan tidak ada padaMu. Aku hidup dengan pertolonganMu dan untukMu. Maha Suci Engkau dan Maha Tinggi, aku memohon keampunanMu dan aku bertaubat kepadaMu",
+   "rujukan": "Muslim 1/534",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 30,
+   "arab": "اللَّهُمَّ رَبَّ جِبْرَائِيلَ، وَمِيْكَائِيلَ، وَإِسْرَافِيلَ، فَاطِرَ السَّمَوَاتِ وَالأَرْضِ، عَالِمَ الغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ. اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقيمٍ",
+   "maksud": "Ya Allah, Tuhan Jibrail, Mikail dan Israfil. Pencipta langit dan bumi, Yang mengetahui yang ghaib dan yang nyata, Engkaulah yang menghakimi di antara hambaMu dalam setiap perkara yang mereka perselisihkan. Pimpinlah aku di dalam perselisihan itu ke arah kebenaran dengan keizinanMu, sesungguhnya Engkau memimpin orang yang Engkau kehendaki ke jalan yang lurus",
+   "rujukan": "Muslim 1/534",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 31,
+   "arab": "اللَّهُ أَكْبَرُ كَبِيرَاً، اللَّهُ أَكْبَرُ كَبِيراً، اللَّهُ أَكْبَرُ كَبِيراً، وَالْحَمْدُ لِلَّهِ كَثيراً، وَالْحَمْدُ لِلَّهِ كَثيراً، وَالْحَمْدُ لِلَّهِ كَثيراً، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلاً {ثَلاثاً} أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ: مِنْ نَفْخِهِ، وَنَفْثِهِ، وَهَمْزِهِ",
+   "maksud": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar, segala puji bagi Allah dengan pujian yang banyak, segala puji bagi Allah dengan pujian yang banyak, Maha suci Allah pada waktu pagi dan petang (tiga kali). Aku berlindung dengan Allah daripada syaitan yang direjam, godaannya, tiupannya dan rayuannya",
+   "rujukan": "Abu Daud 1/203, Ibnu Majah 1/265, Ahmad 4/85 dan Muslim 1/420 dari Ibnu Umar r.a. seumpamanya dan terdapat kisah padanya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 32,
+   "arab": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، [وَلَكَ الْحَمْدُ أَنْتَ رَبُّ السَّمَواتِ وَالأَرْضِ وَمَنْ فِيهِنَّ] [وَلَكَ الْحَمْدُ لَكَ مُلْكُ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ] [وَلَكَ الْحَمْدُ أَنْتَ مَلِكُ السَّمَوَاتِ وَالأَرْضِ] [وَلَكَ الْحَمْدُ] [أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَقَوْلُكَ الْحَقُّ، وَلِقاؤُكَ الْحَقُّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمحَمَّدٌ ﷺ حَقٌّ، وَالسّاعَةُ حَقٌّ] [اللَّهُمَّ لَكَ أَسْلَمتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَبِكَ آمَنْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خاصَمْتُ، وَإِلَيْكَ حاكَمْتُ. فَاغْفِرْ لِي مَا قَدَّمْتُ، وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ، وَمَا أَعْلَنْتُ] [وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي] [أَنْتَ المُقَدِّمُ، وَأَنْتَ المُؤَخِّرُ لاَ إِلَهَ إِلاَّ أَنْتَ] [أَنْتَ إِلَهِي لاَ إِلَهَ إِلاَّ أَنْتَ] [وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ]",
+   "maksud": "Bacaan ini dibaca oleh Rasulullah ﷺ apabila Baginda bangun bertahajud pada waktu malam.\n\nYa Allah, bagiMu segala kepujian, Engkaulah (pemberi) cahaya (kepada) langit dan bumi serta segala yang ada di dalamnya. Bagi Engkau kepujian, Engkaulah Tuhan di langit dan di bumi dan segala yang terkandung padanya. Bagi Engkau kepujian, kepunyaan Engkau kerajaan di langit dan di bumi dan segala yang terkandung padanya. Bagi Engkau kepujian, Engkaulah penguasa langit dan bumi. Bagi Engkau kepujian, Engkau Yang Maha Benar. Janji Engkau adalah benar, percakapan Engkau adalah benar, pertemuan denganMu adalah benar, syurga adalah benar, neraka adalah benar, Nabi-nabi adalah benar, Nabi Muhammad ﷺ adalah benar dan hari kiamat adalah benar. Ya Allah, kepadaMu aku berserah, kepadaMu aku bertawakkal, denganMu aku beriman, kepadaMu aku bertaubat, dengan pertolonganMu aku berhujjah dan ke arah Engkau aku membuat keputusan. Ampunilah dosaku yang terdahulu dan terkemudian, yang aku sembunyikan dan aku zahirkan. Engkaulah yang terawal dan terakhir, tiada Tuhan yang berhak disembah melainkan Engkau, Engkaulah Tuhanku, tiada Tuhan yang berhak disembah melainkan Engkau.",
+   "rujukan": "Al-Bukhari serta Fathul Bari 3/3, 11/116, 13/371, 423, 465, Muslim 1/532 dengan ringkas seumpamanya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 33,
+   "arab": "سُبْحانَ رَبِّيَ الْعَظِيمِ",
+   "maksud": "Maha Suci Tuhanku yang Maha Agung (tiga kali)",
+   "rujukan": "Ahlu as-Sunan dan Ahmad. Lihat: Sahih At-Tirmizi 1/83",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 34,
+   "arab": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+   "maksud": "Maha Suci Engkau Ya Allah Ya Tuhan kami dan segala puji untukMu, Ya Allah, ampunilah daku",
+   "rujukan": "Al-Bukhari 1/99, Muslim 1/350",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 35,
+   "arab": "سُبُّوُحٌ، قُدُّوسٌ، رَبُّ المَلاَئِكَةِ وَالرُّوحِ",
+   "maksud": "Maha Suci Tuhan dari segala keaiban, Yang Maha Suci, Tuhan malaikat dan roh",
+   "rujukan": "Muslim 1/353, Abu Daud 1/230",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 36,
+   "arab": "اللَّهُمَّ لَكَ رَكَعْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، خَشَعَ لَكَ سَمْعِي، وَبَصَرِي، وَمُخِّي، وَعَظْمِي، وَعَصَبِي، [وَمَا استَقَلَّتْ بِهِ قَدَمِي]",
+   "maksud": "Ya Allah, kepadaMu aku rukuk dan denganMu aku beriman, kepadaMu aku berserah, telah tunduk khusyuk kepadaMu pendengaranku, penglihatanku, akal fikiranku, tulang dan urat sarafku dan segala yang terdiri dengan kakiku",
+   "rujukan": "Muslim 1/534, Sunan empat kecuali Ibnu Majah",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 37,
+   "arab": "سُبْحَانَ ذِي الْجَبَرُوتِ، وَالْمَلَكُوتِ، وَالْكِبْرِيَاءِ، وَالْعَظَمَةِ",
+   "maksud": "Maha Suci Tuhan yang mempunyai kekuasaan dan kerajaan, kebesaran dan keagungan",
+   "rujukan": "Abu Daud 1/230, An-Nasai, Ahmad. Sanadnya: Hasan",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 38,
+   "arab": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+   "maksud": "Allah telah mendengar orang-orang yang memujiNya",
+   "rujukan": "Al-Bukhari serta Fathul Bari 2/282",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 39,
+   "arab": "رَبَّنَا وَلَكَ الْحَمْدُ، حَمْداً كَثيراً طَيِّباً مُبارَكاً فِيهِ",
+   "maksud": "Wahai Tuhan kami, bagi Engkau segala pujian, pujian yang banyak, elok dan mengandungi keberkatan padanya",
+   "rujukan": "Al-Bukhari serta Fathul Bari 2/284",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 40,
+   "arab": "مِلْءَ السَّمَوَاتِ وَمِلْءَ الأَرْضِ، وَمَا بَيْنَهُمَا، وَمِلْءَ مَا شِئْتَ مِنْ شَيءٍ بَعْدُ. أَهلَ الثَّناءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ. اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعْتَ، وَلاَ يَنْفَعُ ذَا الجَدِّ مِنْكَ الجَدُّ",
+   "maksud": "(Aku memujiMu) dengan pujian sepenuh langit dan bumi dan segala yang ada di antara keduanya dan sepenuh yang Engkau kehendaki dari sesuatu selepas itu. Tuhan yang berhak dipuji dan Yang Mulia. Inilah sebenarnya yang berhak dikatakan oleh hamba dan kami semua bagi Engkau adalah hamba. Ya Allah, tiada yang dapat menegah sesuatu yang Engkau berikan dan tiada yang mampu memberi sesuatu yang telah Engkau tegahkan dan tidak bermanfaat orang yang mempunyai kelebihan (harta, keturunan, kekuasaan) dengan kelebihannya itu daripada kekuasaan Engkau",
+   "rujukan": "Muslim 1/346",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 41,
+   "arab": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+   "maksud": "Maha Suci Tuhanku Yang Maha Tinggi (tiga kali)",
+   "rujukan": "Ahlu as-Sunan dan Ahmad. Lihat: Sahih At-Tirmizi 1/83",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 42,
+   "arab": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+   "maksud": "Maha Suci Engkau Ya Allah, Ya Tuhan kami dan dengan memujiMu Ya Allah, ampunilah daku",
+   "rujukan": "Al-Bukhari 1/99 dan Muslim 1/350",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 43,
+   "arab": "سُبوحٌ، قُدُّوسٌ، رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+   "maksud": "Maha Suci Tuhan daripada segala keaiban, Yang Maha Suci, Tuhan Malaikat dan roh",
+   "rujukan": "Muslim 1/533, Abu Daud 1/230",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 44,
+   "arab": "اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسنُ الْخَالِقينَ",
+   "maksud": "Ya Allah, kepadaMu aku sujud, kepadaMu aku beriman dan kepadaMu aku berserah. Aku sujudkan wajahku ini kepada Yang menciptanya dan membentuk rupa serta membuka pendengarannya dan penglihatannya. Maha Suci Allah sebaik-baik Pencipta",
+   "rujukan": "Muslim 1/534",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 45,
+   "arab": "سُبْحَانَ ذِي الْجَبَرُوتِ، وَالْمَلَكُوتِ، وَالْكِبْرِيَاءِ، وَالْعَظَمَةِ",
+   "maksud": "Maha Suci Tuhan Yang mempunyai kekuasaan dan kerajaan serta kebesaran dan keagungan",
+   "rujukan": "Abu Daud [873]1/230, Ahmad, An-Nasai, Sahih Abu Daud 1/166",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 46,
+   "arab": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلاَنِيَّتَهُ وَسِرَّهُ",
+   "maksud": "Ya Allah, ampunilah dosaku seluruhnya, yang kecil dan yang besar, yang awal dan yang akhir, yang nyata dan yang terselindung",
+   "rujukan": "Muslim 1/350",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 47,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لاَ أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+   "maksud": "Ya Allah, aku berlindung dengan keredhaanMu dari kemurkaanMu dan dengan keampunanMu dari balasanMu dan aku berlindung denganMu bahawa aku tidak dapat memuji Engkau seperti Engkau memuji ke atas diri Engkau Sendiri",
+   "rujukan": "Muslim 1/352",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 48,
+   "arab": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+   "maksud": "Ya Tuhanku, ampunilah aku, ampunilah aku",
+   "rujukan": "Abu Daud 1/231. Lihat: Sahih Ibnu Majah 1/148",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 49,
+   "arab": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي، وَارْفَعْنِي",
+   "maksud": "Ya Allah, ampunilah aku, kasihanilah aku, pimpinlah aku, tambahkanlah untukku, selamatkanlah aku, kurniakanlah rezeki kepadaku dan angkatlah darjatku",
+   "rujukan": "Ahlu as-Sunan kecuali An-Nasai. Lihat: Sahih At-Tirmizi 1/90, Sahih Ibnu Majah 1/148",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 50,
+   "arab": "سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ، ﴿فَتَبارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ﴾",
+   "maksud": "Aku sujudkan wajahku ini kepada yang menciptanya dan membentuk rupanya dan yang membuka pendengarannya dan penglihatannya. Maha Suci Allah sebaik-baik Pencipta",
+   "rujukan": "At-Tirmizi 2/474, Ahmad 6/30, Al-Hakim dengan menghukumnya sahih dan disokong oleh Az-Zahabi 1/220, tambahan daripadanya.",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 51,
+   "arab": "اللَّهُمَّ اكْتُبْ لِي بِهَا عِنْدَكَ أَجْراً، وَضَعْ عَنِّي بِهَا وِزْراً، وَاجْعَلْهَا لِي عِنْدَكَ ذُخْراً، وَتَقَبَّلْهَا مِنِّي كَمَا تَقَبَّلْتَهَا مِنْ عَبْدِكَ دَاوُدَ",
+   "maksud": "Ya Allah, tuliskan bagiku dengannya (membaca Al-Quran) di sisi Engkau pahala, hapuskanlah dengannya dosaku, jadikanlah ia sebagai simpanan bagiku disisiMu dan Engkau terimalah ia dariku seperti Engkau menerimanya dari hambaMu Daud",
+   "rujukan": "At-Tirmizi 2/473, Al-Hakim dengan menghukumnya: Sahih dan disokong oleh Az-Zahabi 1/219",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 52,
+   "arab": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَواتُ، وَالطَّيِّباتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ. أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسولُهُ",
+   "maksud": "Semua penghormatan milik Allah. Begitu juga kesejahteraan dan kebaikan. Selawat dan salam ke atas engkau wahai Nabi serta rahmat Allah dan berkatnya keatasmu. Salam sejahtera ke atas kita dan hamba Allah yang soleh. Aku mengaku bahawa tiada Tuhan yang berhak disembah melainkan Allah dan aku mengaku bahawa Muhammad itu hambaNya dan utusanNya",
+   "rujukan": "Al-Bukhari serta Fathul Bari 1/13, Muslim 1/301",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 53,
+   "arab": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "maksud": "Ya Allah selawat dan salam ke atas Nabi Muhammad dan ke atas keluarga Baginda seperti Engkau kurniakan kepada Nabi Ibrahim dan keluarganya. Sesungguhnya Engkaulah Yang Maha Terpuji dan Yang Maha Mulia. Ya Allah, berkatilah ke atas Nabi Muhammad dan ke atas keluarga Baginda seperti yang telah Engkau berkati ke atas Nabi Ibrahim dan keluarganya. Sesungguhnya Engkaulah Yang Maha Terpuji dan Yang Maha Mulia",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/408",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 54,
+   "arab": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى أَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ. وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى أَزْواجِهِ وَذُرِّيَّتِهِ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ. إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "maksud": "Ya Allah, selawat dan salam ke atas Nabi Muhammad, isteri-isterinya dan keturunannya seperti Engkau telah kurniakan kepada Nabi Ibrahim. Berkatilah ke atas Nabi Muhammad, isteri-isterinya dan keturunannya seperti yang telah Engkau berkati ke atas Nabi Ibrahim dan keluarganya. Sesungguhnya Engkaulah Yang Maha Terpuji lagi Maha Mulia",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/407, Muslim 1/306, lafaz hadis darinya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 55,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+   "maksud": "Ya Allah, aku berlindung denganMu daripada azab kubur, aku berlindung denganMu daripada azab neraka jahanam, aku berlindung denganMu daripada fitnah kehidupan dan kematian dan aku berlindung denganMu daripada fitnah Al-Masih Dajjal",
+   "rujukan": "Al-Bukhari 2/102, Muslim 1/412, lafaz hadis darinya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 56,
+   "arab": "اللَّهُمَّ إِنِّي أَعوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ. اللَّهُمَّ إِنِّي أَعوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+   "maksud": "Ya Allah, aku berlindung denganMu daripada azab kubur, aku berlindung denganMu daripada fitnah Al-Masih Dajjal dan aku berlindung denganMu daripada fitnah yang hidup dan yang mati. Ya Allah, aku berlindung denganMu daripada dosa dan hutang",
+   "rujukan": "Al-Bukhari 1/202, Muslim 1/412",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 57,
+   "arab": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْماً كَثِيراً، وَلاَ يَغْفِرُ الذُّنوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفورُ الرَّحيمُ",
+   "maksud": "Ya Allah, aku telah banyak menzalimi diriku dan tidak ada yang mengampunkan dosa kecuali Engkau. Ampunilah aku dengan keampunan daripadaMu dan kasihanilah aku. Sesungguhnya Engkau Maha Pengampun lagi Maha Mengasihani",
+   "rujukan": "Al-Bukhari 8/168, Muslim 4/2078",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 58,
+   "arab": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ، وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ، وَمَا أَعْلَنْتُ، وَمَا أَسْرَفْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي. أَنْتَ الْمُقَدِّمُ، وَأَنْتَ الْمُؤَخِّرُ لاَ إِلَهَ إِلاَّ أَنْتَ",
+   "maksud": "Ya Allah, ampunkanlah dosaku yang dahulu dan yang kemudian, yang aku sembunyikan dan aku zahirkan, yang aku terlanjur dan yang Engkau lebih mengetahui mengenainya dariku. Engkaulah yang dahulu dan Engkaulah yang kemudian. Tiada Tuhan yang berhak disembah melainkan Engkau",
+   "rujukan": "Muslim 1/534",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 59,
+   "arab": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبادَتِكَ",
+   "maksud": "Ya Allah, bantulah aku dalam mengingatiMu dan bersyukur kepadaMu serta melakukan ibadat yang terbaik kepadaMu",
+   "rujukan": "Abu Daud 2/86, An-Nasai 3/53, Sahih Abu Daud 1/284",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 60,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ مِنْ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا وَعَذَابِ الْقَبْرِ",
+   "maksud": "Ya Allah, aku berlindung denganMu daripada sifat bakhil, aku berlindung denganMu daripada menjadi pengecut, aku berlindung denganMu daripada dikembalikan dalam keadaan amat tua (nyanyuk), aku berlindung denganMu daripada fitnah dunia dan aku berlindung denganMu daripada azab kubur",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/35",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 61,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+   "maksud": "Ya Allah, aku memohon daripadaMu syurga dan aku berlindung denganMu daripada neraka",
+   "rujukan": "Abu Daud. Lihat: Sahih Ibnu Majah 2/328",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 62,
+   "arab": "اللَّهُمَّ بِعِلْمِكَ الغَيْبَ وَقُدْرَتِكَ عَلَى الْخَلقِ أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْراً لِي، وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْراً لِي، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ، وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ، وَأَسْأَلُكَ الْقَصْدَ فِي الْغِنَى وَالْفَقْرِ، وَأَسْأَلُكَ نَعِيماً لاَ يَنْفَدُ، وَأَسْأَلُكَ قُرَّةَ عَيْنٍ لاَ تَنْقَطِعُ، وَأَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ، وَأَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ، وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ، وَالشَّوْقَ إِلَى لِقائِكَ فِي غَيرِ ضَرَّاءَ مُضِرَّةٍ، وَلاَ فِتْنَةٍ مُضِلَّةٍ، اللَّهُمَّ زَيِّنَا بِزِينَةِ الإِيمَانِ، وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ",
+   "maksud": "Ya Allah, dengan pengetahuan Engkau terhadap perkara yang ghaib dan kekuasaan Engkau ke atas makhluk, hidupkanlah aku sekiranya Engkau mengetahui hidup itu lebih baik bagiku dan matikanlah aku sekiranya Engkau mengetahui mati itu lebih baik bagiku. Ya Allah, aku memohon daripadaMu sifat takutkan Engkau sama ada dalam keadaan sembunyi atau nyata. Aku memohon kata-kata yang benar ketika redha dan semasa marah, aku memohon kepadaMu kesederhanaan semasa susah atau senang, aku memohon kepadaMu nikmat yang tidak berkurangan, aku memohon kepadaMu zuriat yang sejuk dipandang mata dan tidak akan putus, aku memohon kepadaMu keredhaan selepas ditakdirkan (terjadi sesuatu), aku memohon kepadaMu kehidupan yang baik selepas mati, aku memohon kepadaMu kelazatan melihat wajahMu, kerinduan untuk bertemu denganMu tanpa kesusahan yang memudharatkan dan fitnah yang menyesatkan. Ya Allah, hiasilah kami dengan perhiasan iman dan jadikanlah kami petunjuk kepada orang yang mendapat petunjuk",
+   "rujukan": "An-Nasai 3/54-55, Ahmad 4/364. Sahih An-Nasai 1/281",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 63,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ يَا أَللَّهُ بِأَنَّكَ الْوَاحِدُ الْأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يولَدْ، وَلَمْ يَكنْ لَهُ كُفُواً أَحَدٌ، أَنْ تَغْفِرَ لِي ذُنُوبِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِّيمُ",
+   "maksud": "Ya Allah, sesungguhnya aku memohon kepadaMu bahawa aku telah mengaku bahawa Engkaulah Tuhan yang Esa, yang bergantung padaNya setiap sesuatu, yang tidak beranak dan diperanakkan, tidak ada seorang pun yang setara denganNya, agar Engkau mengampuni dosa-dosaku. Sesungguhnya Engkau Maha Pengampun lagi Maha Mengasihani",
+   "rujukan": "An-Nasai 3/52 dengan lafaznya, Ahmad 4/338. Sahih An-Nasai 1/280",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 64,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ لَا إِلَهَ إِلاَّ أَنْتَ وَحْدَكَ لاَ شَرِيكَ لَكَ، الْمَنَّانُ، يَا بَدِيعَ السَّمَوَاتِ وَالْأَرْضِ يَا ذَا الْجَلاَلِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+   "maksud": "Ya Allah, aku memohon kepadaMu, sesungguhnya bagi Engkaulah kepujian, tiada Tuhan yang berhak disembah melainkan Engkau, Engkau Yang Esa tiada sekutu bagi Engkau, Yang Menganugerahi, Yang Mengadakan langit dan bumi, Yang mempunyai Kebesaran dan Kemuliaan. Wahai Tuhan Yang Tetap Hidup, Yang Kekal mentadbir selama-lamanya, aku memohon kepadaMu syurga dan aku berlindung denganMu daripada neraka",
+   "rujukan": "Ahlu as-Sunan. Lihat: Sahih Ibnu Majah 2/329",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 65,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ الْأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُواً أَحَدٌ",
+   "maksud": "Ya Allah, aku memohon kepadaMu, sesungguhnya aku telah mengaku bahawa Engkaulah Tuhan yang Esa, tiada Tuhan yang berhak disembah melainkan Engkau yang Esa, yang bergantung padaNya setiap sesuatu, Yang tidak beranak dan diperanakkan dan tidak ada seorang pun yang setara denganNya",
+   "rujukan": "Abu Daud 2/62, At-Tirmizi 5/515, Ibnu Majah 2/1267, Ahmad 5/360. Lihat: Sahih Ibnu Majah 2/329, Sahih At-Tirmizi 3/163",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 66,
+   "arab": "أَسْتَغْفِرُ اللَّهَ {ثَلاَثاً} اللَّهُمَّ أَنْتَ السَّلاَمُ، وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالْإِكْرَامِ",
+   "maksud": "Aku memohon keampunanMu Ya Allah (Tiga kali)\n\nYa Allah, Engkau sejahtera daripada segala keaiban, daripada Engkaulah (datangnya) kesejahteraan, bertambah-tambah berkatMu ya Allah, Tuhan Yang mempunyai Kebesaran dan Kemuliaan",
+   "rujukan": "Muslim 1/414",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 67,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ {ثلاثاً} ، اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعْتَ، وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْكَ الجَدُّ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu bagiNya, bagiNya kekuasaan dan pujian dan Dia berkuasa di atas setiap sesuatu. Ya Allah, tiada yang dapat menegah sesuatu yang telah Engkau berikan dan tiada yang mampu memberi sesuatu yang telah Engkau tegahkan dan tiadalah bermanfaat orang yang mempunyai kelebihan (harta, keturunan, kekuasaan) dengan kelebihannya itu daripada kekuasaan Engkau",
+   "rujukan": "Al-Bukhari 1/255, Muslim 1/414",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 68,
+   "arab": "لَا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ، وَلاَ نَعْبُدُ إِلاَّ إِيَّاهُ, لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلاَّ اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الكَافِرُونَ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu bagiNya, bagiNya kerajaan, bagiNya kepujian dan Dia berkuasa di atas setiap sesuatu. Tiada daya dan upaya kecuali dengan pertolongan Allah, tiada Tuhan yang berhak disembah melainkan Allah dan kami tidak menyembah kecuali kepadaNya. BagiNya segala nikmat, bagiNya segala kelebihan dan bagiNya pujian yang elok. Tiada Tuhan yang berhak disembah melainkan Allah dalam keadaan mengikhlaskan ibadat kepadaNya walaupun dibenci oleh orang-orang kafir",
+   "rujukan": "Muslim 1/415",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 69,
+   "arab": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ {ثلاثاً وثلاثين} لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "maksud": "Maha Suci Allah, segala puji bagi Allah, dan Allah Maha Besar (tiga puluh tiga kali)\n\nTiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu bagiNya, bagiNya kekuasaan dan pujian dan Dia berkuasa ke atas setiap sesuatu",
+   "rujukan": "Muslim 1/418",
+   "kali": 33,
+   "audio": true
+  },
+  {
+   "id": 70,
+   "arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُواً أَحَدٌ﴾، بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾،بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَ النَّاسِ﴾ بَعْدَ كُلِّ صَلاَةٍ",
+   "maksud": "Tiga surah berikut dibaca sekali selepas solat Zohor, Asar dan Isyak, dan tiga kali selepas solat Subuh dan Maghrib.\n\n(1) Al-Ikhlas\n(2) Al-Falaq\n(3) An-Naas\n\nMaksudnya:\nAl-Ikhlas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): (Tuhanku) ialah Allah Yang Maha Esa. Allah yang menjadi tumpuan sekalian makhluk untuk memohon sebarang hajat. Dia tidak beranak dan Dia pula tidak diperanakkan dan tidak ada seseorang pun yang serupa denganNya.\n\nAl-Falaq: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan yang menguasai waktu subuh dan aku berlindung daripada kejahatan sekalian makhluk, dan daripada kejahatan malam apabila ia gelap-gelita dan daripada kejahatan tukang-tukang sihir yang menghembus pada simpulan-simpulan (dan ikatan-ikatan), serta dari kejahatan orang yang dengki apabila dia melakukan hasad dengki.\n\nAn-Nas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan (yang memelihara dan menguasai) sekalian manusia. Yang Memerintah sekalian manusia. Tuhan yang berhak disembah oleh sekalian manusia. Dari kejahatan (bisikan) syaitan yang biasa bersembunyi. Yang membisikkan (kejahatan) ke dalam hati manusia. (Iaitu pembisik dan penghasut) dari kalangan jin dan manusia.",
+   "rujukan": "Abu Daud 2/86, An-Nasai 3/68. Lihat: Sahih At-Tirmizi 2/8. Tiga surah ini dikenali dengan 'Al-Mu'awwizat'. Fathul Bari 9/62",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 71,
+   "arab": "﴿اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَلاَ نَوْمٌ لَّهُ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلاَ يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلاَّ بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَوَاتِ وَالأَرْضَ وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾ عَقِبَ كلِّ صَلاَةٍ",
+   "maksud": "Sunnah untuk membaca Ayat Kursi selepas setiap solat\n\n[Surah Al-Baqarah, ayat 255]\n\nMaksudnya:\nAllah, tiada Tuhan yang berhak disembah melainkan Dia, Yang Tetap hidup, Yang Kekal selama-lamanya mentadbirkan (sekalian makhlukNya). Yang tidak mengantuk usahkan tidur. Yang memiliki segala yang ada di langit dan yang ada di bumi. Tiada sesiapa yang dapat memberi syafaat (pertolongan) di sisiNya melainkan dengan izinNya, Yang Mengetahui segala yang ada di hadapan mereka dan segala yang ada di belakang mereka, sedang mereka tidak mengetahui sesuatu pun dari (kandungan) ilmu Allah melainkan perkara yang Allah kehendaki (memberitahu kepadanya). Luasnya Kursi Allah meliputi langit dan bumi dan tiadalah menjadi keberatan kepada Allah menjaga serta memelihara keduanya dan Dialah Yang Maha Tinggi (darjat kemuliaanNya), lagi Maha Besar (kekuasaanNya).",
+   "rujukan": "An-Nasai dalam Amal al-Yaum wa al-Lailah No. 100, Ibnu As-Sunni No. 121. Al-Albani, Sahih Al-Jami' 5/339, Silsilah al-Ahadis as-Sahihah 2/697 No. 972",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 72,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ {عَشْرَ مَرّاتٍ بَعْدَ صَلاةِ الْمَغْرِبِ وَالصُّبْحِ}",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu bagiNya, bagiNya kekuasaan dan pujian, Dialah yang menghidupkan dan mematikan dan Dia berkuasa ke atas setiap sesuatu (Dibaca sepuluh kali setiap lepas solat Maghrib dan Subuh)",
+   "rujukan": "At-Tirmizi 5/515, Ahmad 4/227. Lihat takhrijnya dalam Zadul Ma'ad 1/300",
+   "kali": 10,
+   "audio": true
+  },
+  {
+   "id": 73,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً {بَعْدَ السّلامِ مِنْ صَلاَةِ الفَجْرِ}",
+   "maksud": "Ya Allah, aku memohon daripadaMu ilmu yang bermanfaat, rezeki yang baik dan amalan yang diterima (Dibaca selepas salam pada solat Subuh)",
+   "rujukan": "Ibnu Majah dan lainnya. Lihat: Sahih Ibnu Majah 1/152, Majma' az-Zawaid 10/111",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 74,
+   "arab": "{قَالَ جَابرُ بْنُ عَبْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُمَا: كَانَ رسُولُ اللَّهِ ﷺ يُعَلِّمُنَا الْاسْتِخَارَةَ فِي الْأُمُورِ كُلِّهَا كَمَا يُعَلِّمُنَا السُّورَةَ مِنَ الْقُرْآنِ، يَقُولُ:} إِذَا هَمَّ أَحَدُكُمْ بِالْأَمْرِ فَلْيَرْكَعْ رَكْعَتَيْنِ مِنْ غَيْرِ الْفَرِيضَةِ، ثُمَّ لْيَقُلْ: اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ العَظِيمِ؛ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ، وَتَعْلَمُ وَلاَ أَعْلَمُ، وَأَنْتَ عَلاَّمُ الغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأمْرَ - وَيُسَمِّي حَاجَتَهُ - خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي – أَوْ قَالَ: عَاجِلِهِ وَآجِلِهِ - فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي – أَوْ قَالَ: عَاجِلِهِ وَآجِلِهِ – فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ {وَمَا نَدِمَ مَنِ اسْتَخَارَ الْخَالِقَ، وَشَاوَرَ الْمَخْلُوقِينَ الْمُؤْمِنِينَ وَتَثَبَّتَ فِي أَمْرِهِ، فَقَدْ قَالَ اللَّه تعالى:} ﴿وَشاوِرْهُمْ فِي الْأَمْرِ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ﴾",
+   "maksud": "Kata Jabir bin Abdullah r.a.: \"Rasulullah ﷺ mengajar kami beristikharah dalam semua pekerjaan seperti Baginda mengajar kami satu surah dari Al-Quran, sabdanya: Apabila seseorang kamu mempunyai rancangan untuk melakukan sesuatu hendaklah dia melakukan solat sunat dua rakaat, kemudian bacalah doa ini:\n\nYa Allah, aku memohon petunjuk daripadaMu dan ilmuMu dan aku memohon ketentuan daripadaMu dengan kekuasaanMu dan aku memohon daripadaMu akan limpah kurniaanMu yang besar. Sesungguhnya Engkau Maha Berkuasa sedangkan aku tidak berkuasa dan Engkau Maha Mengetahui sedangkan aku tidak mengetahui dan engkaulah Yang Maha Mengetahui segala perkara yang ghaib. Ya Allah, seandainya Engkau mengetahui bahawasanya urusan ini (sebutkan....) adalah baik bagiku pada agamaku, kehidupanku dan kesudahan urusanku sama ada cepat atau lambat, takdirkanlah ia bagiku dan permudahkanlah serta berkatkanlah bagiku padanya dan seandainya Engkau mengetahui bahawa urusan ini (sebutkan...) mendatangkan keburukan bagiku pada agamaku, kehidupanku dan kesudahan urusanku cepat atau lambat, maka jauhkanlah ia daripadaku dan jauhkanlah aku daripadanya dan takdirkanlah kebaikan untukku dalam sebarang keadaan sekalipun kemudian redhailah aku seadanya (sebutkan urusan yang dimaksudkan di tempat yang bertitik).\n\nTidak akan menyesal sesiapa yang bertanyakan penciptanya dan berbincang dengan orang-orang mukmin kemudian berhati-hati dalam menangani persoalannya, Allah telah berfirman:\n\nDan berbincanglah dengan mereka (para sahabat) dalam urusan itu (peperangan ekonomi, politik, dll). Apabila kamu telah membulatkan tekad, bertawakallah kepada Allah",
+   "rujukan": "Al-Bukhari 7/162, Surah Ali 'Imran, ayat 159",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 75,
+   "arab": "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ ﴿اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَلاَ نَوْمٌ لَّهُ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلاَ يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلاَّ بِمَا شَاء وَسِعَ كُرْسِيُّهُ السَّمَوَاتِ وَالْأَرْضَ وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾",
+   "maksud": "Sesiapa yang membacanya (Ayat Kursi) pada waktu pagi dipelihara dari gangguan jin hingga petang dan sesiapa yang membacanya pada waktu petang dipelihara dari gangguan jin hingga pagi\n\nMaksudnya:\nAllah, tiada Tuhan yang berhak disembah melainkan Dia, Yang Tetap hidup, Yang Kekal selama-lamanya mentadbirkan (sekalian makhlukNya). Yang tidak mengantuk usahkan tidur. Yang memiliki segala yang ada di langit dan yang ada di bumi. Tiada sesiapa yang dapat memberi syafaat (pertolongan) di sisiNya melainkan dengan izinNya, Yang Mengetahui segala yang ada di hadapan mereka dan segala yang ada di belakang mereka, sedang mereka tidak mengetahui sesuatu pun dari (kandungan) ilmu Allah melainkan perkara yang Allah kehendaki (memberitahu kepadanya). Luasnya Kursi Allah meliputi langit dan bumi dan tiadalah menjadi keberatan kepada Allah menjaga serta memelihara keduanya dan Dialah Yang Maha Tinggi (darjat kemuliaanNya), lagi Maha Besar (kekuasaanNya).",
+   "rujukan": "Al-Hakim 1/562. Ditashih oleh Al-Albani dalam Sahih at-Targhib wa at-Tarhib 1/273, dan dirujukkan kepada An-Nasai dan at-Tabarani, katanya Isnad at-Tabarani baik",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 76,
+   "arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُواً أَحَدٌ﴾ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَ النَّاسِ﴾ (ثلاثَ مرَّاتٍ)",
+   "maksud": "Baca\n\n1. Surah Al-Ikhlas (Al-Quran: 112)\n2. Surah Al-Falaq (Al-Quran: 113)\n3. Surah An-Nas (Al-Quran: 114)\n\nTiga kali\n\nMaksudnya:\nAl-Ikhlas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): (Tuhanku) ialah Allah Yang Maha Esa. Allah yang menjadi tumpuan sekalian makhluk untuk memohon sebarang hajat. Dia tidak beranak dan Dia pula tidak diperanakkan dan tidak ada seseorang pun yang serupa denganNya.\n\nAl-Falaq: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan yang menguasai waktu subuh dan aku berlindung daripada kejahatan sekalian makhluk, dan daripada kejahatan malam apabila ia gelap-gelita dan daripada kejahatan tukang-tukang sihir yang menghembus pada simpulan-simpulan (dan ikatan-ikatan), serta dari kejahatan orang yang dengki apabila dia melakukan hasad dengki.\n\nAn-Nas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan (yang memelihara dan menguasai) sekalian manusia. Yang Memerintah sekalian manusia. Tuhan yang berhak disembah oleh sekalian manusia. Dari kejahatan (bisikan) syaitan yang biasa bersembunyi. Yang membisikkan (kejahatan) ke dalam hati manusia. (Iaitu pembisik dan penghasut) dari kalangan jin dan manusia.",
+   "rujukan": "Abu Daud 4/322, At-Tirmizi 5/567. Lihat: Sahih At-Tirmizi 3/182",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 77,
+   "arab": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+   "maksud": "Kami hayati pagi kami dan pagi yang penuh Kekuasaan bagi Allah dan segala kepujian bagi Allah, tiada Tuhan yang berhak disembah melainkan Allah yang Esa Yang tiada sekutu bagiNya, bagiNya Kekuasaan dan bagiNya Kepujian dan Dia berkuasa di atas setiap sesuatu. Ya Tuhanku, aku memohon kepadaMu, kebaikan yang terdapat pada hari ini dan kebaikan yang terdapat selepasnya dan aku berlindung denganMu daripada kejahatan yang terdapat pada hari ini dan kejahatan yang berlaku selepasnya, Tuhanku aku berlindung denganMu daripada kemalasan dan terlalu tua, Tuhanku aku berlindung denganMu daripada azab neraka dan azab kubur",
+   "rujukan": "Muslim 4/2088",
+   "kali": 1,
+   "audio": true,
+   "petang": {
+    "arab": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+    "maksud": "Kami hayati petang kami dan petang yang penuh Kekuasaan bagi Allah dan segala kepujian bagi Allah, tiada Tuhan yang berhak disembah melainkan Allah yang Esa Yang tiada sekutu bagiNya, bagiNya Kekuasaan dan bagiNya Kepujian dan Dia berkuasa di atas setiap sesuatu. Ya Tuhanku, aku memohon kepadaMu, kebaikan yang terdapat pada malam ini dan kebaikan yang terdapat selepasnya dan aku berlindung denganMu daripada kejahatan yang terdapat pada malam ini dan kejahatan yang berlaku selepasnya, Tuhanku aku berlindung denganMu daripada kemalasan dan terlalu tua, Tuhanku aku berlindung denganMu daripada azab neraka dan azab kubur"
+   }
+  },
+  {
+   "id": 78,
+   "arab": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+   "maksud": "Ya Allah, denganMu kami hayati waktu pagi kami, denganMu kami hayati waktu petang kami, denganMu kami hidup, denganMu kami mati dan kepadaMu kami akan kembali",
+   "rujukan": "At-Tirmizi 5/466. Lihat: Sahih At-Tirmizi 3/142",
+   "kali": 1,
+   "audio": true,
+   "petang": {
+    "arab": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
+    "maksud": "Ya Allah, denganMu kami hayati waktu petang kami, denganMu kami hayati waktu pagi kami, denganMu kami hidup, denganMu kami mati dan kepadaMu kami akan kembali"
+   }
+  },
+  {
+   "id": 79,
+   "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لاَ يَغْفِرُ الذُّنوبَ إِلاَّ أَنْتَ",
+   "maksud": "Ya Allah, Engkaulah Tuhanku, tidak ada Tuhan yang berhak disembah melainkan Engkau, Engkau telah menjadikanku dan aku adalah hambaMu dan aku di atas perintah dan perjanjianMu sekadar keupayaanku. Aku berlindung denganMu daripada segala kejahatan yang telah aku lakukan, aku mengakui nikmatMu ke atasku dan aku mengaku akan dosaku. Ampunilah dosaku, sesungguhnya tiada yang dapat mengampunkan segala dosa melainkan Engkau",
+   "rujukan": "Al-Bukhari 7/150",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 80,
+   "arab": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلاَئِكَتِكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلاَّ أَنْتَ وَحْدَكَ لاَ شَرِيكَ لَكَ، وَأَنَّ مُحَمَّداً عَبْدُكَ وَرَسُولُكَ",
+   "maksud": "Ya Allah, sesungguhnya pada pagi ini aku mempersaksikan kepadaMu dan aku mempersaksikan Malaikat yang memikul arasyMu, malaikat-malaikat dan semua makhlukMu bahawa sesungguhnya Engkau adalah Tuhan kami. Tidak ada Tuhan yang berhak disembah melainkan Engkau, Yang Esa tidak ada sekutu bagiMu dan sesungguhnya Nabi Muhammad adalah hamba dan rasulMu (Empat kali)",
+   "rujukan": "Abu Daud 4/317, Al-Bukhari dalam Al-Adab al-Mufrad No. 1201, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 9, Ibnu As-Sunni No. 70, kata Ibnu Baz: Sanad An-Nasai dan Abu Daud Hasan, Tuhfatul Akhyar 23",
+   "kali": 4,
+   "audio": true,
+   "petang": {
+    "arab": "اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلاَئِكَتِكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلاَّ أَنْتَ وَحْدَكَ لاَ شَرِيكَ لَكَ، وَأَنَّ مُحَمَّداً عَبْدُكَ وَرَسُولُكَ",
+    "maksud": "Ya Allah, sesungguhnya pada petang ini aku mempersaksikan kepadaMu dan aku mempersaksikan Malaikat yang memikul arasyMu, malaikat-malaikat dan semua makhlukMu bahawa sesungguhnya Engkau adalah Tuhan kami. Tidak ada Tuhan yang berhak disembah melainkan Engkau, Yang Esa tidak ada sekutu bagiMu dan sesungguhnya Nabi Muhammad adalah hamba dan rasulMu (Empat kali)"
+   }
+  },
+  {
+   "id": 81,
+   "arab": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لاَ شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+   "maksud": "Ya Allah, segala nikmat yang aku perolehi pada pagi ini atau segala yang diperolehi pada setiap sesuatu daripada makhlukMu pada pagi ini adalah daripadaMu Yang Esa, tidak ada sekutu bagiMu, maka untukMulah segala pujian dan untukMulah segala kesyukuran",
+   "rujukan": "Abu Daud 4/318, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 7, Ibnu As-Sunni No. 41, Ibnu Hibban 'Mawarid' No. 2361, Ibnu Baz: Hasan, Tuhfatul Akhyar 24",
+   "kali": 1,
+   "audio": true,
+   "petang": {
+    "arab": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لاَ شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+    "maksud": "Ya Allah, segala nikmat yang aku perolehi pada petang ini atau segala yang diperolehi pada setiap sesuatu daripada makhlukMu pada petang ini adalah daripadaMu Yang Esa, tidak ada sekutu bagiMu, maka untukMulah segala pujian dan untukMulah segala kesyukuran"
+   }
+  },
+  {
+   "id": 82,
+   "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لاَ إِلَهَ إِلاَّ أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ القَبْرِ، لاَ إِلَهَ إِلاَّ أَنْتَ",
+   "maksud": "Ya Allah, kurniakanlah kesihatan pada badanku, Ya Allah, kurniakanlah kesihatan pada pendengaranku, Ya Allah, kurniakanlah kesihatan pada penglihatanku, tiada Tuhan yang berhak disembah melainkan Engkau. Ya Allah, aku berlindung denganMu daripada kekufuran dan kefakiran, Ya Allah aku berlindung denganMu daripada azab kubur, tiada Tuhan yang berhak disembah melainkan Engkau (Tiga kali)",
+   "rujukan": "Abu Daud 4/324, Ahmad 5/42, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 22, Ibnu As-Sunni No. 69, Al-Bukhari dalam Al-Adab al-Mufrad, Ibnu Baz: Hasan, Tuhfatul Akhyar 26",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 83,
+   "arab": "حَسْبِيَ اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ عَلَيهِ تَوَكَّلتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+   "maksud": "Cukuplah Allah (sebagai pelindung) bagiku, tiada Tuhan yang berhak disembah melainkan Dia, kepadanyalah aku bertawakkal dan dialah Tuhan yang menguasai Arasy yang agung (Tujuh kali)",
+   "rujukan": "Ibnu As-Sunni No. 71 marfu', Abu Daud 4/321 mauquf. Telah mentashih sanadnya oleh Shu'aib Al-Arnauut. Lihat: Zadul Ma'aad 2/376",
+   "kali": 7,
+   "audio": true
+  },
+  {
+   "id": 84,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ: فِي دِينِي وَدُنْيَايَ وَأَهْلِي، وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَينِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+   "maksud": "Ya Allah, aku memohon kepadaMu keampunan dan kesejahteraan di dunia dan di akhirat, Ya Allah, aku memohon kepadaMu keampunan dan kesejahteraan pada agamaku, duniaku, keluargaku dan hartaku. Ya Allah, tutupkanlah keaiban dan amankanlah diriku daripada rasa takut. Ya Allah, peliharalah diriku dari hadapan dan belakangku, dari kanan dan kiriku serta dari atasku dan aku berlindung dengan keagunganMu daripada diceroboh di sebelah bawahku",
+   "rujukan": "Abu Daud, Ibnu Majah. Lihat: Sahih Ibnu Majah 2/332",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 85,
+   "arab": "اللَّهُمَّ عَالِمَ الغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطانِ وَشَرَكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+   "maksud": "Ya Allah, Tuhan yang mengetahui perkara ghaib dan nyata, Pencipta langit dan bumi, Tuhan setiap sesuatu dan Pemiliknya, aku mengaku bahawa Tiada Tuhan yang berhak disembah melainkan Engkau, aku berlindung denganMu daripada kejahatan diriku dan kejahatan syaitan dan sekutunya dan aku berlindung daripada berusaha untuk melakukan kejahatan terhadap diriku atau aku mendorong orang Islam melakukannya",
+   "rujukan": "At-Tirmizi, Abu Daud. Lihat: Sahih At-Tirmizi 3/142",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 86,
+   "arab": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلاَ فِي السّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+   "maksud": "Dengan Nama Allah yang tidak memberi mudharat bersama namaNya oleh sesuatu di bumi dan tidak juga di langit, Dialah Yang Maha Mendengar lagi Maha Mengetahui (Tiga kali)",
+   "rujukan": "Abu Daud 4/323, At-Tirmizi 5/465, Ibnu Majah dan Ahmad. Lihat: Sahih Ibnu Majah 2/332, Tuhfatul Akhyar 39",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 87,
+   "arab": "رَضِيتُ بِاللَّهِ رَبَّاً، وَبِالْإِسْلاَمِ دِيناً، وَبِمُحَمَّدٍ ﷺ نَبِيّاً",
+   "maksud": "Aku redha Allah sebagai Tuhan, Islam sebagai agama dan Muhammad ﷺ sebagai Nabi (Tiga kali)",
+   "rujukan": "Ahmad 4/337, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 4, Ibnu As-Sunni No. 68, Abu Daud 4/318, At-Tirmizi 5/465, Ibnu Baz: Hasan, Tuhfatul Akhyar 39",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 88,
+   "arab": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغيثُ أَصْلِحْ لِي شَأْنِيَ كُلَّهُ وَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+   "maksud": "Wahai Tuhan yang Tetap Hidup, Yang Kekal memerintah selama-lamanya, dengan rahmatMu aku memohon pertolongan. Perelokkanlah bagiku segala urusanku dan janganlah Engkau biarkan nasibku ditentukan oleh diriku sendiri walaupun sekadar sekelip mata",
+   "rujukan": "Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/545. Lihat: Sahih At-Targhib wa At-Tarhib 1/273",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 89,
+   "arab": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ: فَتْحَهُ، وَنَصْرَهُ، وَنورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ",
+   "maksud": "Kami hayati pagi kami dan pagi yang penuh Kekuasaan bagi Allah Tuhan sekalian alam. Ya Allah, aku memohon kepadaMu kebaikan hari ini, pembukaannya, pertolongannya, cahayanya, berkatnya dan petunjuknya. Aku berlindung denganMu daripada kejahatan hari ini dan yang selepasnya",
+   "rujukan": "Abu Daud 4/322, Kata Al-Arnauut: Sanadnya Hasan. Lihat: Tahqiq Zadul Ma'aad 2/273",
+   "kali": 1,
+   "audio": true,
+   "petang": {
+    "arab": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا",
+    "maksud": "Kami hayati petang kami dan petang yang penuh Kekuasaan bagi Allah Tuhan sekalian alam. Ya Allah, aku memohon kepadaMu kebaikan malam ini, pembukaannya, pertolongannya, cahayanya, berkatnya dan petunjuknya. Aku berlindung denganMu daripada kejahatan malam ini dan yang selepasnya"
+   }
+  },
+  {
+   "id": 90,
+   "arab": "أَصْبَحْنا عَلَى فِطْرَةِ الْإِسْلاَمِ، وَعَلَى كَلِمَةِ الْإِخْلاَصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفاً مُسْلِماً وَمَا كَانَ مِنَ الْمُشرِكِينَ",
+   "maksud": "Kami hayati pagi ini di atas landasan fitrah Islam, di atas kalimah ikhlas dan di atas agama Nabi kami Muhammad ﷺ yang juga agama bapa kami Nabi Ibrahim yang lurus lagi tunduk kepada Allah dan Baginda bukanlah seorang yang musyrik",
+   "rujukan": "Ahmad 3/406, 407, Ibnu As-Sunni dalam Amal al-Yaum wa al-Lailah No. 34. Lihat: Sahih Al-Jami' 4/209",
+   "kali": 1,
+   "audio": true,
+   "petang": {
+    "arab": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلاَمِ، وَعَلَى كَلِمَةِ الْإِخْلاَصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفاً مُسْلِماً وَمَا كَانَ مِنَ الْمُشرِكِينَ",
+    "maksud": "Kami hayati petang ini di atas landasan fitrah Islam, di atas kalimah ikhlas dan di atas agama Nabi kami Muhammad ﷺ yang juga agama bapa kami Nabi Ibrahim yang lurus lagi tunduk kepada Allah dan Baginda bukanlah seorang yang musyrik"
+   }
+  },
+  {
+   "id": 91,
+   "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+   "maksud": "Maha Suci Allah dan segala pujian bagiNya (Seratus kali)",
+   "rujukan": "Muslim 4/2071",
+   "kali": 100,
+   "audio": true
+  },
+  {
+   "id": 92,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa, tiada sekutu bagiNya, bagiNya kekuasaan dan bagiNya kepujian dan Dia berkuasa ke atas setiap sesuatu (Sepuluh kali) atau (Sekali sahaja ketika penat)",
+   "rujukan": "(1) An-Nasai dalam Amal al-Yaum wa al-Lailah No. 24. Lihat: Sahih At-Targhib wa At-Tarhib 1/272, Tuhfatul Akhyar 44. Lihat kelebihannya pada bacaan No. 255\n\n(2) Abu Daud 4/319, Ibnu Majah, Ahmad 4/60. Lihat: Sahih At-Targhib wa At-Tarhib 1/270, Sahih Abu Daud 3/957, Sahih Ibnu Majah 2/331, Zadul Ma'aad 2/377",
+   "kali": 10,
+   "audio": true
+  },
+  {
+   "id": 93,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kekuasaan dan bagiNya kepujian dan Dia berkuasa ke atas setiap sesuatu (Seratus kali pada waktu pagi)",
+   "rujukan": "Al-Bukhari 4/95, Muslim 4/2071",
+   "kali": 100,
+   "audio": true
+  },
+  {
+   "id": 94,
+   "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ: عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+   "maksud": "Maha Suci Allah dan aku memujiNya sebanyak makhluk ciptaanNya, keredhaan diriNya, seberat timbangan ArasyNya dan sebanyak tinta KalimahNya (Tiga kali pada waktu pagi)",
+   "rujukan": "Muslim 4/2090",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 95,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً",
+   "maksud": "Ya Allah, aku memohon daripadaMu ilmu yang bermanfaat, rezeki yang baik dan amalan yang diterima (Waktu pagi)",
+   "rujukan": "Ibnu As-Sunni dalam Amal al-Yaum wa al-Lailah No. 54, Ibnu Majah No. 925, Kata Arnauut: Sanadnya Hasan, Tahqiq Zadul Ma'aad 2/375",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 96,
+   "arab": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+   "maksud": "Aku memohon keampunan daripada Allah dan aku bertaubat kepadanya (Seratus kali sehari)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/101, Muslim 4/2075",
+   "kali": 100,
+   "audio": true
+  },
+  {
+   "id": 97,
+   "arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+   "maksud": "Aku berlindung dengan kalimah-kalimah Allah yang sempurna daripada kejahatan makhluk yang jahat (Tiga kali pada waktu petang)",
+   "rujukan": "Ahmad 2/290, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 590, Ibnu As-Sunni No. 68. Lihat: Sahih At-Tirmizi 3/187, Sahih Ibnu Majah 2/266, Tuhfatul Akhyar 45",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 98,
+   "arab": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبَيِّنَا مُحَمَّدٍ",
+   "maksud": "Ya Allah, kurniakanlah selawat dan salam ke atas junjungan kami Nabi Muhammad (Sepuluh kali)",
+   "rujukan": "At-Tabarani melalui dua sanad, salah satunya baik. Lihat: Majma' Az-Zawaid 10/120, Sahih At-Targhib wa At-Tarhib 1/273",
+   "kali": 10,
+   "audio": true
+  },
+  {
+   "id": 99,
+   "arab": "{يَجْمَعُ كَفَّيْهِ ثُمَّ يَنْفُثُ فِيهِمَا فَيَقْرَأُ فِيهِمَا:} بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُواً أَحَدٌ﴾ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَ النَّاسِ﴾ {ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقبَلَ مِنْ جَسَدِهِ (يفعلُ ذلك ثلاثَ مرَّاتٍ)}",
+   "maksud": "Apabila Rasulullah ﷺ hendak tidur di tempat tidurnya pada waktu malam, Baginda menyatukan kedua-dua tapak tangannya dan meniup kedua-duanya lalu membaca tiga surah terakhir Al-Quran dan kemudian Baginda menyapu dengan kedua-duanya bahagian tubuh yang mampu dicapai oleh Baginda. Baginda memulakannya dari kepala, kemudian muka dan seterusnya bahagian hadapan tubuh. Baginda melakukan sebanyak tiga kali\n\nMaksudnya:\nAl-Ikhlas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): (Tuhanku) ialah Allah Yang Maha Esa. Allah yang menjadi tumpuan sekalian makhluk untuk memohon sebarang hajat. Dia tidak beranak dan Dia pula tidak diperanakkan dan tidak ada seseorang pun yang serupa denganNya.\n\nAl-Falaq: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan yang menguasai waktu subuh dan aku berlindung daripada kejahatan sekalian makhluk, dan daripada kejahatan malam apabila ia gelap-gelita dan daripada kejahatan tukang-tukang sihir yang menghembus pada simpulan-simpulan (dan ikatan-ikatan), serta dari kejahatan orang yang dengki apabila dia melakukan hasad dengki.\n\nAn-Nas: Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani. Katakanlah (wahai Muhammad): Aku berlindung dengan (Allah) Tuhan (yang memelihara dan menguasai) sekalian manusia. Yang Memerintah sekalian manusia. Tuhan yang berhak disembah oleh sekalian manusia. Dari kejahatan (bisikan) syaitan yang biasa bersembunyi. Yang membisikkan (kejahatan) ke dalam hati manusia. (Iaitu pembisik dan penghasut) dari kalangan jin dan manusia.",
+   "rujukan": "Al-Bukhari serta Fathul Bari 9/62, Muslim 4/1723",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 100,
+   "arab": "﴿اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَلاَ نَوْمٌ لَّهُ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلاَ يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلاَّ بِمَا شَاء وَسِعَ كُرْسِيُّهُ السَّمَوَاتِ وَالأَرْضَ وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾",
+   "maksud": "Rasulullah ﷺ turut bersabda: Sesiapa yang membaca Ayat Kursi ketika hendak tidur, dia akan dipelihara oleh Allah dan syaitan tidak akan menghampirinya sehingga waktu pagi\n\nMaksudnya:\nAllah, tiada Tuhan yang berhak disembah melainkan Dia, Yang Tetap hidup, Yang Kekal selama-lamanya mentadbirkan (sekalian makhlukNya). Yang tidak mengantuk usahkan tidur. Yang memiliki segala yang ada di langit dan yang ada di bumi. Tiada sesiapa yang dapat memberi syafaat (pertolongan) di sisiNya melainkan dengan izinNya, Yang Mengetahui segala yang ada di hadapan mereka dan segala yang ada di belakang mereka, sedang mereka tidak mengetahui sesuatu pun dari (kandungan) ilmu Allah melainkan perkara yang Allah kehendaki (memberitahu kepadanya). Luasnya Kursi Allah meliputi langit dan bumi dan tiadalah menjadi keberatan kepada Allah menjaga serta memelihara keduanya dan Dialah Yang Maha Tinggi (darjat kemuliaanNya), lagi Maha Besar (kekuasaanNya).",
+   "rujukan": "Al-Bukhari serta Fathul Bari 4/487",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 101,
+   "arab": "﴿آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللَّهِ وَمَلآئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ وَقَالُواْ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لاَ يُكَلِّفُ اللَّهُ نَفْساً إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْراً كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا رَبَّنَا وَلاَ تُحَمِّلْنَا مَا لاَ طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَآ أَنتَ مَوْلاَنَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ﴾",
+   "maksud": "Rasulullah ﷺ turut bersabda: Sesiapa yang membaca dua ayat terakhir Surah Al-Baqarah pada waktu malam, cukuplah ia sebagai pelindung\n\nMaksudnya:\nRasulullah telah beriman dengan segala yang diturunkan kepadanya daripada Tuhannya. Demikian juga orang-orang yang beriman. Semuanya beriman kepada Allah, Para MalaikatNya, Kitab-kitabNya dan Rasul-rasulNya. (Mereka berkata): Kami tidak membezakan di antara seorang rasul dengan Rasul-rasul yang lain. Mereka berkata lagi: Kami dengar dan kami taat. (Kami memohon) keampunanMu wahai Tuhan kami dan kepadaMu jualah tempat kembali.\n\nAllah tidak memberatkan seseorang melainkan dengan sesuatu yang terdaya dilakukan olehnya. Dia mendapat pahala daripada kebaikan yang diusahakannya dan dia juga menanggung dosa dari kejahatan yang diusahakannya. (Mereka berdoa dengan berkata): Wahai Tuhan kami! Janganlah Engkau mengirakan kami bersalah jika kami terlupa atau kami tersalah. Wahai Tuhan kami! Janganlah Engkau bebankan kepada kami bebanan yang berat seperti yang telah Engkau bebankan kepada orang-orang yang terdahulu daripada kami. Wahai Tuhan kami! Janganlah Engkau pikulkan kepada kami sesuatu yang kami tidak terdaya memikulnya dan maafkanlah kesalahan kami serta ampunkanlah dosa kami dan berilah rahmat kepada kami. Engkaulah Penolong kami. Oleh itu, tolonglah kami untuk mencapai kemenangan ke atas kaum-kaum yang kafir.",
+   "rujukan": "Al-Bukhari serta Fathul Bari 9/94, Muslim 1/554",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 102,
+   "arab": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِن أَمْسَكْتَ نَفْسِي فارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا، بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+   "maksud": "Apabila bangun seseorang kamu dari tempat tidurnya, kemudian dia kembali semula kepadanya, maka hendaklah dikibaskan dengan hujung kainnya sebanyak tiga kali dan sebutlah nama Allah \"Bismillah\" kerana dia tidak mengetahui sesuatu yang datang kepadanya selepas ditinggalkannya dan apabila hendak baring, bacalah doa ini: Dengan namaMu wahai Tuhanku aku letakkan lambungku dan dengan namaMu aku mengangkatnya. Sekiranya Engkau memegang rohku (mati) maka ampunilah ia, sekiranya Engkau lepaskan ia maka peliharalah ia sebagaimana Engkau menjaga hamba-hamba Engkau yang Soleh",
+   "rujukan": "Al-Bukhari 11/126, Muslim 4/2084",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 103,
+   "arab": "اللَّهُمَّ إِنَّكَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْياهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا. اللَّهُمَّ إِنِّي أَسْأَلُكَ العَافِيَةَ",
+   "maksud": "Ya Allah, Engkau telah menciptakan diriku dan Engkau mematikannya (menidurkannya), bagiMu kematian dan kehidupannya, sekiranya Engkau menghidupkannya peliharalah ia, sekiranya Engkau mematikannya, ampunilah ia. Ya Allah, Sesungguhnya aku memohon daripadaMu kesejahteraan",
+   "rujukan": "Muslim 4/2083, Ahmad 2/79 dengan lafaznya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 104,
+   "arab": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+   "maksud": "Ya Allah peliharalah aku daripada azabMu pada hari Engkau bangkitkan hamba-hamba Mu (Tiga kali)",
+   "rujukan": "Abu Daud 4/311 dengan lafaznya. Lihat: Sahih At-Tirmizi 3/143.",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 105,
+   "arab": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+   "maksud": "Ya Allah dengan namaMu aku mati (tidur) dan dengan namaMu aku hidup (jaga)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/113, Muslim 4/2083",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 106,
+   "arab": "سُبْحَانَ اللَّهِ {ثلاثاً وثلاثين} وَالْحَمْدُ لِلَّهِ {ثلاثاً وثلاثين} وَاللَّهُ أَكْبَرُ {أربعاً وثلاثينَ}",
+   "maksud": "Maha Suci Allah (Tiga puluh tiga kali)\nSegala puji bagi Allah (Tiga puluh tiga kali)\nAllah Maha Besar (Tiga puluh empat kali)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 7/71, Muslim 4/2091",
+   "kali": 100,
+   "audio": true,
+   "peringkat": [
+    [
+     "Subhanallah",
+     33
+    ],
+    [
+     "Alhamdulillah",
+     33
+    ],
+    [
+     "Allahu Akbar",
+     34
+    ]
+   ]
+  },
+  {
+   "id": 107,
+   "arab": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ",
+   "maksud": "Ya Allah, Tuhan tujuh lapis langit dan bumi. Tuhan Arasy yang agung, Tuhan kami dan Tuhan setiap sesuatu, Yang membelah (menumbuhkan) biji (tumbuh-tumbuhan) dan butir (buah-buahan), Yang menurunkan Taurat, Injil dan Furqan (Al-Quran), aku berlindung denganMu daripada kejahatan setiap sesuatu, Engkau Yang Berkuasa ke atasnya. Ya Allah, Engkau Yang Awal tiada sebelumMu sesuatu, Engkau Yang Terakhir tiada selepasMu sesuatu. Engkaulah Yang Zahir dan tiada di atasMu sesuatu, Engkaulah Yang Batin dan tiada sesuatu di bawahMu, jelaskanlah daripada kami hutang kami dan berikanlah kami kekayaan agar kami bebas daripada kefakiran",
+   "rujukan": "Muslim 4/2084",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 108,
+   "arab": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لاَ كَافِيَ لَهُ وَلاَ مُؤْوِيَ",
+   "maksud": "Segala puji bagi Allah yang memberi makan dan memberi minum kepada kami dan mencukupkan kami serta memberi tempat berteduh kepada kami. Alangkah ramainya orang yang tidak ada yang mencukupkannya dan memberi tempat ia berteduh",
+   "rujukan": "Muslim 4/2085",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 109,
+   "arab": "اللَّهُمَّ عَالِمَ الغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+   "maksud": "Ya Allah, Engkau mengetahui yang ghaib dan nyata, Pencipta langit dan bumi, Tuhan setiap sesuatu dan memilikinya, aku bersaksi bahawa tiada Tuhan yang berhak disembah melainkan Engkau, aku berlindung denganMu daripada kejahatan diriku dan kejahatan syaitan dan sekutunya dan aku berlindung daripada berusaha untuk melakukan kejahatan terhadap diriku atau aku mendorong orang Islam melakukannya",
+   "rujukan": "Abu Daud 4/317. Lihat: Sahih At-Tirmizi 3/142",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 110,
+   "arab": "يَقْرَأُ ﴿الم﴾ تَنْزِيلَ السَّجْدَة ِ، وَتَبَارَكَ الَّذي بِيَدِهِ الْمُلْكُ",
+   "maksud": "Membaca Surah As-Sajdah dan Surah Al-Mulk",
+   "rujukan": "At-Tirmizi, An-Nasai. Lihat: Sahih Al-Jami' 4/255",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 111,
+   "arab": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+   "maksud": "Ya Allah, aku serahkan diriku kepadaMu dan aku serahkan urusanku kepadaMu dan aku hadapkan mukaku kepadaMu dan aku sandarkan belakangku ini kepada (kekuasaan) Engkau, dengan keinginanku dan ketakutanku kepadaMu, tiada tempat pergantungan dan tiada tempat untuk menyelamatkan diri daripadaMu kecuali kepadaMu, aku beriman dengan kitabMu yang Engkau turunkan dan aku beriman dengan NabiMu yang Engkau utuskan",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/113, Muslim 4/2081",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 112,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ الْوَاحِدُ الْقَهّارُ، رَبُّ السَّمَوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الْعَزيزُ الْغَفَّارُ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah, Tuhan Yang Maha Esa lagi Maha Kuasa, Tuhan langit dan bumi serta segala yang berada di antara keduanya, Yang Maha Kuasa lagi Maha Pengampun",
+   "rujukan": "Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/540, An-Nasai dalam Amal al-Yaum wa al-Lailah dan Ibnu As-Sunni. Lihat: Sahih Al-Jami' 4/213",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 113,
+   "arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّياطِينِ وَأَنْ يَحْضُرُونِ",
+   "maksud": "Aku memohon perlindungan dengan Kalimah-kalimah Allah yang sempurna daripada kemurkaanNya dan azabNya, daripada kejahatan hambaNya dan daripada hasutan syaitan-syaitan dan daripada syaitan mendekatiku",
+   "rujukan": "Abu Daud 4/12. Lihat: Sahih At-Tirmizi 3/171",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 114,
+   "arab": "يَنْفُثُ عَنْ يَسَارِهِ (ثلاثاً) - يَسْتَعِيذُ بِاللَّهِ مِنَ الشَّيطَانِ وَمِنْ شَرِّ مَا رَأَى (ثَلاَثَ مَرَّاتٍ) - لاَ يُحَدِّثْ بِهَا أَحَداً - يَتَحَوَّلُ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ",
+   "maksud": "(1) Ludah ke sebelah kiri (Tiga kali)\n(2) Minta perlindungan daripada Allah daripada syaitan dan daripada perkara buruk yang telah dilihatnya (Tiga kali)\n(3) Jangan menceritakan mimpinya kepada seseorang pun\n(4) Menukar posisi tidurnya",
+   "rujukan": "(1) Muslim 4/1772\n(2) Muslim 4/1772-1773\n(3) Muslim 1772\n(4) Muslim 1772",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 115,
+   "arab": "ويَقُومُ يُصَلِّي إِنْ أَرَادَ ذَلِكَ",
+   "maksud": "Bangun untuk melakukan solat jika ingin melakukannya",
+   "rujukan": "Muslim 4/1773",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 116,
+   "arab": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ، إِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ، [وَلاَ يَعِزُّ مَنْ عَادَيْتَ]، تَبارَكْتَ رَبَّنا وَتَعَالَيْتَ",
+   "maksud": "Wahai Tuhanku, tunjukilah aku bersama mereka yang telah Engkau tunjukkan dan sihatkanlah aku bersama mereka yang telah Engkau sihatkan dan uruskanlah aku bersama orang yang telah Engkau uruskan dan berkatilah aku pada nikmat yang telah Engkau kurniakan dan hindarilah aku daripada sebarang kejahatan yang telah Engkau tetapkan, maka sesungguhnya Engkaulah penghukum dan tidaklah dihukumkan ke atas Engkau. Sesungguhnya tidak akan hina orang yang Engkau telah muliakan dan tidak akan mulia orang yang telah Engkau hinakan. Maha Berkat Engkau, wahai Tuhan kami dan Maha Tinggi",
+   "rujukan": "Sunan yang 4, Ahmad, Ad-Darimi, Al-Hakim, di antara dua kurungan riwayat Al-Baihaqi. Lihat: Sahih At-Tirmizi 1/144, Sahih Ibnu Majah 1/194, Irwa' al-Ghalil 2/172",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 117,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لاَ أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+   "maksud": "Ya Allah aku berlindung dengan keredhaanMu daripada kemurkaanMu dan aku berlindung dengan kemaafanMu daripada azab siksaanMu dan aku berlindung denganMu daripada kemurkaanMu, aku tidak memujiMu seperti Engkau memuji diriMu",
+   "rujukan": "Sunan yang 4, Ahmad. Lihat: Sahih At-Tirmizi 3/180, Sahih Ibnu Majah 1/194, Irwa' al-Ghalil 2/175",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 118,
+   "arab": "اللَّهُمَّ إِيَّاكَ نعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَى وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ، وَنَخْشَى عَذَابَكَ، إِنَّ عَذَابَكَ بِالكَافِرِينَ مُلْحَقٌ. اللَّهُمَّ إِنَّا نَسْتَعينُكَ، وَنَسْتَغْفِرُكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ، وَلاَ نَكْفُرُكَ، وَنُؤْمِنُ بِكَ، وَنَخْضَعُ لَكَ، وَنَخْلَعُ مَنْ يَكْفرُكَ",
+   "maksud": "Ya Allah, hanya Engkaulah sahaja yang kami sembah dan kepadaMu kami solat dan kami sujud. Kepada Engkau kami beramal dan segera berbakti. Kami mengharapkan limpah rahmatMu dan kami gerun akan azab seksaMu. Sesungguhnya azab seksaMu hanyalah ditimpakan ke atas orang-orang kafir. Ya Allah, kami memohon pertolonganMu, kami memohon keampunanMu dan kami memujiMu dengan kebaikan, kami tidak akan kufur kepadaMu, kami beriman kepadaMu, kami tunduk kepadaMu dan kami berlepas diri daripada orang yang kufur kepadaMu",
+   "rujukan": "Al-Baihaqi dalam As-Sunan al-Kubra dengan metashihkan sanadnya 2/211, kata Al-Albani dalam Irwa' al-Ghalil 2/170: Sanad ini sahih dan ianya dari kata-kata Umar r.a.",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 119,
+   "arab": "سُبْحَانَ المَلِكِ القُدُّوسِ {ثلاثَ مرَّاتٍ والثَّالِثَةُ يَجْهَرُ بها ويَمُدُّ بها صَوتَهُ يقولُ:} [رَبِّ الْمَلاَئِكَةِ وَالرُّوحِ]",
+   "maksud": "Maha Suci Tuhan lagi Maha Suci (Dibaca sebanyak tiga kali dan bacaan kali yang ketiga dibaca dengan suara yang nyaring dan dipanjangkan suara: [Tuhan Malaikat dan Roh])",
+   "rujukan": "An-Nasai 3/244, Ad-Daruqutni dan lainnya. Dalam kurungan tambahan dari Ad-Daruqutni 2/31 dan sanadnya sahih. Lihat: Zadul Ma'aad tahqiq Al-Arnauut 1/337",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 120,
+   "arab": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَداً مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ القُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلاَءَ حُزْنِي، وَذَهَابَ هَمِّي",
+   "maksud": "Ya Allah, sesungguhnya aku adalah hambaMu, anak kepada hambaMu, anak kepada hamba perempuanMu, ubun-ubunku di tanganMu, terlaksana ke atasku hukumanMu dan adil kehakimanMu terhadapku, aku memohon kepadaMu dengan setiap nama yang Engkau telah namakan dengan diriMu, atau Engkau turunkan di dalam kitabMu, atau Engkau telah mengajarnya kepada seseorang daripada makhlukMu atau yang tersembunyi pada ilmu ghaib di sisiMu, jadikanlah Al-Quran penenang hatiku, cahaya di dadaku, penghapus kedukaanku dan penghilang kesusahanku",
+   "rujukan": "Ahmad 1/391, Al-Albani mentashihnya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 121,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+   "maksud": "Ya Allah, aku berlindung denganMu daripada ditimpa kesusahan dan kedukaan daripada kelemahan dan kemalasan, daripada kedekut dan perasaan takut dan daripada desakan berhutang dan paksaan orang",
+   "rujukan": "Al-Bukhari 7/158. Al-Bukhari serta Fathul Bari 11/173",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 122,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah, Yang Maha Agung lagi Maha Lemah Lembut. Tiada Tuhan yang berhak disembah melainkan Allah, Tuhan Arasy yang agung, tiada Tuhan yang berhak disembah melainkan Allah, Tuhan langit dan bumi dan Tuhan Arasy yang mulia",
+   "rujukan": "Al-Bukhari 7/154, Muslim 4/2092",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 123,
+   "arab": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لاَ إِلَهَ إِلاَّ أَنْتَ",
+   "maksud": "Ya Allah, demi rahmatMu aku memohon maka janganlah Engkau serahkan aku kepada diriku walaupun sekelip mata dan perelokkanlah urusanku keseluruhannya, tiada Tuhan yang berhak disembah melainkan Engkau",
+   "rujukan": "Abu Daud 4/324, Ahmad 5/42, Sahih Abu Daud 3/959",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 124,
+   "arab": "لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظّالِمِينَ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Engkau, Maha Suci Engkau, sesungguhnya aku telah tergolong daripada orang-orang yang zalim",
+   "rujukan": "At-Tirmizi 5/529, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/505. Lihat: Sahih At-Tirmizi 3/168",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 125,
+   "arab": "اللَّهُ اللَّهُ رَبِّي لاَ أُشْرِكُ بِهِ شَيْئاً",
+   "maksud": "Allah, Allah Tuhanku, tidak akan aku sekutukanNya dengan sesuatu",
+   "rujukan": "Abu Daud 2/87. Lihat: Sahih Ibnu Majah 2/335",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 126,
+   "arab": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِم، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+   "maksud": "Ya Allah, sesungguhnya kami jadikan Engkau sebagai penghapus mereka dan kami berlindung denganMu daripada kejahatan mereka",
+   "rujukan": "Abu Daud 2/89, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 2/142",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 127,
+   "arab": "اللَّهُمَّ أَنْتَ عَضُدِي، وَأَنْتَ نَصِيرِي، بِكَ أَحُولُ وَبِكَ أَصُولُ، وَبِكَ أُقاتِلُ",
+   "maksud": "Ya Allah, Engkaulah Pembantuku dan Engkaulah Penolongku dan dengan pertolongan Engkaulah aku berperang",
+   "rujukan": "Abu Daud 3/42, At-Tirmizi 5/572. Lihat: Sahih At-Tirmizi 3/172",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 128,
+   "arab": "حَسْبُنا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+   "maksud": "Cukuplah bagi kami pertolongan Allah dan Allahlah sebaik-baik penolong",
+   "rujukan": "Al-Bukhari 5/172",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 129,
+   "arab": "اللَّهُمَّ ربَّ السَّمَوَاتِ السَّبْعِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، كُنْ لِي جَاراً مِنْ فُلاَنِ بْنِ فُلاَنٍ، وَأَحْزَابِهِ مِنْ خَلاَئِقِكَ، أَنْ يَفْرُطَ عَلَيَّ أَحَدٌ مِنْهُمْ أَوْ يَطْغَى، عَزَّ جَارُكَ، وَجَلَّ ثَنَاؤُكَ، وَلاَ إِلَهَ إِلاَّ أَنْتَ",
+   "maksud": "Ya Allah, Tuhan tujuh lapis langit dan Tuhan Arasy yang agung, jadilah pelindungku daripada Fulan bin Fulan…(sebutkan nama), dan kuncu-kuncunya daripada makhlukMu yang mahu bertindak jahat atau ganas ke atasku. Sangat mulia perlindunganMu dan sangat tinggi pujianMu, tiada Tuhan yang berhak disembah melainkan Engkau",
+   "rujukan": "Al-Bukhari dalam Al-Adab al-Mufrad No. 707, Al-Albani mentashihnya dalam Sahih Al-Adab al-Mufrad No. 545",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 130,
+   "arab": "اللَّهُ أَكْبَرُ، اللَّهُ أَعَزُّ مِنْ خَلْقِهِ جَمِيعاً، اللَّهُ أَعَزُّ مِمَّا أَخَافُ وَأَحْذَرُ، أَعُوذُ بِاللَّهِ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ، الْمُمْسِكِ السَّمَوَاتِ السَّبْعِ أَنْ يَقَعْنَ عَلَى الْأَرْضِ إِلاَّ بِإِذْنِهِ، مِنْ شَرِّ عَبْدِكَ فُلاَنٍ، وَجُنُودِهِ وَأَتْبَاعِهِ وَأَشْيَاعِهِ، مِنْ الْجِنِّ وَالإِنْسِ، اللَّهُمَّ كُنْ لِي جَاراً مِنْ شَرِّهِمْ، جَلَّ ثَنَاؤُكَ وَعَزَّ جَارُكَ، وَتَبَارَكَ اسْمُكَ، وَلاَ إِلَهَ غَيْرُكَ",
+   "maksud": "Allah Maha Besar, Allah Sangat Mulia daripada semua makhluknya. Allah Sangat Mulia daripada semua yang aku takut dan berhati-hati terhadapnya, aku berlindung dengan Allah Yang Tiada Tuhan yang berhak disembah selain daripadaNya, yang memegang tujuh lapis langit daripada terjatuh menimpa bumi kecuali dengan izinNya, daripada kejahatan Fulan bin Fulan (sebutkan nama) dan pengikut serta kuncu-kuncunya daripada kalangan jin dan manusia. Ya Allah, peliharalah aku daripada kejahatan mereka. Sangat tinggi pujianMu dan sangat mulia pemeliharaanMu, Maha Berkat namaMu, Tiada Tuhan yang disembah melainkan Engkau (Tiga kali)",
+   "rujukan": "Al-Bukhari dalam Al-Adab al-Mufrad No. 708, Al-Albani mentashihnya dalam Sahih Al-Adab al-Mufrad No. 546",
+   "kali": 3,
+   "audio": true
+  },
+  {
+   "id": 131,
+   "arab": "اللَّهُمَّ مُنْزِلَ الْكِتَابِ، سَرِيعَ الْحِسَابِ، اهْزِمِ الأَحْزَابَ، اللَّهُمَّ اهزِمْهُمْ وَزَلْزِلْهُمْ",
+   "maksud": "Wahai Tuhan yang menurunkan kitab, yang pantas perhitungannya, kalahkanlah kumpulan kafir. Ya Allah, kalahkanlah mereka dan goncangkanlah kedudukan mereka",
+   "rujukan": "Muslim 3/1362",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 132,
+   "arab": "اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ",
+   "maksud": "Ya Allah, lindungilah aku daripada kejahatan dengan sesuatu yang Engkau kehendaki",
+   "rujukan": "Muslim 4/2300",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 133,
+   "arab": "يَسْتَعِيذُ بِاللَّهِ و يَنْتَهِي عَمَّا شك فِيهِ",
+   "maksud": "(1) Hendaklah memohon perlindungan dengan Allah\n(2) Berhenti daripada memikirkan perkara yang meragukan",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/336, Muslim 1/120",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 134,
+   "arab": "{يَقُولُ:} آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
+   "maksud": "Aku beriman dengan Allah dan Rasul-RasulNya",
+   "rujukan": "Muslim 1/119-120",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 135,
+   "arab": "يَقْرَأُ قَوْلَهُ تَعَالَى: ﴿هُوَ الْأوَّلُ وَالْآخِرُ وَالظّاهِرُ وَالْباطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾",
+   "maksud": "Dialah yang awal dan Dialah yang akhir. Dialah yang zahir dan Dialah yang batin, Dialah yang Maha Mengetahui segala sesuatu",
+   "rujukan": "Surah Al-Hadid, ayat 3. Abu Daud 4/329. Lihat: Sahih Abu Daud 3/962: Hasan",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 136,
+   "arab": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكِ عَمَّنْ سِوَاكَ",
+   "maksud": "Ya Allah, cukupkanlah aku dengan segala perkara yang telah Engkau halalkan daripada segala perkara yang telah Engkau haramkan. Kayakanlah aku dengan kelebihan Engkau daripada meminta kepada orang lain",
+   "rujukan": "At-Tirmizi 5/560. Lihat: Sahih At-Tirmizi 3/180",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 137,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+   "maksud": "Ya Allah, aku berlindung denganMu dari ditimpa kesusahan dan kedukaan, dari kelemahan dan kemalasan, dari kedekut dan perasaan takut dan dari desakan hutang dan paksaan orang",
+   "rujukan": "Al-Bukhari 7/158",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 138,
+   "arab": "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ، {وَاتْفُلْ عَلَى يَسَارِكَ (ثلاثاً)}",
+   "maksud": "Aku berlindung dengan Allah daripada syaitan yang direjam, dan ludah ke sebelah kiri tiga kali",
+   "rujukan": "Muslim 4/1729",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 139,
+   "arab": "اللَّهُمَّ لاَ سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً",
+   "maksud": "Ya Allah, tidak ada kemudahan kecuali sesuatu yang Engkau permudahkan, Engkau menjadikan kedukaan itu mudah sekiranya Engkau kehendaki",
+   "rujukan": "Sahih Ibnu Hibban No. 2427 (Mawarid), Ibnu As-Sunni No. 351. Kata Al-Hafiz Ibnu Hajar: Hadis ini Sahih, disokong oleh Al-Arnauut dalam takhrij Al-Azkar An-Nawawi 106",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 140,
+   "arab": "مَا مِنْ عَبْدٍ يُذنِبُ ذَنْباً فَيُحْسِنُ الطُّهُورَ، ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ، ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ",
+   "maksud": "Setiap orang yang melakukan dosa hendaklah berwudhu' dengan sempurna. Kemudian mengerjakan solat (taubat) dua rakaat. Kemudian, memohon keampunan (beristighfar) daripada Allah, nescaya Allah akan mengampunkan dosanya",
+   "rujukan": "Abu Daud 2/86, At-Tirmizi 2/257. Sahih Abu Daud 1/283: Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 141,
+   "arab": "الْاسْتِعَاذَةُ بِاللَّهِ مِنْهُ",
+   "maksud": "Memohon perlindungan dengan Allah dari gangguan syaitan",
+   "rujukan": "Abu Daud 1/206. Lihat: Sahih At-Tirmizi 1/77, Surah al-Mukminun ayat 98-99",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 142,
+   "arab": "الْأَذَانُ",
+   "maksud": "Melaungkan azan",
+   "rujukan": "Al-Bukhari 1/151, Muslim 1/291",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 143,
+   "arab": "الْأَذْكَارُ وَقِرَاءَةُ الْقُرْآنِ",
+   "maksud": "Membaca zikir dari hadis-hadis Nabi ﷺ dan membaca Al-Quran",
+   "rujukan": "Muslim 1/539",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 144,
+   "arab": "قَدَرُ اللَّهُ وَمَا شَاءَ فَعَلَ",
+   "maksud": "Allah sudah mentakdirkan (menentukan) sesuatu yang dikehendakinya",
+   "rujukan": "Muslim 4/2052",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 145,
+   "arab": "بَارَكَ اللَّهُ لَكَ فِي الْمَوْهُوبِ لَكَ، وَشَكَرْتَ الْوَاهِبَ، وَبَلَغَ أَشُدَّهُ، وَرُزِقْتَ بِرَّهُ {وَيَرُدُّ عَلَيْهِ الْمُهَنَّأُ فَيَقُولُ:} بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ، وَجَزَاكَ اللَّهُ خَيْراً، وَرَزَقَكَ اللَّهُ مِثْلَهُ، وَأَجْزَلَ ثَوَابَكَ",
+   "maksud": "Semoga Allah memberkati engkau dengan kelahiran anak ini dan engkau pula mensyukuri Pemberinya, semoga dia dipelihara hingga dewasa dan engkau mendapat layanan yang baik daripada anak ini.\n\nJawapan: Semoga Allah melimpahkan berkatNya ke atas engkau, membalasnya dengan balasan yang baik, merezekikan engkau seumpamanya serta memperbanyakkan pahala engkau",
+   "rujukan": "Lihat: Al-Azkar An-Nawawi 349, Sahih Al-Azkar An-Nawawi, Salim Al-Hilali 2/713",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 146,
+   "arab": "{كَانَ رَسُولُ اللَّهِ ﷺ يُعَوِّذُ الحَسَنَ وَالحُسَينَ رضي الله عنهما} أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ",
+   "maksud": "Rasulullah ﷺ telah berdoa untuk perlindungan Hasan dan Husain (cucunya) dengan membaca:\n\nAku minta perlindungan bagi kamu berdua dengan kalimah-kalimah Allah yang sempurna daripada setiap syaitan, binatang yang berbisa dan bencana ain (pandangan mata yang menimpakan penyakit)",
+   "rujukan": "Al-Bukhari 4/119 dari hadis Ibnu Abbas r.a.",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 147,
+   "arab": "لاَ بأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+   "maksud": "Tidak mengapa, semoga penyakit ini membersihkan dosamu, In Shaa Allah",
+   "rujukan": "Al-Bukhari serta Fathul Bari 10/118",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 148,
+   "arab": "أَسْأَلُ اللَّهَ الْعَظيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفيَكَ",
+   "maksud": "Aku memohon kepada Allah Yang Maha Agung, Tuhan Arasy yang agung, supaya menyembuhkan engkau (Tujuh kali)",
+   "rujukan": "At-Tirmizi dan Abu Daud. Lihat: Sahih At-Tirmizi 2/210, Sahih Al-Jami' 5/180",
+   "kali": 7,
+   "audio": true
+  },
+  {
+   "id": 149,
+   "arab": "{قَالَ النَّبِيُّ ﷺ:} إِذَا عَادَ الرَّجُلُ أَخَاهُ الْمُسْلِمَ مَشَى فِي خِرَافَةِ الْجَنَّةِ حَتَّى يَجْلِسَ، فَإِذَا جَلَسَ غَمَرَتْهُ الرَّحْمَةُ، فَإِنْ كَانَ غُدْوَةً صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُمْسِيَ، وَإِنْ كَانَ مَسَاءً صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُصْبِحَ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nApabila seorang lelaki mengunjungi saudara muslimnya, maka seolah-olah dia berjalan di jalan syurga sehingga dia duduk. Apabila dia sudah duduk maka rahmat Allah mengelilinginya. Jika dia berkunjung pada waktu pagi, maka tujuh puluh ribu malaikat akan mendoakannya hingga petang dan begitulah sebaliknya",
+   "rujukan": "At-Tirmizi, Ibnu Majah dan Ahmad. Lihat: Sahih Ibnu Majah 1/244, Sahih At-Tirmizi 1/286. Ahmad Syakir: Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 150,
+   "arab": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى",
+   "maksud": "Ya Allah, ampunilah dosaku. Berilah rahmat kepadaku dan pertemukan aku dengan teman yang tinggi darjatnya",
+   "rujukan": "Al-Bukhari 7/10, Muslim 4/1893",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 151,
+   "arab": "جَعَلَ النَّبِيُّ ﷺ عِنْدَ مَوْتِهِ يُدْخِلُ يَدَيْهِ فِي الْمَاءِ فَيَمْسَحُ بِهِمَا وَجْهَهُ، وَيَقُولُ: لاَ إِلَهَ إِلاَّ اللَّهُ إِنَّ لِلْمَوْتِ سَكَرَاتٍ",
+   "maksud": "Ketika hampir wafat, Nabi ﷺ memasukkan kedua tangannya ke dalam air lalu menyapukannya ke mukanya dan membaca: Tiada Tuhan yang berhak disembah melainkan Allah. Sesungguhnya bagi kematian itu ada kesakitan (sakarat)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 8/144",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 152,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ لَهُ المُلْكُ وَلَهُ الْحَمْدُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah yang Maha Besar, Tiada Tuhan melainkan Allah yang Esa, Tiada Tuhan melainkan Allah yang tiada sekutu bagiNya, Tiada Tuhan melainkan Allah yang tiada sekutu bagiNya, Tiada Tuhan melainkan Allah yang baginya kekuasaan dan bagiNya pujian, Tiada Tuhan melainkan Allah dan tiada daya dan upaya melainkan dengan keizinan Allah",
+   "rujukan": "At-Tirmizi dan Ibnu Majah. Al-Albani: Sahih. Lihat: Sahih At-Tirmizi 3/152, Sahih Ibnu Majah 2/317",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 153,
+   "arab": "لَا إلَهَ إلَّا اللهُ",
+   "maksud": "Sesiapa yang akhir ucapannya: Tiada Tuhan yang berhak disembah melainkan Allah, dia akan dapat masuk syurga",
+   "rujukan": "Abu Daud 3/190. Lihat: Sahih Al-Jami' 5/432",
+   "kali": 1,
+   "audio": false
+  },
+  {
+   "id": 154,
+   "arab": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرَاً مِنْهَا",
+   "maksud": "Sesungguhnya kami milik Allah dan kepadaNya kami akan kembali, Ya Allah, Berikanlah ganjaran kepadaku di atas musibah yang menimpaku dan gantikanlah untukku sesuatu yang lebih baik darinya",
+   "rujukan": "Muslim 2/632",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 155,
+   "arab": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ (بِاسْمِهِ) وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ",
+   "maksud": "Ya Allah, ampunilah (sebut namanya…), angkatlah martabatnya di kalangan orang-orang yang diberi hidayah, gantilah dia selepas pemergiannya, ampunilah kami dan dia wahai Tuhan Sekelian Alam, perluaskanlah kuburnya dan sinarilah cahaya di dalam kuburnya",
+   "rujukan": "Muslim 2/634",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 156,
+   "arab": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ، وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، وَزَوْجَاً خَيْراً مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ القَبْرِ [وَعَذَابِ النَّارِ]",
+   "maksud": "Ya Allah, Ampunilah baginya, kasihanilah dia, selamatkanlah dia, maafkanlah dia, muliakanlah kedudukannya, perluaskanlah tempat masuk (kuburnya), sucikanlah dia dengan air, salji dan air sejuk, bersihkanlah dia dari dosa-dosa seperti Engkau bersihkan kain yang putih dari kekotoran, gantikanlah dia rumah yang lebih baik dari rumahnya, ahli keluarga yang lebih baik dari ahli keluarganya dan pasangan yang lebih baik dari pasangannya, masukkanlah dia ke syurga dan hindarilah daripada azab kubur dan azab neraka",
+   "rujukan": "Muslim 2/663",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 157,
+   "arab": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلاَمِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ، اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ، وَلاَ تُضِلَّنَا بَعْدَهُ",
+   "maksud": "Ya Allah, Ampunilah mereka yang masih hidup dan yang telah mati, yang ada di kalangan kami dan yang tiada, yang kecil di kalangan kami dan yang tua serta yang lelaki dikalangan kami dan yang perempuan. Ya Allah, orang-orang yang telah Engkau hidupkan di antara kami, maka hidupkanlah dia dalam Islam dan orang-orang yang telah Engkau matikan di antara kami, matikanlah dia dalam iman. Ya Allah, janganlah Engkau halang kami dari pahalanya dan janganlah Engkau sesatkan kami selepasnya",
+   "rujukan": "Ibnu Majah 1/480, Ahmad 2/368. Lihat: Sahih Ibnu Majah 1/251",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 158,
+   "arab": "اللَّهُمَّ إِنَّ فُلاَنَ بْنَ فُلاَنٍ فِي ذِمَّتِكَ، وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ، وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ، فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الغَفُورُ الرَّحيمُ",
+   "maksud": "Ya Allah, Sesungguhnya Fulan Bin Fulan (sebutkan nama) di dalam jagaan Engkau, dan tali perlindungan Engkau, maka peliharalah dia daripada fitnah kubur dan azab neraka. Engkaulah ahli yang menunaikan janji dan kebenaran, maka ampunilah baginya dan kasihanilah dia. Sesungguhnya Engkau Maha Pengampun lagi Maha Mengasihani",
+   "rujukan": "Ibnu Majah. Lihat: Sahih Ibnu Majah 1/251, Abu Daud 3/211",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 159,
+   "arab": "اللَّهُمَّ عَبْدُكَ وَابْنُ أَمَتِكَ احْتَاجَ إِلَى رَحْمَتِكَ، وَأَنْتَ غَنِيٌّ عَنْ عَذَابِهِ، إِنْ كَانَ مُحْسِناً فَزِدْ فِي حَسَنَاتِهِ، وَإِنْ كَانَ مُسِيئاً فَتَجَاوَزْ عَنْهُ",
+   "maksud": "Ya Allah, Hamba Engkau dan anak hamba perempuan Engkau mengharapkan belas kasihan Engkau dan Engkau Maha Kaya dari mengazabnya. Sekiranya dia melakukan kebajikan maka tambahkanlah ia pada kebajikannya dan sekiranya dia berdosa, lepaskan dia darinya",
+   "rujukan": "Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/359. Lihat: Al-Albani, Ahkam al-Janaiz 125",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 160,
+   "arab": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ القَبْرِ {وإن قال:} اللَّهُمَّ اجْعَلْهُ فَرَطاً وَذُخْراً لِوَالِدَيْهِ، وَشَفِيعاً مُجَاباً، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، اللَّهُمَّ اغْفِرْ لِأَسْلاَفِنَا، وَأَفْرَاطِنَا، وَمَنْ سَبَقَنَا بِالْإِيمَانِ {إن قال ذلك فَحَسَنٌ}",
+   "maksud": "Ya Allah, jadikanlah kematian anak ini sebagai pahala dan simpanan bagi kedua ibu bapanya dan pemberi syafaat yang diterima doanya. Ya Allah, dengan kematian ini beratkanlah timbangan pahala mereka dan besarkanlah ganjaran bagi mereka. Kumpulkan dia bersama orang-orang yang soleh dan letakkan dia di bawah jagaan Nabi Ibrahim. Lepaskan dia dengan rahmatMu dari azab neraka dan gantikanlah dia rumah yang lebih baik dari rumahnya dan ahli keluarga yang lebih baik dari ahli keluarganya. Ya Allah, ampunilah datuk nenek kami, anak-anak kami serta orang-orang yang beriman sebelum kami",
+   "rujukan": "Lihat: Ibnu Qudamah, Al-Mughni 3/416, Ibnu Baz, Ad-Durus Al-Muhimmah 15",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 161,
+   "arab": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطاً، وَسَلَفاً، وَأَجْراً",
+   "maksud": "Ya Allah, jadikan dia bagi kami sebagai simpanan pahala, amanah, dan ganjaran yang baik",
+   "rujukan": "Al-Baghawi, Syarh As-Sunnar 5/357, Abdul Razza No. 6588, Al-Bukhari Ta'liqan dalam kitab al-Janaiz 65 bab Qiraat fatihatul kitab 'ala al-janazah 2/113",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 162,
+   "arab": "إِنَّ للَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمَّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ {وَإِنْ قَالَ:} أَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ {فَحَسَنٌ}",
+   "maksud": "Sesungguhnya kepunyaan Allah segala yang telah diambil dan kepunyaanNya segala yang telah diberi dan bagi setiap sesuatu di sisiNya mempunyai tempoh yang tertentu. Bersabarlah dan harapkan pahala daripada Allah",
+   "rujukan": "Al-Bukhari 2/80, Muslim 2/636",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 163,
+   "arab": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+   "maksud": "Dengan nama Allah dan mengikut sunnah Rasulullah ﷺ",
+   "rujukan": "Abu Daud 3/314 Sanadnya Sahih dan Ahmad dengan lafaz (بسم الله و على ملة رسول الله). Sanadnya Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 164,
+   "arab": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ",
+   "maksud": "Ya Allah, ampunilah kesalahannya. Ya Allah, teguhkan pendiriannya",
+   "rujukan": "Abu Daud 3/315, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/370",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 165,
+   "arab": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ، مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ، [وَيَرْحَمُ اللَّهُ الْمُسْتَقدِمِينَ مِنَّا وَالْمُسْتأْخِرِينَ] أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+   "maksud": "Sejahtera ke atas kamu wahai penghuni kampung, daripada orang-orang mukmin dan muslim. Sesungguhnya kami dengan kehendak Allah akan mengikuti kamu. Semoga Allah memberi rahmat kepada orang yang pergi dahulu dan yang mengikuti kemudian. Kami memohon kepada Allah kesejahteraan bagi kami dan kamu",
+   "rujukan": "Muslim 2/671, Ibnu Majah dengan lafaz darinya 1/494 daripada Buraidah r.a., dalam kurungan dari hadis Aishah r.a. riwayat Muslim 2/671",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 166,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا",
+   "maksud": "Ya Allah, aku pinta daripadaMu kebaikannya dan aku berlindung denganMu dari keburukannya",
+   "rujukan": "Abu Daud 4/326, Ibnu Majah 2/1228. Lihat: Sahih Ibnu Majah 2/305",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 167,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا فِيهَا، وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا فِيهَا، وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+   "maksud": "Ya Allah, aku pinta daripadaMu kebaikannya, kebaikan yang terdapat padanya dan kebaikan yang dikirimkan bersamanya. Aku berlindung denganMu dari keburukannya, keburukan yang terdapat padanya dan keburukan yang dikirim dengannya",
+   "rujukan": "Muslim 2/616, Al-Bukhari 4/76",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 168,
+   "arab": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلاَئِكةُ مِنْ خِيفَتِهِ",
+   "maksud": "Maha Suci Allah yang diucapkan tasbih oleh guruh dan malaikat dengan memujiNya, lantaran takut kepadaNya",
+   "rujukan": "Al-Muwatta' 2/992, Kata Al-Albani: Sanadnya Sahih dari perkataan Ibnu Az-Zubair",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 169,
+   "arab": "اللَّهُمَّ اسْقِنَا غَيْثاً مُغِيثاً مَرِيئاً مَرِيعاً، نَافِعاً غَيْرَ ضَارٍّ، عَاجِلاً غَيْرَ آجِلٍ",
+   "maksud": "Ya Allah, siramilah kami dengan hujan yang menyuburkan dan yang baik kesudahannya, yang bertapis-tapis, yang memberi manfaat dan tidak memberi mudharat, yang segera dan tidak lambat",
+   "rujukan": "Abu Daud 1/303. Sahih Abu Daud 1/216, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 170,
+   "arab": "اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا",
+   "maksud": "Ya Allah, siramilah kami. Ya Allah, siramilah kami. Ya Allah siramilah kami",
+   "rujukan": "Al-Bukhari 1/224, Muslim 2/613",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 171,
+   "arab": "اللَّهُمَّ اسْقِ عِبَادَكَ، وَبَهَائِمَكَ، وَانْشُرْ رَحْمَتَكَ، وَأَحْيِي بَلَدَكَ الْمَيِّتَ",
+   "maksud": "Ya Allah, siramilah hambaMu dan haiwan-haiwan ternakanMu, sebarkanlah rahmatMu dan hidupkanlah negeriMu yang mati",
+   "rujukan": "Abu Daud 1/305. Sahih Abu Daud 1/218, Hasan",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 172,
+   "arab": "اللَّهُمَّ صَيِّباً نَافِعاً",
+   "maksud": "Ya Allah, cucurilah kami dengan hujan manfaat",
+   "rujukan": "Al-Bukhari serta Fathul Bari 2/518",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 173,
+   "arab": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+   "maksud": "Kami telah diturunkan hujan dengan limpah kurnia dan rahmat daripada Allah",
+   "rujukan": "Al-Bukhari 1/205, Muslim 1/83",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 174,
+   "arab": "اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا، اللَّهُمَّ عَلَى الآكَامِ وَالظِّرَابِ، وَبُطُونِ الْأَوْدِيَةِ، وَمَنَابِتِ الشَّجَرِ",
+   "maksud": "Ya Allah, turunkanlah hujan di sekitar kami dan janganlah ditimpakan bencana ke atas kami. Ya Allah, turunkannya di dataran tinggi, bukit-bukit, lembah-lembah serta tempat tumbuhnya pokok-pokok",
+   "rujukan": "Al-Bukhari 1/224, Muslim 2/614",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 175,
+   "arab": "اللَّهُ أَكْبَرُ، اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ، وَالسَّلاَمَةِ وَالْإِسْلاَمِ، وَالتَّوْفِيقِ لِمَا تُحِبُّ رَبَّنَا وَتَرْضَى، رَبُّنَا وَرَبُّكَ اللَّهُ",
+   "maksud": "Allah Maha Besar. Ya Allah, terbitkanlah ke atas kami bulan sabit yang membawa keamanan dan keimanan, kesejahteraan dan Islam, serta taufiq untuk melakukan segala yang Engkau redha. Tuhanku dan Tuhanmu ialah Allah",
+   "rujukan": "At-Tirmizi 5/504, Ad-Darimi dengan lafaznya 1/336. Lihat: Sahih At-Tirmizi 3/157",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 176,
+   "arab": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ العُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "maksud": "Telah hilanglah dahaga, telah basah urat saraf dan telah tetaplah ganjaran In Shaa Allah (sekiranya dikehendaki Allah)",
+   "rujukan": "Abu Daud 2/306 dan lainnya. Lihat: Sahih Al-Jami' 4/209",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 177,
+   "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ أَنْ تَغْفِرَ لِي",
+   "maksud": "Ya Allah, sesungguhnya aku memohon kepadaMu dengan rahmatMu yang meliputi segala sesuatu supaya Engkau mengampunkan kesalahanku",
+   "rujukan": "Ibnu Majah 1/557 daripada doa Abdullah bin 'Amr r.a.. Kata al-Hafiz dalam takhrij Al-Azkar: Hasan. Lihat Syarh Al-Azkar 4/342",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 178,
+   "arab": "إِذَا أَكَلَ أَحَدُكُمْ طَعَاماً فَلْيَقُلْ بِسْمِ اللَّهِ، فَإِنْ نَسِيَ فِي أَوَّلِهِ فَلْيَقُلْ بسمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ",
+   "maksud": "Dengan nama Allah (pada permulaanya dan akhirnya)",
+   "rujukan": "Abu Daud 3/347, At-Tirmizi 4/288. Lihat: Sahih At-Tirmizi 2/167",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 179,
+   "arab": "مَنْ أَطْعَمَهُ اللَّهُ الطَّعَامَ فَلْيَقُلْ: اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ، وَمَنْ سَقَاهُ اللَّهُ لَبَناً فَلْيَقُلْ اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ",
+   "maksud": "Ya Allah, Berikanlah kami berkat dengan makanan itu dan berilah makanan yang lebih baik darinya\n\nSesiapa yang diberi rezeki minuman susu (laban) hendaklah dia membaca: Ya Allah, berilah kami berkat dengan minuman itu dan berilah tambahan darinya",
+   "rujukan": "At-Tirmizi 5/506. Lihat Sahih At-Tirmizi 3/158",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 180,
+   "arab": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ، مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+   "maksud": "Segala puji bagi Allah yang memberiku makanan ini dan mengurniakan untukku tanpa daya dan upaya daripadaku",
+   "rujukan": "Ashab As-Sunan kecuali An-Nasai. Lihat: Sahih At-Tirmizi 3/159",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 181,
+   "arab": "الْحَمْدُ لِلَّهِ حَمْداً كَثِيراً طَيِّباً مُبَارَكاً فِيهِ، غَيْرَ [مَكْفِيٍّ وَلاَ] مُوَدَّعٍ، وَلاَ مُسْتَغْنَىً عَنْهُ رَبَّنَا",
+   "maksud": "Sebanyak-banyak pujian bagi Allah, pujian yang elok lagi berkat padanya, tiada yang lebih baik darinya, tiada tempat berserah yang paling baik dan tiada yang lebih kaya daripadaNya iaitu Tuhan kami",
+   "rujukan": "Al-Bukhari 6/214, At-Tirmizi dengan lafaznya 5/507",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 182,
+   "arab": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُم، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+   "maksud": "Ya Allah, berkatilah mereka pada rezeki yang telah Engkau berikan kepada mereka, ampunilah mereka, dan rahmatilah mereka",
+   "rujukan": "Muslim 3/1615",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 183,
+   "arab": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَاسْقِ مَنْ سَقَانِي",
+   "maksud": "Ya Allah, berikanlah makanan kepada orang yang telah memberiku makan dan berikanlah minuman kepada orang yang telah memberiku minum",
+   "rujukan": "Muslim 3/126",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 184,
+   "arab": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلاَئِكَةُ",
+   "maksud": "Orang-orang yang berpuasa telah berbuka dengan kamu dan orang-orang yang mulia telah memakan makanan kamu serta para Malaikat mendoakan agar kamu mendapat rahmat",
+   "rujukan": "Abu Daud 3/367. Ibnu Majah 1/556, An-Nasai dalam Amal al-Yaum wa al-Lailah No. 296-298. Sahih Abu Daud 2/730, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 185,
+   "arab": "إِذَا دُعِيَ أَحَدُكُمْ فَلْيُجِبْ، فَإِنْ كَانَ صَائِماً فَلْيُصَلِّ، وَإِنْ كَانَ مُفْطِراً فَلْيَطْعَمْ {وَمَعْنَى فَلْيُصَلِّ أَيْ فَلْيَدْعُ}",
+   "maksud": "Apabila seseorang di antara kamu dijemput makan hendaklah dipenuhi. Kalau dia berpuasa hendaklah dia mendoakan (kepada orang yang menjemput). Kalau dia tidak berpuasa hendaklah dia makan",
+   "rujukan": "Muslim 2/1054",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 186,
+   "arab": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ",
+   "maksud": "Saya berpuasa, saya berpuasa",
+   "rujukan": "Al-Bukhari serta Fathul Bari 4/103, Muslim 2/806",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 187,
+   "arab": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا، وَبَارِكْ لَنَا فِي مَدِينَتِنَا، وَبَارِكْ لَنَا فِي صَاعِنَا، وَبَارِكْ لَنَا فِي مُدِّنَا",
+   "maksud": "Ya Allah, berilah berkat kepada buah-buahan kami, berilah berkat kepada negeri kami, berilah berkat kepada gantang (timbangan) kami dan berilah berkat kepada cupak kami",
+   "rujukan": "Muslim 2/1000",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 188,
+   "arab": "إِذَا عَطَسَ أَحَدُكُم فَلْيَقُلِ الْحَمْدُ لِلَّهِ، وَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ: يَرْحَمُكَ اللَّهُ، فَإِذَا قَالَ لَهُ: يَرحَمُكَ اللَّهُ، فَلْيَقُلْ: يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+   "maksud": "Apabila seseorang bersin hendaklah dia berkata: Segala puji bagi Allah\n\nSaudara atau temannya hendaklah menjawab: Semoga Allah memberi rahmat kepadamu\n\nApabila saudaranya berkata demikian hendaklah dia menjawab: Semoga Allah memberi petunjuk kepadamu dan memperbaiki urusanmu",
+   "rujukan": "Al-Bukhari 7/125",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 189,
+   "arab": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+   "maksud": "Semoga Allah memberi petunjuk kepada kamu dan memperbaiki hatimu",
+   "rujukan": "At-Tirmizi 5/82, Ahmad 4/400, Abu Daud 4/308. Lihat: Sahih At-Tirmizi 2/354",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 190,
+   "arab": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+   "maksud": "Semoga Allah memberkatimu dan ke atasmu dan menghimpunkan kamu berdua dalam kebaikan",
+   "rujukan": "Ashab as-Sunan kecuali An-Nasai. Lihat: Sahih At-Tirmizi 1/316",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 191,
+   "arab": "{إِذَا تَزَوَّجَ أَحَدُكُمُ امْرَأَةً، أَوْ إِذَا اشْتَرَى خَادِماً فَلْيَقُلْ:} اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ، وَإِذَا اشْتَرَى بَعِيراً فَلْيَأْخُذْ بِذِرْوَةِ سَنَامِهِ وَلْيَقُلْ مِثْلَ ذَلِكَ",
+   "maksud": "Ya Allah, aku memohon kepadaMu kebaikannya dan segala yang telah Engkau ciptakan dalam wataknya dan aku berlindung denganMu daripada kejahatannya dan kejahatan yang telah Engkau ciptakan dalam wataknya",
+   "rujukan": "Abu Daud 2/248, Ibnu Majah 1/617. Lihat: Sahih Ibnu Majah 1/324",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 192,
+   "arab": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
+   "maksud": "Dengan nama Allah. Ya Allah, jauhkan kami daripada syaitan dan jauhkanlah syaitan daripada anak yang Engkau rezekikan kepada kami",
+   "rujukan": "Al-Bukhari 6/141, Muslim 2/1028",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 193,
+   "arab": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+   "maksud": "Aku berlindung dengan Allah daripada syaitan yang direjam",
+   "rujukan": "Al-Bukhari 7/99, Muslim 4/2015",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 194,
+   "arab": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلاَكَ بِهِ، وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلاً",
+   "maksud": "Segala puji bagi Allah yang menyelamatkanku dari segala yang Engkau balakan dengannya dan memberikanku kelebihan di atas ramai makhluk yang dicipta dengan satu kelebihan",
+   "rujukan": "At-Tirmizi 5/494, 493. Lihat: Sahih At-Tirmizi 3/153",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 195,
+   "arab": "{عَنِ ابْنِ عُمَرَ رضي الله عنه قَالَ: كَانَ يُعَدُّ لِرَسُولِ اللَّهِ ﷺ فِي الْمَجْلِسِ الوَاحِدِ مِائَةُ مَرَّةٍ مِنْ قَبْلِ أَنْ يَقُومَ:} رَبِّ اغْفِرْ لِي، وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الغَفُورُ",
+   "maksud": "Wahai Tuhanku, ampunilah aku dan terimalah taubatku. Sesungguhnya Engkau sangat menerima taubat lagi Maha Pengampun",
+   "rujukan": "At-Tirmizi dan lainnya. Lihat: Sahih At-Tirmizi 3/153, Sahih Ibnu Majah 2/321. Lafaz hadis riwayat At-Tirmizi",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 196,
+   "arab": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+   "maksud": "Maha Suci Engkau Ya Allah, dengan memujiMu, aku mengaku bahawa tiada Tuhan yang berhak disembah melainkan Engkau. Aku memohon keampunan dan aku bertaubat kepadaMu",
+   "rujukan": "Ashab as-Sunan. Lihat: Sahih At-Tirmizi 3/153. An-Nasai dalam Amal al-Yaum wa al-Lailah No. 308",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 197,
+   "arab": "وَلَكَ",
+   "maksud": "Semoga Allah mengampunimu",
+   "rujukan": "Ahmad 5/82, An-Nasai dalam Amal al-Yaum wa al-Lailah 218 No. 421 tahqiq Dr. Hamadah",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 198,
+   "arab": "جَزَاكَ اللَّهُ خَيْراً",
+   "maksud": "Semoga Allah memberi balasan yang baik untukmu",
+   "rujukan": "At-Tirmizi No. 2035. Lihat: Sahih Al-Jami' 6244, Sahih At-Tirmizi 2/200",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 199,
+   "arab": "مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ {وَالْاسْتِعَاذَةُ بِاللَّهِ مِنْ فِتْنَتِهِ عَقِبَ التَّشَهُّدِ الْأَخِيرِ مِنْ كُلِّ صَلاَةٍ}",
+   "maksud": "Sesiapa menghafaz sepuluh ayat dari awal Surah Al-Kahfi nescaya dia terpelihara dari fitnah dajjal",
+   "rujukan": "Muslim 1/555, dalam satu riwayat: \"dari akhir Surah Al-Kahf\". 1/556",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 200,
+   "arab": "أَحَبَّكَ الَّذِي أَحْبَبْتَنِي لَهُ",
+   "maksud": "Semoga Allah menyayangimu kerana engkau menyayangiku keranaNya",
+   "rujukan": "Abu Daud 4/333, Sahih Abu Daud 3/965, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 201,
+   "arab": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ",
+   "maksud": "Semoga Allah memberkatimu dalam (menguruskan) keluarga dan hartamu",
+   "rujukan": "Al-Bukhari serta Fathul Bari 4/88",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 202,
+   "arab": "بارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، إِنَّمَا جَزَاءُ السَّلَفِ الْحَمْدُ وَالأَدَاءُ",
+   "maksud": "Semoga Allah memberkatimu dalam (menguruskan) keluarga dan hartamu. Sesungguhnya balasan bagi setiap pinjaman ialah memuji penunaiannya serta menjelaskannya",
+   "rujukan": "An-Nasai dalam Amal al-Yaum wa al-Lailah 300, Ibnu Majah 2/809. Lihat: Sahih Ibnu Majah 2/55",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 203,
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لاَ أَعْلَمُ",
+   "maksud": "Ya Allah, sesungguhnya aku berlindung denganMu dari melakukan syirik kepadaMu sedang aku mengetahuinya dan aku minta ampun daripadaMu di atas perbuatan yang aku tidak mengetahuinya",
+   "rujukan": "Ahmad 4/403 dan lainnya. Lihat: Sahih Al-Jami' 3/233, Sahih At-Targhib 1/19",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 204,
+   "arab": "وَفِيكَ بَارَكَ اللَّهُ",
+   "maksud": "Semoga Allah memberkati amalan kamu",
+   "rujukan": "Ibnu As-Sunni 138 No. 278. Lihat: Ibnu Al-Qayyim, Al-Wabil As-Saib 304 tahqiq Bashir 'Uyun",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 205,
+   "arab": "اللَّهُمَّ لاَ طَيْرَ إِلاَّ طَيْرُكَ، وَلاَ خَيْرَ إِلاَّ خَيْرُكَ، وَلاَ إِلَهَ غَيْرُكَ",
+   "maksud": "Ya Allah, tidak ada kesialan kecuali sesuatu yang telah Engkau tentukan. Tidak ada kebaikan kecuali kebaikan yang telah Engkau tentukan dan tiada Tuhan yang berhak disembah selain dariMu",
+   "rujukan": "Ahmad 2/220, Ibnu As-Sunni No. 292, Al-Albani, As-Silsilah As-sahihah 3/54 No. 1065. Adapun 'Al-Fa'lu' mengambil sempena baik dengan sesuatu disukai oleh Nabi ﷺ, kerana itu sewaktu Nabi ﷺ mendengar satu perkataan yang baik daripada seorang lelaki Baginda bersabda: \"Kami menganggap baik perkataan yang keluar dari mulut engkau\". Abu Daud, Ahmad, Al-Albani, As-Silsilah As-sahihah 2/263, Abi As-Sheikh, Akhlaq An-Nabi ﷺ 270",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 206,
+   "arab": "بِسْمِ اللَّهِ، وَالْحَمْدُ للَّهِ ﴿سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنقَلِبُونَ﴾، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَكَ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي؛ فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+   "maksud": "Dengan Nama Allah. Segala Puji bagi Allah. Maha Suci Tuhan yang telah memudahkan kenderaan ini untuk kami, sedang kami sebelum ini tidak terdaya menguasainya. Sesungguhnya kepada Tuhan kamilah kami akan kembali. Segala puji bagi Allah, Segala puji bagi Allah, Segala puji bagi Allah. Allah Maha Besar, Allah Maha Besar, Allah Maha Besar. Maha Suci Engkau, aku telah menzalimi diriku. Ampunilah daku. Sesungguhnya hanya Engkaulah Pengampun dosa-dosa",
+   "rujukan": "Abu Daud 3/34, At-Tirmizi 5/501. Lihat: Sahih At-Tirmizi 3/156",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 207,
+   "arab": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، ﴿سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ۝ وَإِنَّا إِلَى رَبِّنَا لَمُنقَلِبُونَ﴾ اللَّهُمَّ إِنّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا البِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَليفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ {وإذا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ:} آيِبُونَ، تائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ",
+   "maksud": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar, Maha Suci Tuhan yang telah memudahkan kenderaan ini untuk kami, sedang kami sebelum ini tidak terdaya menguasainya. Sesungguhnya kepada Tuhan kamilah kami akan kembali. Ya Allah, kami memohon kepadaMu dalam perjalanan kami kebaikan dan ketaqwaan dan amalan yang Engkau redhai, Ya Allah, ringankanlah perjalanan kami dan pendekkanlah jaraknya. Ya Allah Engkaulah Teman dalam perjalanan dan Pengurus bagi ahli keluarga. Ya Allah, aku memohon perlindunganMu dari kesulitan perjalanan, pandangan yang menyedihkan dan kejahatan yang boleh menimpa harta dan ahli keluarga. Setelah kembali bacalah doa di atas dan tambah dengan bacaan ini: Kami kembali dengan bertaubat dan menghambakan diri. Kepada Tuhan kami kami mengucapkan puji-pujian",
+   "rujukan": "Muslim 2/998",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 208,
+   "arab": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ، وَرَبَّ الأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّياطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، أَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ، وَخَيْرَ أَهْلِهَا، وَخَيْرَ مَا فِيهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ أَهْلِهَا، وَشَرِّ مَا فِيهَا",
+   "maksud": "Ya Allah, Tuhan tujuh petala langit dan segala yang dinaunginya dan Tuhan tujuh lapis bumi dan segala yang di atasnya, Tuhan yang menguasai syaitan-syaitan dan segala yang mereka sesatkan, Tuhan yang menguasai angin dan segala yang diterbangkannya, aku memohon kepadaMu kebaikan kampung ini, penduduk dan segala yang ada di dalamnya. Aku berlindung denganMu dari kejahatan kampung ini, penduduk dan segala yang ada di dalamnya",
+   "rujukan": "Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 2/100, Ibnu As-Sunni No.524. Al-Hafiz: Hassan, Takhrij Al-Azkar 5/154. Ibnu Baz: riwayat An-Nasai dan sanadnya Hasan, Tuhfatul Akhyar 37",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 209,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لاِ يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kerajaan dan bagiNya kepujian, Dia Yang Menghidupkan dan Mematikan, Dia Tetap Hidup dan tidak akan mati, di tanganNya kebaikan dan Dia berkuasa ke atas setiap sesuatu",
+   "rujukan": "At-Tirmizi 5/29111, Al-Hakim 1/538, Sahih Ibnu Majah 2/21, Sahih At-Tirmizi 3/152, Hasan",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 210,
+   "arab": "بِسْمِ اللَّهِ",
+   "maksud": "Dengan nama Allah",
+   "rujukan": "Abu Daud 4/296. Sahih Abu Daud 3/942, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 211,
+   "arab": "أَسْتَوْدِعُكُمُ اللَّهَ الَّذِي لاَ تَضِيعُ وَدَائِعُهُ",
+   "maksud": "Aku serahkan kamu kepada Allah yang tidak pernah mensia-siakan simpanan yang ditinggalkan kepadaNya",
+   "rujukan": "Ahmad 2/403, Ibnu Majah 2/943. Lihat: Sahih Ibnu Majah 2/133",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 212,
+   "arab": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ",
+   "maksud": "Aku serahkan agamamu, amanahmu dan penamat amalanmu kepada Allah",
+   "rujukan": "Ahmad 2/7, At-Tirmizi 5/499. Lihat: Sahih At-Tirmizi 2/155",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 213,
+   "arab": "زَوَّدَكَ اللَّهُ التَّقْوَى، وَغَفَرَ ذَنْبَكَ، وَيَسَّرَ لَكَ الخَيْرَ حَيْثُ ما كُنْتَ",
+   "maksud": "Semoga Allah menambah kepadamu ketaqwaan dan mengampunkan dosa kamu dan memudahkan kepadamu kebaikan di sebarang tempat kamu berada",
+   "rujukan": "At-Tirmizi. Lihat: Sahih At-Tirmizi 3/155",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 214,
+   "arab": "{قَالَ جَابِرٌ رضي الله عنه:} كُنَّا إِذَا صَعَدْنَا كَبَّرْنَا، وَإِذَا نَزَلْنَا سَبَّحْنَا",
+   "maksud": "Apabila menaiki bukit, baca (1) Allah Maha Besar, dan bila menuruni bukit, baca (2) Maha Suci Allah",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/135",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 215,
+   "arab": "سَمَّعَ سَامِعٌ بِحَمْدِ اللَّهِ، وَحُسْنِ بَلاَئِهِ عَلَيْنَا، رَبَّنَا صاحِبْنَا، وَأَفْضِلْ عَلَيْنَا، عَائِذاً بِاللَّهِ مِنَ النَّارِ",
+   "maksud": "Telah ada yang bersaksi bahawa kami memuji Allah Ta'ala di atas segala nikmat dan ujianNya. Wahai Tuhan kami, temanilah (peliharalah) kami, anugerahkanlah kami kelebihan berlindung dengan Allah daripada api Neraka",
+   "rujukan": "Muslim 4/2086, Syarah An-Nawawi 17/39",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 216,
+   "arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+   "maksud": "Aku berlindung dengan kalimat Allah yang sempurna dari kejahatan semua makhluk",
+   "rujukan": "Muslim 4/2080",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 217,
+   "arab": "يُكَبِّرُ عَلَى كُلِّ شَرَفٍ ثَلاَثَ تَكْبِيرَاتٍ ثُمَّ يَقُولُ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزابَ وَحْدَهُ",
+   "maksud": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar. Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kerajaan dan bagiNya kepujian dan Dia berkuasa ke atas setiap sesuatu. Kami kembali dengan bertaubat, menghambakan diri dan kepada Tuhan kami mengucapkan puji-pujian. Allah telah menepati janjiNya dan membela hambanya dan mengalahkan tentera musuh dengan sendiriNya",
+   "rujukan": "Al-Bukhari 7/163, Muslim 2/980",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 218,
+   "arab": "{كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ الْأَمْرُ يَسُرُّهُ قَالَ:} الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ {وَإِذَا أَتَاهُ الْأَمْرُ يَكْرَهُهُ قَالَ:} الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+   "maksud": "Apabila menerima sesuatu yang menyenangkan, Nabi ﷺ membaca: Segala puji bagi Allah yang dengan nikmatNya sempurnalah perkara-perkara yang baik.\n\nApabila menerima sesuatu yang menyusahkan, Baginda membaca: Segala puji bagi Allah atas segalanya",
+   "rujukan": "Ibnu As-Sunni dalam Amal al-Yaum wa al-Lailah dan Al-Hakim mentashihnya 1/499, Al-Albani mentashihnya dalam Sahih Al-Jami' 4/201",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 219,
+   "arab": "{قَالَ النَّبِيُّ ﷺ:} مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً",
+   "maksud": "Nabi ﷺ bersabda: Sesiapa yang berselawat ke atasku sekali, Allah akan memberi rahmat kepadanya sepuluh kali",
+   "rujukan": "Muslim 1/288",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 220,
+   "arab": "{وَقَالَ ﷺ:} لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُم تَبْلُغُنِي حَيْثُ كُنْتُمْ",
+   "maksud": "Nabi ﷺ bersabda: Jangan kamu jadikan kuburku seperti tempat perayaan dan ucaplah selawat ke atasku kerana sesungguhnya selawat kamu akan sampai kepadaku di mana saja kamu berada",
+   "rujukan": "Abu Daud 2/218, Ahmad 2/367, Sahih Abu Daud 2/283, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 221,
+   "arab": "{وَقَالَ ﷺ:} الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ",
+   "maksud": "Nabi ﷺ bersabda: Orang yang bakhil ialah orang yang apabila disebut namaku di sisinya, dia tidak berselawat ke atasku",
+   "rujukan": "At-Tirmizi 5/551 dan lainnya. Lihat: Sahih Al-Jami' 3/25, Sahih At-Tirmizi 3/177",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 222,
+   "arab": "{وَقَالَ ﷺ:} إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الْأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ",
+   "maksud": "Nabi ﷺ bersabda: Allah mempunyai Malaikat-malaikat yang berjalan di bumi untuk menyampaikan kepadaku salam dari umatku",
+   "rujukan": "An-Nasai, Al-Hakim 2/421, Sahih An-Nasai 1/274, sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 223,
+   "arab": "{وَقَالَ ﷺ:} مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِيَ حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ",
+   "maksud": "Nabi ﷺ bersabda: Tidak ada orang yang mengucapkan salam kepadaku melainkan Allah mengembalikan kepadaku rohku hingga aku membalas salam",
+   "rujukan": "Abu Daud No. 2041. Sahih Abu Daud 1/383, Hasan",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 224,
+   "arab": "{قَالَ رَسُولُ اللَّهِ ﷺ:} لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلاَ أَدُلُّكُم عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُم، أَفْشُوا السَّلاَمَ بَيْنَكُمْ",
+   "maksud": "Nabi ﷺ bersabda: Kamu tidak akan masuk syurga hingga kamu beriman dan tidak sempurna iman kamu hingga kamu berkasih sayang sesama muslim. Mahukan aku tunjukkan kepada kamu suatu perkara yang apabila kamu melakukannya kamu akan berkasih sayang? Sebarkan salam di antara kamu",
+   "rujukan": "Muslim 1/74 dan lainnya",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 225,
+   "arab": "ثَلاَثٌ مَنْ جَمَعَهُنَّ فَقَدْ جَمَعَ الْإِيمَانَ: الْإِنْصَافُ مِنْ نَفْسِكَ، وَبَذْلُ السَّلاَمِ لِلْعَالَمِ، وَالْإِنْفَاقُ مِنَ الإِقْتَارِ",
+   "maksud": "Ada tiga perkara yang apabila orang mampu melakukannya maka dia telah mengumpulkan keimanan; 1 - menginsafi diri. 2 - mengucap salam kepada orang alim dan 3 - memberi derma dalam keadaan fakir",
+   "rujukan": "Al-Bukhari serta Fathul Bari 1/82 dari kata kata Ammar r.a.",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 226,
+   "arab": "{وَعَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا: أنَّ رَجُلاً سَأَلَ النَّبِيَّ ﷺ أيُّ الْإِسْلاَمِ خَيْرٌ قَالَ:} تُطْعِمُ الطَّعَامَ، وَتَقْرأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+   "maksud": "Dari Abdullah bin Umar r.a.: Seorang lelaki bertanya Nabi ﷺ: Manakah Islam yang paling baik? Sabda Baginda yang bermaksud: Hendaklah engkau memberi makan dan mengucap salam kepada mereka yang kamu kenal dan yang tidak kenal",
+   "rujukan": "Al-Bukhari serta Fathul Bari 1/55, Muslim 1/65",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 227,
+   "arab": "إذَا سَلَّمَ عَلَيْكُمْ أَهْلُ الْكِتَابِ فَقُولُوا: وَعَلَيْكُمْ",
+   "maksud": "Dan ke atas kamu",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/42, Muslim 4/1705",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 228,
+   "arab": "إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ؛ فَإِنَّهَا رَأَتْ مَلَكاً وَإِذَا سَمِعْتُمْ نَهِيقَ الْحِمَارِ فَتَعَوَّذُوا بِاللَّهِ مِنَ الشَّيطَانِ؛ فَإِنَّهُ رَأَى شَيْطَاناً",
+   "maksud": "Apabila kamu mendengar kokokan ayam maka pohonlah rahmat daripada Allah kerana sesungguhnya ia telah melihat malaikat. Apabila kamu mendengar suara himar maka pohonlah perlindungan dengan Allah daripada syaitan kerana sesungguhnya ia telah melihat syaitan",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/350, Muslim 4/2092",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 229,
+   "arab": "إِذَا سَمِعْتُمْ نُبَاحَ الْكِلاَبِ وَنَهِيقَ الْحَمِيرِ بِاللَّيْلِ فَتَعَوَّذُوا بِاللَّهِ مِنْهُنَّ؛ فَإِنَّهُنَّ يَرَيْنَ مَا لاَ تَرَوْنَ",
+   "maksud": "Apabila kamu mendengar salakan anjing, maka pohonlah perlindungan dengan Allah daripadanya, kerana sesungguhnya ia telah melihat sesuatu yang kamu tidak lihat",
+   "rujukan": "Abu Daud 4/327, Ahmad 3/306. Sahih Abu Daud 3/961, Sahih",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 230,
+   "arab": "{قَالَ النَّبِيُّ ﷺ:} اللَّهُمَّ فَأَيُّمَا مُؤْمِنٍ سَبَبْتُهُ فَاجْعَلْ ذَلِكَ لَهُ قُرْبَةً إِلَيْكَ يَوْمَ الْقِيَامَةِ",
+   "maksud": "Ya Allah, sesiapa sahaja daripada kalangan orang mukmin yang pernah aku caci, maka jadikanlah ia sebagai satu amalan yang mendekatkan dirinya kepadaMu pada hari kiamat",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/171, Muslim 4/2007",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 231,
+   "arab": "{قَالَ النَّبِيُّ ﷺ:} إِذَا كَانَ أَحَدُكُم مَادِحاً صَاحِبَهُ لاَ مَحَالَةَ فَلْيَقُلْ: أَحْسِبُ فُلاَناً وَاللَّهُ حَسِيبُهُ، وَلاَ أُزَكِّي عَلَى اللَّهِ أَحَداً، أَحْسِبُهُ – إِنْ كَانَ يَعْلَمُ ذَاكَ – كَذَا وَكَذَا",
+   "maksud": "Sabda Rasulullah ﷺ: Apabila seseorang mesti memuji saudaranya hendaklah dia berkata: Saya kira Fulan (sebut nama), dan Allahlah yang mengawasi perbuatannya dan saya tidak membersihkan seseorang di hadapan Allah. Kalau dia tahu katakanlah 'Saya kira... (sebutkan)'",
+   "rujukan": "Muslim 4/2296 No. 3000",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 232,
+   "arab": "اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لاَ يَعْلَمُونَ، [وَاجْعَلْنِي خَيْراً مِمَّا يَظُّنُّونَ]",
+   "maksud": "Ya Allah, janganlah Engkau hukum salah ke atasku dengan segala yang mereka katakan kepadaku dan ampuni semua kesalahanku yang mereka tidak mengetahuinya serta jadikanlah diriku lebih baik dari sangkaan yang mereka sangkakan",
+   "rujukan": "Al-Bukhari dalam Al-Adab al-Mufrad No. 761, Sahih Al-Adab al-Mufrad No. 585, dalam kurungan tambahan dari Al-Baihaqi dalam Syu'abul Iman 4/228 daripada rawi lain",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 233,
+   "arab": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ، وَالنِّعْمَةَ، لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
+   "maksud": "Ku sambut seruanMu ya Ilahi, ku sambut seruanMu. Ku sambut seruanMu, tiada sekutu bagiMu, ku sambut seruanMu. Sesungguhnya segala puji, nikmat dan kerajaan adalah milikmu, tiada sekutu bagiMu",
+   "rujukan": "Al-Bukhari serta Fathul Bari 3/408, Muslim 2/841",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 234,
+   "arab": "طَافَ النَّبيُّ ﷺ بِالْبَيْتِ عَلَى بَعِيرٍ كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَيْءٍ عِنْدَهُ وَكَبَّرَ",
+   "maksud": "Allah Maha Besar",
+   "rujukan": "Al-Bukhari serta Fathul Bari 3/476",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 235,
+   "arab": "﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾",
+   "maksud": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat serta selamatkan kami dari azab neraka",
+   "rujukan": "Abu Daud 2/179, Ahmad 3/411, Al-Baghawi, Syarh As-Sunnah 7/128, Sahih Abu Daud 1/354, Hasan. Ayat 201 dari Surah Al-Baqarah",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 236,
+   "arab": "لَمَّا دَنَا النَّبِيُّ ﷺ مِنَ الصَّفَا قَرَأَ: ﴿إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَآئِرِ اللَّهِ﴾ أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ فَبَدَأَ بِالصَّفَا فَرَقِيَ عَلَيْهِ حَتَّى رَأَى الْبَيْتَ، فَاسْتَقْبَلَ الْقِبْلَةَ، فَوَحَّدَ اللَّهَ وَكبَّرَهُ وَقَالَ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ، ثُمَّ دَعَا بَيْنَ ذلكَ. قَالَ مِثْلَ هَذَا ثَلاَثَ مَرَّاتٍ الْحَدِيثُ. وَفِيهِ: فَفَعَلَ عَلَى الْمَرْوَةِ كَمَا فَعَلَ عَلَى الصَّفَا",
+   "maksud": "Sesungguhnya Bukit Safa dan marwah adalah sebahagian dari syiar tempat beribadat kepada Allah. Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kerajaan dan bagiNya kepujian dan Dia berkuasa ke atas setiap sesuatu. Tiada Tuhan melainkan Allah Yang Esa tiada sekutu bagiNya. Allah telah menepati janjiNya dan membela hambanya dan mengalahkan tentera musuh dengan sendiriNya",
+   "rujukan": "Muslim 2/888",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 237,
+   "arab": "{قَالَ النَّبِيُّ ﷺ:} خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ، وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبيُّونَ مِنْ قَبْلِي: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kerajaan dan bagiNya kepujian, dan Dia berkuasa ke atas setiap sesuatu",
+   "rujukan": "At-Tirmizi. Al-Albani, Sahih At-Tirmizi 3/184, As-Silsilah As-Sahihah 4/6",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 238,
+   "arab": "رَكِبَ النَّبِيُّ ﷺ الْقَصْوَاءَ حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ (فَدَعَاهُ، وَكَبَّرَهُ، وَهَللَّهُ، وَوَحَّدَهُ) فَلَمْ يَزَلْ وَاقِفاً حَتَّى أَسْفَرَ جِدَّاً فَدَفَعَ قَبْلَ أَنْ تَطْلُعَ الشَّمسُ",
+   "maksud": "Nabi ﷺ menaiki unta yang bernama al-Qaswa (dari Arafah) hingga sampai ke Al-Mash'aril Haram lalu Baginda menghadap ke arah kiblat lalu berdoa, bertakbir, bertahlil serta membaca kalimah tauhid. Baginda melakukannya selepas solat subuh) berterusan hingga langit nampak terang, kemudian Baginda berangkat menuju ke Mina sebelum terbit matahari",
+   "rujukan": "Muslim 2/891",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 239,
+   "arab": "يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ عِنْدَ الْجِمَارِ الثَّلاَثِ، ثُمَّ يَتَقَدَّمُ، ويَقِفُ يَدْعُو مُسْتَقْبِلَ الْقِبلَةِ، رَافِعاً يَدَيْهِ بَعْدَ الْجَمْرَةِ الْأُولَى وَالثَّانِيَةِ. أَمَّا جَمْرَةُ الْعَقَبَةِ فَيَرْمِيهَا وَيُكَبِّرُ عِنْدَ كُلِّ حَصَاةٍ وَيَنْصَرِفُ وَلاَ يَقِفُ عِنْدَهَا",
+   "maksud": "Nabi ﷺ bertakbir setiap kali melontar ketiga-tiga jamrah. Kemudian Baginda pergi ke hadapan jamrah serta menghadap ke arah kiblat dan berdoa dengan mengangkat kedua tangannya. Baginda melakukannya selepas Jamrah Ula (pertama) dan Wusta (tengah). Adapun selepas Jamrah Aqabah, Baginda bertakbir ketika melontar setiap biji anak batu kemudian terus pergi tanpa berhenti untuk berdoa (seperti dua jamrah di atas)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 3/583-584, 581. Muslim",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 240,
+   "arab": "سُبْحَانَ اللَّهِ!",
+   "maksud": "Maha Suci Allah",
+   "rujukan": "Al-Bukhari serta Fathul Bari 1/210,390,414, Muslim 4/1857",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 241,
+   "arab": "اللَّهُ أَكْبَرُ!",
+   "maksud": "Allah Maha Besar",
+   "rujukan": "Al-Bukhari serta Fathul Bari 8/441. Lihat: Sahih At-Tirmizi 2/103, 235, Ahmad 5/218",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 242,
+   "arab": "كَانَ النَّبيُّ ﷺ إِذَا أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يُسَرُّ بِهِ خَرَّ سَاجِداً شُكْراً لِلَّهِ تَبَارَكَ وَتَعَالَى",
+   "maksud": "Apabila ada sesuatu yang menggembirakan Nabi ﷺ, Baginda terus sujud syukur kepada Allah Tabaraka Wa'Ta'ala",
+   "rujukan": "Ahlu as-Sunan kecuali An-Nasai. Lihat: Sahih Ibnu Majah 1/233, Irwa' al-Ghalil 2/226",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 243,
+   "arab": "ضَعْ يَدَكَ عَلَى الَّذِي تَألَّمَ مِنْ جَسَدِكَ وَقُلْ: بِسْمِ اللَّهِ، ثَلاَثاً، وَقُلْ سَبْعَ مَرَّاتٍ: أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+   "maksud": "Baca 'Bismillah' (Tiga kali), diikuti dengan: Aku berlindung dengan Allah dan kekuasaanNya dari kejahatan yang aku dapati dan aku takut (Tujuh kali)",
+   "rujukan": "Muslim 4/1728",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 244,
+   "arab": "إِذَا رَأَى أَحَدُكُم مِنْ أَخِيهِ، أَوْ مِنْ نَفْسِهِ، أَوْ مِنْ مَالِهِ مَا يُعْجِبُهُ [فَلْيَدْعُ لَهُ بِالْبَرَكَةِ] فَإِنَّ الْعَيْنَ حَقٌّ",
+   "maksud": "Apabila seseorang daripada kamu melihat saudaranya atau dirinya atau hartanya yang mengagumkankannya, maka hendaklah dia berdoa untuk keberkatan saudaranya (dengan berkata \"Masha'Allah\"), kerana 'ain adalah benar (berlaku)",
+   "rujukan": "Musnad Ahmad 4/447, Ibnu Majah, Malik, Al-Albani, Sahih Al-Jami' 1/212, Sahih. Lihat: Al-Arnauut, Tahqiq Zadul Ma'aad 4/170",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 245,
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ!",
+   "maksud": "Tiada Tuhan yang berhak disembah melainkan Allah",
+   "rujukan": "Al-Bukhari serta Fathul Bari 6/181, Muslim 4/2208",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 246,
+   "arab": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ [اللَّهُمَّ مِنْكَ وَلَكَ] اللَّهُمَّ تَقَبَّلْ مِنِّي",
+   "maksud": "Dengan nama Allah dan Allah Maha Besar. Ya Allah, binatang ini daripada Engkau dan akan kembali kepada Engkau. Ya Allah, terimalah daripadaku",
+   "rujukan": "Muslim 3/1557, Al-Baihaqi 8/287, dalam kurungan riwayat Al-Baihaqi dan jumlah terakhir diriwayat dengan makna dari Muslim",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 247,
+   "arab": "أَعُوذُ بكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لاَ يُجَاوِزُهُنَّ بَرٌّ وَلاَ فَاجِرٌ: مِنْ شَرِّ مَا خَلَقَ، وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلاَّ طَارِقاً يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ",
+   "maksud": "Aku berlindung dengan kalimat Allah yang sempurna, yang tidak boleh ditembusi oleh orang yang baik dan yang jahat, dari kejahatan semua makhluk, dari kejahatan semua yang turun dari langit dan yang naik kepadanya, dari kejahatan semua yang tumbuh di dalam bumi dan yang keluar daripadanya, dari kejahatan fitnah yang berlaku di waktu malam dan siang dan dari kejahatan yang datang (pada waktu malam) kecuali dengan tujuan baik, wahai Tuhan yang Maha Pengasih",
+   "rujukan": "Ahmad 3/419 Sanadnya Sahih, Ibnu As-Sunni No. 637, Al-Arnauut: Sahih, Takhrij At-Tahawi 133. Lihat Majma' Az-Zawaid 10/127.",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 248,
+   "arab": "{قَالَ رَسُولُ اللَّهِ ﷺ:} وَاللَّهِ إِنِّي لأَسْتَغفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةٍ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nDemi Allah, sesungguhnya aku meminta ampun dan bertaubat kepadaNya setiap hari lebih dari tujuh puluh kali",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/101",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 249,
+   "arab": "{وَقَالَ ﷺ:} يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nWahai manusia, Bertaubatlah kamu kepada Allah! Sesungguhnya Aku bertaubat kepadaNya setiap hari seratus kali",
+   "rujukan": "Muslim 4/2076",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 250,
+   "arab": "{وَقَالَ ﷺ:} مَنْ قَالَ أَسْتَغْفِرُ اللَّهَ الْعَظيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيّوُمُ وَأَتُوبُ إِلَيهِ، غَفَرَ اللَّهُ لَهُ وَإِنْ كَانَ فَرَّ مِنَ الزَّحْفِ",
+   "maksud": "Aku minta ampun daripada Allah yang tidak ada Tuhan yang berhak disembah selain daripadaNya, yang hidup dan yang menguruskan makhlukNya dan aku bertaubat kepadaNya",
+   "rujukan": "Abu Daud 2/85, At-Tirmizi 5/569, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/511, Al-Albani, Sahih At-Tirmizi 3/182, Sahih, Jami' Al-Usul Li Ahadis Ar-Rasul tahqiq Al-Arnauut 4/389-390",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 251,
+   "arab": "{وَقَالَ ﷺ:} أَقْرَبُ مَا يَكُونُ الرَّبُّ مِنَ الْعَبْدِ فِي جَوْفِ اللَّيْلِ الآخِرِ فَإِنِ اسْتَطَعْتَ أَنْ تَكُونَ مِمَّنْ يَذْكُرُ اللَّهَ فِي تِلْكَ السَّاعَةِ فَكُنْ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nWaktu yang paling hampir antara Tuhan dengan hambanya ialah pada akhir malam. Kalau kamu mampu untuk berzikir kepada Allah pada waktu itu hendaklah kamu lakukan",
+   "rujukan": "At-Tirmizi, An-Nasai 1/279, Al-Hakim. Lihat: Sahih At-Tirmizi 3/183, Jami' Al-Usul Li Ahadis Ar-Rasul tahqiq Al-Arnauut 4/144",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 252,
+   "arab": "{وَقَالَ ﷺ:} أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكثِرُوا الدُّعَاءَ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nKeadaan yang paling hampir antara seorang hamba dengan Tuhannya ialah sewaktu dia sujud. Maka perbanyakkan doa pada waktu itu",
+   "rujukan": "Muslim 1/350",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 253,
+   "arab": "{وَقَالَ ﷺ:} إِنَّهُ لَيُغَانُ عَلَى قَلْبِي وَإِنِّي لأَسْتَغْفِرُ اللَّهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nSesungguhnya hatiku lupa (tidak ingat kepada Allah) dan sesungguhnya aku meminta ampun daripada Allah setiap hari 100 kali",
+   "rujukan": "Muslim 4/2075. Lihat: Jami' Al-Usul 4/386",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 254,
+   "arab": "قَالَ ﷺ مَنْ قَالَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ فِي يَوْمٍ مِائَةَ مَرَّةٍ حُطَّتْ خَطَايَاهُ وَلَوْ كَانَتْ مِثْلَ زَبَدِ الْبَحْر",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nSesiapa yang membaca 'Maha Suci Allah dan bagiNya segala pujian' setiap hari seratus kali, dihapuskan kesalahannya walaupun sebanyak buih di laut",
+   "rujukan": "Al-Bukhari 7/168, Muslim dengan lafaznya 4/2071",
+   "kali": 100,
+   "audio": true
+  },
+  {
+   "id": 255,
+   "arab": "{وَقَالَ ﷺ:} مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ عَشْرَ مِرَارٍ، كَانَ كَمَنْ أَعْتَقَ أَرْبَعَةَ أَنْفُسٍ مِنْ وَلَدِ إِسْمَاعِيلَ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nSesiapa yang membaca 'Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, bagiNya kerajaan dan bagiNya kepujian dan Dia berkuasa ke atas setiap sesuatu' sepuluh kali, baginya pahala seperti mereka yang memerdekakan empat orang dari keturunan Nabi Ismail",
+   "rujukan": "Al-Bukhari 7/168, Muslim 4/2072",
+   "kali": 10,
+   "audio": true
+  },
+  {
+   "id": 256,
+   "arab": "{وَقَالَ ﷺ:} كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحانَ اللَّهِ الْعَظِيمِ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nDua kalimah yang ringan di lidah, berat di atas neraca timbangan dan disukai oleh Tuhan yang Maha Pengasih ialah: 'Maha Suci Tuhan dan bagiNya segala pujian' (dan) 'Maha Suci Tuhan yang Maha Agung'",
+   "rujukan": "Al-Bukhari 7/168, Muslim 4/2072",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 257,
+   "arab": "{وَقَالَ ﷺ:} لَأَنْ أَقُولَ سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، أَحَبُّ إِلَيَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمسُ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nSesungguhnya aku membaca 'Maha Suci Allah, dan bagiNya segala kepujian, Tiada Tuhan yang berhak disembah selainNya, dan Allah Maha Besar' lebih aku suka dari semua yang disinari oleh matahari keatasnya",
+   "rujukan": "Muslim 4/2072",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 258,
+   "arab": "{وَقَالَ ﷺ:} أَيَعْجِزُ أَحَدُكُم أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ {فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ؟ قَالَ:} يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ، فَيُكتَبُ لَهُ أَلْفُ حَسَنَةٍ أَوْ يُحَطُّ عَنْهُ أَلْفُ خَطِيئَةٍ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nUcaplah Tasbih seratus kali nescaya ditulis baginya seribu kebaikan atau dihapuskan darinya seribu kesalahan",
+   "rujukan": "Muslim 4/2073",
+   "kali": 100,
+   "audio": true
+  },
+  {
+   "id": 259,
+   "arab": "مَنْ قَالَ: سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nSesiapa yang membaca 'Maha Suci Tuhan yang Maha Agung dan bagiNya segala pujian' nescaya ditanam baginya sepohon kurma di dalam syurga",
+   "rujukan": "At-Tirmizi 5/511, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/501. Lihat: Sahih Al-Jami' 5/531, Sahih At-Tirmizi 3/160",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 260,
+   "arab": "{وَقَالَ ﷺ:} يَا عَبْدَ اللَّهِ بْنَ قَيْسٍ أَلاَ أَدُلُّكَ عَلَى كَنْزٍ مِنْ كُنُوزِ الْجَنَّةِ ؟ {فَقُلْتُ: بَلَى يَا رَسُولَ اللَّهِ، قَالَ:} قُلْ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nUcaplah 'Tidak ada daya dan upaya kecuali dengan pertolongan Allah'",
+   "rujukan": "Al-Bukhari serta Fathul Bari 11/213, Muslim 4/2076",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 261,
+   "arab": "{وَقَالَ ﷺ:} أَحَبُّ الْكَلاَمِ إِلَى اللَّهِ أَرْبَعٌ: سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، لاَ يَضُرُّكَ بِأَيِّهِنَّ بَدَأتَ",
+   "maksud": "Ucapan yang paling disukai oleh Allah ialah empat: 'Maha Suci Allah', 'segala puji bagi Allah', 'Tiada Tuhan yang berhak disembah selain Allah' dan 'Allah Maha Besar'. Tiada masalah sekiranya kamu mulai dengan salah satu daripadanya dan diikuti dengan yang lainnya",
+   "rujukan": "Muslim 3/1685",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 262,
+   "arab": "{جَاءَ أَعْرَابِيٌّ إِلَى رَسُولِ اللَّهِ ﷺ فَقَالَ: عَلِّمْنِي كَلاماً أَقُولُهُ: قَالَ:} قُلْ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، اللَّهُ أَكْبَرُ كَبِيراً، وَالْحَمْدُ لِلَّهِ كَثِيراً، سُبْحَانَ اللَّهِ رَبِّ العَالَمِينَ، لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ الْعَزِيزِ الْحَكِيمِ {قَالَ: فَهَؤُلاَءِ لِرَبِّي، فَمَا لِي؟ قَالَ:} قُلْ: اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَارْزُقْنِي",
+   "maksud": "Rasulullah ﷺ bersabda:\n\nUcaplah 'Tiada Tuhan yang berhak disembah melainkan Allah Yang Esa tiada sekutu bagiNya, Allah Yang Maha Besar lagi Agung, segala pujian sebanyaknya bagi Allah, Maha Suci Allah Tuhan sekelian alam, tidak ada daya dan upaya kecuali dengan pertolongan Allah yang Maha Mulia lagi Bijaksana'. 'Ya Allah, ampunilah kesalahanku, kasihanilah aku, berilah petunjuk kepadaku dan berilah rezeki kepadaku'",
+   "rujukan": "Muslim 4/2072",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 263,
+   "arab": "{كَانَ الرَّجُلُ إِذَا أَسْلَمَ عَلَّمَهُ النَّبيُّ ﷺ الصَّلاَةَ ثُمَّ أَمَرَهُ أَنْ يَدْعُوَ بِهَؤُلاَءِ الْكَلِمَاتِ:} اللَّهُمَّ اغْفِرِ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي وَارْزُقْنِي",
+   "maksud": "Ya Allah, ampunilah kesalahanku, kasihanilah aku, berilah petunjuk dan kesejahteraan kepadaku dan berilah rezeki kepadaku",
+   "rujukan": "Muslim 4/2073",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 264,
+   "arab": "إِنَّ أَفْضَلَ الدُّعَاءِ الْحَمْدُ لِلَّهِ، وَأَفْضَلَ الذِّكْرِ لاَ إِلَهَ إِلاَّ اللَّهُ",
+   "maksud": "Sebaik-baik (afdhal) doa ialah 'Segala puji bagi Allah', dan sebaik-baik (afdhal) zikir ialah 'Tiada Tuhan yang berhak disembah melainkan Allah",
+   "rujukan": "At-Tirmizi 5/462, Ibnu Majah 2/1249, Al-Hakim mentashihnya dan disokong oleh Az-Zahabi 1/503. Lihat: Sahih Al-Jami' 1/362",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 265,
+   "arab": "{الْبَاقِيَاتُ الصَّالِحَاتُ:} سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+   "maksud": "Maha Suci Allah, segala puji bagi Allah, Tiada Tuhan yang berhak disembah selain Allah, Allah Maha Besar, tidak ada daya dan upaya kecuali dengan pertolongan Allah",
+   "rujukan": "Ahmad No. 513 susunan Ahmad Syakir dengan sanad yang sahih. Lihat Majma' Az-Zawaid 1/297",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 266,
+   "arab": "{عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رضي الله عنه قَالَ:} رَأَيْتُ النَّبيَّ ﷺ يَعْقِدُ التَّسْبِيحَ {وفي زيادةٍ:} بِيَمِينِهِ",
+   "maksud": "Daripada Abdullah bin Amru r.a. katanya: Saya melihat Nabi ﷺ menghitung bacaan tasbih dengan (jari-jari) tangan kanannya",
+   "rujukan": "Abu Daud dengan lafaznya 2/81, At-Tirmizi 5/521. Lihat: Sahih Al-Jami' 4/271 No. 4865",
+   "kali": 1,
+   "audio": true
+  },
+  {
+   "id": 267,
+   "arab": "{قَالَ النَّبِيُّ ﷺ} إِذَا كَانَ جُنْحُ اللَّيْلِ – أَوْ أَمْسَيْتُم – فَكُفُّوا صِبْيانَكُم، فَإِنَّ الشَّيَاطِينَ تَنْتَشِرُ حِينَئِذٍ، فَإِذَا ذَهَبَ سَاعَةٌ مِنَ اللَّيلِ فَخَلُّوهُمْ، وَأَغْلِقُوا الأَبْوَابَ وَاذْكُرُوا اسْمَ اللَّهِ؛ فَإِنَّ الشَّيطَانَ لاَ يَفْتَحُ بَاباً مُغلَقاً، وَأَوْكُوا قِرَبَكُمْ، وَاذْكُرُوا اسْمَ اللَّهِ، وَخَمِّرُوا آنِيَتَكُم، وَاذْكُرُوا اسْمَ اللَّهِ، وَلَوْ أَنْ تَعْرُضُوا عَلَيْهَا شَيْئاً، وَأَطْفِئُوا مَصَابِيحَكُمْ",
+   "maksud": "Apabila tiba waktu senja atau menjelang malam maka tahanlah anak-anak kamu (dari keluar rumah) kerana waktu itu syaitan berkeliaran. Apabila malam telah berlalu seketika, maka lepaslah mereka serta tutuplah pintu-pintu rumah dan sebutlah nama Allah kerana syaitan tidak akan membuka pintu yang tertutup. Tutuplah bekas air kamu serta sebutlah nama Allah dan tutuplah bekas makanan kamu serta sebutlah nama Allah. kalau penutup tidak ada, letaklah di atasnya sesuatu dan padamkan lampu (apabila kamu tidur)",
+   "rujukan": "Al-Bukhari serta Fathul Bari 10/88, Muslim 3/1595",
+   "kali": 1,
+   "audio": true
+  }
+ ],
+ "sesi": {
+  "pagi": [
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   98
+  ],
+  "petang": [
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   96,
+   97,
+   98
+  ],
+  "tidur": [
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111
+  ]
+ }
+}
