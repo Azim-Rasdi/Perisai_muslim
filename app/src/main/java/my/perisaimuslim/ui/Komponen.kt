@@ -49,13 +49,13 @@ import my.perisaimuslim.Simpanan
 @Composable
 fun Butang(
     teks: String, tekan: () -> Unit, modifier: Modifier = Modifier, ikon: ImageVector? = null,
-    penuh: Boolean = true, hidup: Boolean = true, latar: Color = Warna.Pain, warnaTeks: Color = Color.White,
+    penuh: Boolean = true, hidup: Boolean = true, latar: Color = Warna.Utama, warnaTeks: Color = Warna.AtasUtama,
 ) {
     Button(
-        onClick = tekan, enabled = hidup, modifier = modifier.heightIn(min = 60.dp), shape = RoundedCornerShape(10.dp),
+        onClick = tekan, enabled = hidup, modifier = modifier.heightIn(min = 60.dp), shape = RoundedCornerShape(4.dp),
         colors = if (penuh) ButtonDefaults.buttonColors(containerColor = latar, contentColor = warnaTeks)
-        else ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Warna.Pain),
-        border = if (penuh) null else BorderStroke(2.dp, Warna.Pain),
+        else ButtonDefaults.buttonColors(Warna.Latar, Warna.Utama, Warna.Latar, Warna.Pudar.copy(alpha = .5f)),
+        border = if (penuh) null else BorderStroke(2.dp, if (hidup) Warna.Utama else Warna.Garis),
         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
     ) {
         if (ikon != null) {
@@ -69,7 +69,7 @@ fun Butang(
 /** Bar atas yang sentiasa kelihatan: Kembali, A−, A+. */
 @Composable
 fun Halaman(kembali: () -> Unit, saiz: Simpanan?, bawah: @Composable () -> Unit = {}, isi: @Composable () -> Unit) {
-    Column(Modifier.fillMaxSize().background(Color.White).safeDrawingPadding()) {
+    Column(Modifier.fillMaxSize().background(Warna.Latar).safeDrawingPadding()) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             val sempit = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.width.toDp() } < 300.dp * LocalDensity.current.fontScale.coerceAtLeast(1.1f)
@@ -77,7 +77,7 @@ fun Halaman(kembali: () -> Unit, saiz: Simpanan?, bawah: @Composable () -> Unit 
             Spacer(Modifier.weight(1f))
             if (saiz != null) ButangSaiz(saiz)
         }
-        HorizontalDivider(thickness = 2.dp, color = Warna.Pain)
+        HorizontalDivider(thickness = 2.dp, color = Warna.Garis)
         Box(Modifier.weight(1f)) { isi() }
         bawah()
     }
@@ -86,19 +86,20 @@ fun Halaman(kembali: () -> Unit, saiz: Simpanan?, bawah: @Composable () -> Unit 
 @Composable
 fun ButangSaiz(s: Simpanan) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Butang("A−", { s.ubahSaiz(-1) }, Modifier.widthIn(min = 64.dp).semantics { contentDescription = "Kecilkan tulisan" }, hidup = s.bolehKecil)
-        Butang("A+", { s.ubahSaiz(1) }, Modifier.widthIn(min = 64.dp).semantics { contentDescription = "Besarkan tulisan" }, hidup = s.bolehBesar)
+        Butang("A−", { s.ubahSaiz(-1) }, Modifier.widthIn(min = 64.dp).semantics { contentDescription = "Kecilkan tulisan" }, penuh = false, hidup = s.bolehKecil)
+        Butang("A+", { s.ubahSaiz(1) }, Modifier.widthIn(min = 64.dp).semantics { contentDescription = "Besarkan tulisan" }, penuh = false, hidup = s.bolehBesar)
     }
 }
 
 /** Teks Arab; bahagian dalam {…} ialah arahan atau riwayat, dipaparkan lebih kecil dan pudar. */
 @Composable
 fun TeksArab(teks: String, skala: Float, modifier: Modifier = Modifier) {
-    val rias = remember(teks) {
+    val pudar = Warna.Pudar
+    val rias = remember(teks, pudar) {
         buildAnnotatedString {
             teks.split('{').forEachIndexed { i, b ->
                 if (i == 0) append(b) else {
-                    withStyle(SpanStyle(color = Warna.Pudar, fontSize = 0.78.em)) { append(b.substringBefore('}')) }
+                    withStyle(SpanStyle(color = pudar, fontSize = 0.78.em)) { append(b.substringBefore('}')) }
                     append(b.substringAfter('}'))
                 }
             }
@@ -111,7 +112,7 @@ fun TeksArab(teks: String, skala: Float, modifier: Modifier = Modifier) {
 fun NotaRakaman(item: Item) {
     if (item.gunaLafazPetang && item.doa.adaAudio)
         Text("Rakaman doa ini menyebut lafaz pagi. Untuk petang, ikut tulisan di atas.",
-            Modifier.fillMaxWidth().background(Warna.PainLembut, RoundedCornerShape(6.dp)).padding(12.dp), style = Tulisan.Isi)
+            Modifier.fillMaxWidth().background(Warna.Lembut, RoundedCornerShape(6.dp)).padding(12.dp), style = Tulisan.Isi)
 }
 
 /** Dua butang sebelah-menyebelah; pada skrin sempit atau tulisan besar, bertindan supaya perkataan tidak terputus. */
@@ -126,9 +127,9 @@ fun DuaButang(isi: @Composable (Modifier) -> Unit) = BoxWithConstraints(Modifier
 @Composable
 fun BarAudio(p: Pemain, s: Simpanan) {
     if (p.ralat) Text("Rakaman tidak dapat dimainkan. Cuba tekan Dengar sekali lagi.",
-        Modifier.fillMaxWidth().background(Warna.Senja).padding(16.dp), style = Tulisan.Isi, color = Color.White)
+        Modifier.fillMaxWidth().background(Warna.Lembut).padding(16.dp), style = Tulisan.Isi, color = Warna.Dakwat)
     if (p.idSemasa == null) return
-    Box(Modifier.fillMaxWidth().background(Warna.PainLembut).padding(12.dp)) {
+    Box(Modifier.fillMaxWidth().background(Warna.Lembut).padding(12.dp)) {
         DuaButang { m ->
             Butang("Berhenti", p::henti, m, ikon = Icons.Filled.Close)
             ButangKelajuan(p, s, m)

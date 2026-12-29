@@ -25,6 +25,12 @@ class Simpanan(private val prefs: SharedPreferences, private val hariIni: () -> 
         prefs.edit { putInt("saiz", tahapSaiz) }
     }
 
+    // ---- Mod cerah atau gelap
+    var mod by mutableStateOf(ModPaparan.entries.find { it.name == prefs.getString("mod", null) } ?: ModPaparan.TELEFON)
+        private set
+
+    fun tetapkanMod(m: ModPaparan) { mod = m; prefs.edit { putString("mod", m.name) } }
+
     // ---- Kegemaran dan hafazan
     var kegemaran by mutableStateOf(bacaSet("kegemaran")); private set
     var hafal by mutableStateOf(bacaSet("hafal")); private set
@@ -116,6 +122,8 @@ class Simpanan(private val prefs: SharedPreferences, private val hariIni: () -> 
         private const val KIRAAN = "kiraan/"
     }
 }
+
+enum class ModPaparan(val tajuk: String) { CERAH("Cerah"), GELAP("Gelap"), TELEFON("Ikut tetapan telefon") }
 
 /** Tetapan satu peringatan; [minit] dikira dari tengah malam. */
 data class Tetap(val hidup: Boolean, val minit: Int)

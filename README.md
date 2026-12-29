@@ -6,6 +6,7 @@ Aplikasi Android dalam Bahasa Malaysia untuk membaca, mendengar dan menghafal do
 - Zikir Pagi, Zikir Petang, Sebelum Tidur, Semua Doa (dengan carian), Doa Kegemaran, Sambung Bacaan
 - Butang A− dan A+ sentiasa kelihatan semasa membaca
 - Pembilang zikir, Latih Hafazan dan peringatan harian
+- Mod cerah dan mod gelap
 - Tanpa internet, iklan atau akaun
 
 ## Bina

@@ -46,7 +46,7 @@ fun Senarai(k: Kandungan, hafazan: Simpanan?, buka: (String) -> Unit, kembali: (
         LazyColumn(Modifier.fillMaxSize().testTag("senarai"), contentPadding = PaddingValues(bottom = 24.dp)) {
             item {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text(if (hafazan == null) "Semua Doa" else "Latih Hafazan", Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+                    Text(if (hafazan == null) "Semua Doa" else "Latih Hafazan", Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)
                     if (hafazan != null) Text("Pilih bacaan yang hendak dihafal.", style = Tulisan.Isi)
                     OutlinedTextField(soalan, { soalan = it }, Modifier.fillMaxWidth(), textStyle = Tulisan.Isi, singleLine = true,
                         label = { Text("Cari doa, contoh: makan", style = Tulisan.Isi) },
@@ -79,5 +79,5 @@ private fun Baris(nombor: Int?, tajuk: String, nota: String?, tekan: () -> Unit)
             if (nota != null) Text(nota, style = Tulisan.Isi, color = Warna.Pudar)
         }
     }
-    HorizontalDivider(color = Warna.Pain.copy(alpha = .35f))
+    HorizontalDivider(color = Warna.Garis)
 }

@@ -3,16 +3,22 @@ package my.perisaimuslim
 import android.app.AlarmManager
 import android.content.Context
 import android.content.Intent
+import android.os.Looper
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.core.view.WindowCompat
 import androidx.test.core.app.ApplicationProvider
 import java.io.File
 import java.util.Calendar
 import java.util.GregorianCalendar
+import my.perisaimuslim.ui.Palet
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
@@ -94,6 +100,25 @@ class LogikTest {
         s.lupaTempat("pagi"); assertNull(simpanan().tempat)
     }
 
+    @Test fun `mod paparan mengikut telefon pada asalnya dan pilihan diingati`() {
+        assertEquals(ModPaparan.TELEFON, simpanan().mod)
+        simpanan().tetapkanMod(ModPaparan.GELAP)
+        assertEquals(ModPaparan.GELAP, simpanan().mod)
+    }
+
+    @Test fun `kontras tulisan sekurang-kurangnya 7 dalam mod cerah dan gelap`() {
+        for (p in listOf(Palet.Cerah, Palet.Gelap)) mapOf(
+            "isi" to (p.Dakwat to p.Latar), "pudar" to (p.Pudar to p.Latar), "ralat" to (p.Ralat to p.Latar),
+            "tajuk" to (p.Utama to p.Latar), "butang" to (p.AtasUtama to p.Utama), "panel" to (p.Dakwat to p.Lembut),
+            "jalur" to (Color.White to p.Jalur), "aktif" to (p.AtasAktif to p.Aktif),
+            "pagi" to (p.AtasFajar to p.Fajar), "petang" to (p.AtasSenja to p.Senja), "tidur" to (Color.White to p.Malam),
+        ).forEach { (nama, w) ->
+            val (a, b) = listOf(w.first.luminance(), w.second.luminance()).sortedDescending()
+            val k = (a + .05f) / (b + .05f)
+            assertTrue("$nama, gelap=${p.gelap}: $k", k >= 7f)
+        }
+    }
+
     // ---- Peringatan
     @Test fun `masa peringatan seterusnya`() {
         val kini = GregorianCalendar(2026, Calendar.DECEMBER, 31, 6, 30, 0)
@@ -115,5 +140,21 @@ class LogikTest {
         PenerimaPeringatan().onReceive(konteks, Intent(Intent.ACTION_BOOT_COMPLETED))
         assertEquals(1, am.scheduledAlarms.size)
         assertEquals("mesti tepat pada masanya", 0L, am.scheduledAlarms.single().windowLengthMs)
+    }
+
+    // ---- Aplikasi sebenar
+    @Test fun `aplikasi dibuka dalam mod gelap dan memberitahu telefon`() {
+        buatSimpanan(konteks).tetapkanMod(ModPaparan.GELAP)
+        Robolectric.buildActivity(MainActivity::class.java).use { a ->
+            a.setup(); shadowOf(Looper.getMainLooper()).idle()
+            val w = a.get().window
+            assertFalse(WindowCompat.getInsetsController(w, w.decorView).isAppearanceLightStatusBars)
+        }
+        buatSimpanan(konteks).tetapkanMod(ModPaparan.CERAH)
+        Robolectric.buildActivity(MainActivity::class.java).use { a ->
+            a.setup(); shadowOf(Looper.getMainLooper()).idle()
+            val w = a.get().window
+            assertTrue(WindowCompat.getInsetsController(w, w.decorView).isAppearanceLightStatusBars)
+        }
     }
 }

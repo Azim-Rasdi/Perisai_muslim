@@ -118,6 +118,24 @@ class SkrinTest {
         assertEquals(setOf(100), s.hafal)
     }
 
+    @Test fun `tukar mod gelap dan cerah`() {
+        mula(); tekan("Tukar ke mod gelap"); gambar("gelap-utama")
+        assertEquals(ModPaparan.GELAP, s.mod)
+        tekan("Sebelum Tidur"); gambar("gelap-tidur")
+        r.onNodeWithTag("bacaan").performScrollToNode(androidx.compose.ui.test.hasTestTag("kira-99")); gambar("gelap-kira")
+        r.onNodeWithText("Kembali").performClick(); tekan("Semua Doa"); gambar("gelap-semua")
+        r.onNodeWithText("Kembali").performClick(); tekan("Tetapan")
+        tekan("Ikut tetapan telefon"); assertEquals(ModPaparan.TELEFON, s.mod)
+        tekan("Gelap"); gambar("gelap-tetapan")
+        r.onNodeWithText("Kembali").performClick(); tekan("Tukar ke mod cerah")
+        assertEquals(ModPaparan.CERAH, s.mod)
+    }
+
+    @Test @Config(qualifiers = "w360dp-h740dp-night-xhdpi")
+    fun `ikut telefon yang dalam mod gelap`() {
+        mula(); r.onNodeWithText("Tukar ke mod cerah").assertExists()
+    }
+
     @Test fun `tetapan peringatan`() {
         mula(); tekan("Tetapan"); gambar("tetapan")
         tekan("Zikir Pagi: mati")

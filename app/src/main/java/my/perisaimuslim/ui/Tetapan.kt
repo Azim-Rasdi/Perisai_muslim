@@ -31,6 +31,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import my.perisaimuslim.ModPaparan
 import my.perisaimuslim.Peringatan
 import my.perisaimuslim.Simpanan
 import my.perisaimuslim.Tetap
@@ -56,16 +57,20 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
             Text("Tekan A− atau A+ di atas. Beginilah rupa tulisan semasa membaca:", style = Tulisan.Isi)
             TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
             Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
-            HorizontalDivider(color = Warna.Pain)
+            HorizontalDivider(color = Warna.Garis)
+
+            Tajuk("Mod paparan")
+            for (m in ModPaparan.entries) Pilihan(m.tajuk, s.mod == m) { s.tetapkanMod(m) }
+            HorizontalDivider(color = Warna.Garis)
 
             Tajuk("Kelajuan rakaman")
             Pilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
             Pilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
-            HorizontalDivider(color = Warna.Pain)
+            HorizontalDivider(color = Warna.Garis)
 
             Tajuk("Peringatan harian")
             if (!boleh && s.peringatan.values.any { it.hidup }) {
-                Text("Telefon ini belum membenarkan peringatan. Tekan butang di bawah, kemudian hidupkan pemberitahuan untuk Perisai Muslim.", style = Tulisan.Isi, color = Warna.Senja)
+                Text("Telefon ini belum membenarkan peringatan. Tekan butang di bawah, kemudian hidupkan pemberitahuan untuk Perisai Muslim.", style = Tulisan.Isi, color = Warna.Ralat)
                 Butang("Buka tetapan telefon", {
                     k.startActivity(if (Build.VERSION.SDK_INT >= 26)
                         Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, k.packageName)
@@ -82,7 +87,7 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
                     Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" })
                 }
             }
-            HorizontalDivider(color = Warna.Pain)
+            HorizontalDivider(color = Warna.Garis)
             Butang("Tentang aplikasi ini", tentang, Modifier.fillMaxWidth(), penuh = false)
         }
     }
@@ -93,7 +98,7 @@ private fun Pilihan(teks: String, dipilih: Boolean, tekan: () -> Unit) =
     Butang(if (dipilih) "✓  $teks" else teks, tekan, Modifier.fillMaxWidth(), penuh = dipilih)
 
 @Composable
-private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Pain)
+private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)
 
 @Composable
 fun Tentang(s: Simpanan, kembali: () -> Unit) = Halaman(kembali, s) {
