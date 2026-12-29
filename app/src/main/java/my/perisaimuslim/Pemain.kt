@@ -19,11 +19,13 @@ class Pemain(private val konteks: Context, private val perlahan: () -> Boolean) 
     private var giliran = ArrayDeque<Int>()
     private var mp: MediaPlayer? = null
     private val audio = konteks.getSystemService(Context.AUDIO_SERVICE) as AudioManager
-    private val fokus = AudioManager.OnAudioFocusChangeListener { if (it < 0) henti() }
+    // Berhenti untuk panggilan atau audio lain, tetapi bukan untuk bunyi mesej yang singkat.
+    private val fokus = AudioManager.OnAudioFocusChangeListener {
+        if (it == AudioManager.AUDIOFOCUS_LOSS || it == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) henti()
+    }
 
     fun main(id: List<Int>, berturutan: Boolean = false) {
         henti()
-        ralat = false
         @Suppress("DEPRECATION")
         val dapat = audio.requestAudioFocus(fokus, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
         if (dapat != AudioManager.AUDIOFOCUS_REQUEST_GRANTED) { ralat = true; return }
@@ -69,6 +71,7 @@ class Pemain(private val konteks: Context, private val perlahan: () -> Boolean) 
         lepas()
         idSemasa = null
         berturutan = false
+        ralat = false
         @Suppress("DEPRECATION")
         audio.abandonAudioFocus(fokus)
     }
