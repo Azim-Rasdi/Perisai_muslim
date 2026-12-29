@@ -52,8 +52,8 @@ class Kemaskini(
     }
 
     companion object {
-        /** Repositori awam yang menyimpan APK sahaja. */
-        const val REPO = "Azim-Rasdi/perisai-muslim-muat-turun"
+        /** Repositori ini. Mesti awam supaya telefon boleh menyemak tanpa akaun. */
+        const val REPO = "Azim-Rasdi/Perisai_muslim"
 
         fun lebihBaharu(a: String, b: String): Boolean {
             val (x, y) = listOf(a, b).map { v -> v.split('.').map { it.toInt() } }

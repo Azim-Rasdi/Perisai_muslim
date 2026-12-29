@@ -206,7 +206,7 @@ fun BarisPergi(teks: String, tekan: () -> Unit, ikon: ImageVector? = null, nota:
         Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, Modifier.size(32.dp), Warna.Pudar)
     }
 
-/** Baris hidup/mati. */
+/** Baris hidup/padam. */
 @Composable
 fun BarisSuis(teks: String, hidup: Boolean, ikon: ImageVector? = null, tukar: (Boolean) -> Unit) =
     IsiBaris(teks, Modifier.toggleable(hidup, role = Role.Switch, onValueChange = tukar), ikon, if (hidup) "Hidup" else "Padam") {
