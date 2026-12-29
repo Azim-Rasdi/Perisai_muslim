@@ -30,8 +30,10 @@ Setiap *push* menguji dan membina APK. Buka tab **Actions**, pilih binaan terkin
 
 Aplikasi menyemak keluaran (*release*) terkini di repositori ini (`REPO` dalam `Kemaskini.kt`). Repositori mesti awam supaya telefon boleh menyemak tanpa akaun.
 
-1. Naikkan `versionCode` dan `versionName` dalam `app/build.gradle.kts`, kemudian muat turun APK bertandatangan daripada **Actions**.
-2. Buat *release* baharu dengan tag `v` dan nombor versi, contohnya `v1.3`, dan lampirkan APK.
+1. Naikkan `versionCode` dan `versionName` dalam `app/build.gradle.kts` dan gabungkan ke `main`.
+2. Buat *release* baharu dengan tag `v` dan nombor versi, contohnya `v1.3`. GitHub membina, menandatangani dan melampirkan APK sendiri dalam beberapa minit.
+
+Jika APK tidak dilampirkan, buka **Actions** → **Bina APK** → **Run workflow** dan isi tag itu.
 
 Jangan sekali-kali lampirkan fail kunci atau letakkannya di dalam repositori.
 

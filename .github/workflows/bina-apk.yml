@@ -2,7 +2,14 @@ name: Bina APK
 
 on:
   push:
+    branches: ['**']
+  release:
+    types: [published]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag keluaran untuk dilampirkan APK, contohnya v1.2 (kosongkan untuk bina sahaja)'
+        required: false
 
 permissions:
   contents: read
@@ -11,11 +18,17 @@ jobs:
   bina:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      nama: ${{ steps.kunci.outputs.nama }}
+      versi: ${{ steps.apk.outputs.versi }}
+      fail: ${{ steps.apk.outputs.fail }}
     env:
       # Cap jari kunci keluaran. Kemas kini hanya boleh dipasang di atas versi lama jika kuncinya sama.
       CAP_JARI: 3e42324d0b7913128f15b8fb8d039c5ff9897f872067dfb6dc0b8e94bd342adc
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || github.ref }}
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -61,6 +74,7 @@ jobs:
           versi=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
           mv app/build/outputs/apk/release/app-release.apk "$NAMA-$versi.apk"
           echo "fail=$NAMA-$versi" >> "$GITHUB_OUTPUT"
+          echo "versi=$versi" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v6
         with:
@@ -68,3 +82,34 @@ jobs:
           path: ${{ steps.apk.outputs.fail }}.apk
           if-no-files-found: error
           retention-days: 90
+
+  # Lampirkan APK pada keluaran yang diterbitkan, supaya aplikasi boleh menawarkannya.
+  lampir:
+    needs: bina
+    if: github.event_name == 'release' || inputs.tag
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      NAMA: ${{ needs.bina.outputs.nama }}
+      VERSI: ${{ needs.bina.outputs.versi }}
+      FAIL: ${{ needs.bina.outputs.fail }}
+    steps:
+      - name: Semak sebelum melampirkan
+        run: |
+          if [ "$NAMA" != PerisaiMuslim ]; then
+            echo "::error::Rahsia KUNCI belum ditetapkan. APK ujian tidak dilampirkan."; exit 1
+          fi
+          if [ "$TAG" != "v$VERSI" ]; then
+            echo "::error::Tag $TAG tidak sepadan dengan versi aplikasi. Gunakan tag v$VERSI."; exit 1
+          fi
+      - uses: actions/download-artifact@v7
+        with:
+          name: ${{ needs.bina.outputs.fail }}
+      - name: Lampirkan APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release upload "$TAG" "$FAIL.apk" --clobber
