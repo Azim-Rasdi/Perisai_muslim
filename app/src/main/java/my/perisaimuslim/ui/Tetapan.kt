@@ -14,7 +14,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -55,18 +54,23 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Tajuk("Saiz tulisan")
             Text("Tekan A− atau A+ di atas. Beginilah rupa tulisan semasa membaca:", style = Tulisan.Isi)
-            TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
-            Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
-            HorizontalDivider(color = Warna.Garis)
+            Kad { Column(Modifier.padding(14.dp)) {
+                TeksArab("بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", s.skala)
+                Text("Dengan nama Allah", style = Tulisan.maksud(s.skala))
+            } }
 
             Tajuk("Mod paparan")
-            for (m in ModPaparan.entries) Pilihan(m.tajuk, s.mod == m) { s.tetapkanMod(m) }
-            HorizontalDivider(color = Warna.Garis)
+            Kad { ModPaparan.entries.forEachIndexed { i, m ->
+                if (i > 0) GarisBaris()
+                BarisPilihan(m.tajuk, s.mod == m) { s.tetapkanMod(m) }
+            } }
 
             Tajuk("Kelajuan rakaman")
-            Pilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
-            Pilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
-            HorizontalDivider(color = Warna.Garis)
+            Kad {
+                BarisPilihan("Biasa", !s.perlahan) { s.tetapkanPerlahan(false) }
+                GarisBaris()
+                BarisPilihan("Perlahan", s.perlahan) { s.tetapkanPerlahan(true) }
+            }
 
             Tajuk("Peringatan harian")
             if (!boleh && s.peringatan.values.any { it.hidup }) {
@@ -77,25 +81,21 @@ fun Tetapan(s: Simpanan, kembali: () -> Unit, tentang: () -> Unit) {
                     else Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:${k.packageName}")))
                 }, Modifier.fillMaxWidth())
             }
-            for (w in Waktu.entries) {
+            Kad { for (w in Waktu.entries) {
+                if (w != Waktu.entries.first()) GarisBaris()
                 val t = s.peringatan.getValue(w)
-                Pilihan(if (t.hidup) "${w.tajuk}: hidup" else "${w.tajuk}: mati", t.hidup) { ubah(w, t.copy(hidup = !t.hidup)) }
-                if (t.hidup) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BarisSuis(w.tajuk, t.hidup) { ubah(w, t.copy(hidup = it)) }
+                if (t.hidup) Row(Modifier.padding(start = 14.dp, end = 14.dp, bottom = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     val geser = { d: Int -> ubah(w, t.copy(minit = (t.minit + d + 1440) % 1440)) }
-                    Butang("−", { geser(-15) }, Modifier.semantics { contentDescription = "Awalkan 15 minit" })
+                    Butang("−", { geser(-15) }, Modifier.semantics { contentDescription = "Awalkan 15 minit" }, penuh = false)
                     Text(masaMelayu(t.minit), Modifier.weight(1f), style = Tulisan.Butang, textAlign = TextAlign.Center)
-                    Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" })
+                    Butang("+", { geser(15) }, Modifier.semantics { contentDescription = "Lewatkan 15 minit" }, penuh = false)
                 }
-            }
-            HorizontalDivider(color = Warna.Garis)
-            Butang("Tentang aplikasi ini", tentang, Modifier.fillMaxWidth(), penuh = false)
+            } }
+            Kad { BarisPergi("Tentang aplikasi ini", tentang) }
         }
     }
 }
-
-@Composable
-private fun Pilihan(teks: String, dipilih: Boolean, tekan: () -> Unit) =
-    Butang(if (dipilih) "✓  $teks" else teks, tekan, Modifier.fillMaxWidth(), penuh = dipilih)
 
 @Composable
 private fun Tajuk(teks: String) = Text(teks, Modifier.semantics { heading() }, style = Tulisan.Tajuk, color = Warna.Utama)

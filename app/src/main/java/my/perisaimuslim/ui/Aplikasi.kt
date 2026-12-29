@@ -3,7 +3,6 @@ package my.perisaimuslim.ui
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
@@ -21,6 +20,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
@@ -38,9 +38,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.PathOperation
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -91,20 +97,24 @@ private fun Utama(k: Kandungan, s: Simpanan, pergi: (String) -> Unit) {
         Text("Perisai Muslim", Modifier.padding(top = 20.dp, bottom = 24.dp), style = Tulisan.Tajuk.copy(fontSize = 34.sp, lineHeight = 42.sp))
         s.tempat?.let { t ->
             k.sesi(t.kunci, s.kegemaran)?.takeIf { t.indeks < it.item.size }?.let { sesi ->
-                Butang("Sambung Bacaan: ${sesi.tajuk}, doa ${t.indeks + 1}", { pergi("baca/${t.kunci}/${t.indeks}") },
-                    Modifier.fillMaxWidth(), Icons.Filled.PlayArrow, latar = Warna.Lembut, warnaTeks = Warna.Dakwat)
+                Kad { BarisPergi("Sambung bacaan", { pergi("baca/${t.kunci}/${t.indeks}") }, Icons.Filled.PlayArrow, "${sesi.tajuk}, doa ${t.indeks + 1}") }
             }
         }
-        ButangWaktu("Zikir Pagi", Warna.Fajar, Warna.AtasFajar, Langit.FAJAR) { pergi("baca/pagi/0") }
-        ButangWaktu("Zikir Petang", Warna.Senja, Warna.AtasSenja, Langit.SENJA) { pergi("baca/petang/0") }
-        ButangWaktu("Sebelum Tidur", Warna.Malam, Color.White, Langit.MALAM) { pergi("baca/tidur/0") }
-        ButangWaktu("Semua Doa", Warna.Utama, Warna.AtasUtama, null) { pergi("semua") }
-        Butang("Doa Kegemaran", { pergi("baca/kegemaran/0") }, Modifier.fillMaxWidth(), Icons.Filled.Favorite, penuh = false)
-        Butang("Latih Hafazan", { pergi("hafazan") }, Modifier.fillMaxWidth(), Icons.Filled.Refresh, penuh = false)
-        val gelap = Warna.gelap
-        Butang(if (gelap) "Tukar ke mod cerah" else "Tukar ke mod gelap",
-            { s.tetapkanMod(if (gelap) ModPaparan.CERAH else ModPaparan.GELAP) }, Modifier.fillMaxWidth(), penuh = false)
-        Butang("Tetapan", { pergi("tetapan") }, Modifier.fillMaxWidth(), Icons.Filled.Settings, penuh = false)
+        KadWaktu("Zikir Pagi", Warna.Fajar, Warna.AtasFajar, Langit.FAJAR) { pergi("baca/pagi/0") }
+        KadWaktu("Zikir Petang", Warna.Senja, Warna.AtasSenja, Langit.SENJA) { pergi("baca/petang/0") }
+        KadWaktu("Sebelum Tidur", Warna.Malam, Color.White, Langit.MALAM) { pergi("baca/tidur/0") }
+        Kad(Modifier.padding(top = 8.dp)) {
+            BarisPergi("Semua Doa", { pergi("semua") }, Icons.AutoMirrored.Filled.List, "${k.bab.size} bab")
+            GarisBaris()
+            BarisPergi("Doa Kegemaran", { pergi("baca/kegemaran/0") }, Icons.Filled.Favorite)
+            GarisBaris()
+            BarisPergi("Latih Hafazan", { pergi("hafazan") }, Icons.Filled.Refresh)
+        }
+        Kad(Modifier.padding(top = 8.dp)) {
+            BarisSuis("Mod gelap", Warna.gelap, BULAN) { s.tetapkanMod(if (it) ModPaparan.GELAP else ModPaparan.CERAH) }
+            GarisBaris()
+            BarisPergi("Tetapan", { pergi("tetapan") }, Icons.Filled.Settings)
+        }
     }
 }
 
@@ -130,29 +140,37 @@ private fun Modifier.jalinanWarna(w: Palet) = drawBehind {
 
 private enum class Langit { FAJAR, SENJA, MALAM }
 
-/** Butang besar berwarna langit pada waktunya, supaya dikenali sebelum dibaca. */
+/** Kad besar berlukis langit pada waktunya, supaya dikenali sebelum dibaca. Lukisan hanya di kanan; tulisan kekal di atas warna rata. */
 @Composable
-private fun ButangWaktu(teks: String, latar: Color, warnaTeks: Color, langit: Langit?, tekan: () -> Unit) {
-    val bentuk = RoundedCornerShape(12.dp)
+private fun KadWaktu(teks: String, latar: Color, warnaTeks: Color, langit: Langit, tekan: () -> Unit) {
     val gelap = Warna.gelap
-    Box(Modifier.fillMaxWidth().clip(bentuk).background(latar).then(if (gelap) Modifier.border(1.dp, Warna.Garis, bentuk) else Modifier).clickable(role = Role.Button, onClick = tekan)) {
-        if (langit != null) Canvas(Modifier.matchParentSize()) {
-            val r = 40.dp.toPx()
-            val x = size.width - 62.dp.toPx()
+    Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(latar).clickable(role = Role.Button, onClick = tekan)) {
+        Canvas(Modifier.matchParentSize()) {
+            val c = Offset(size.width - 58.dp.toPx(), size.height)
+            val r = 34.dp.toPx()
+            val sinar = when (langit) {
+                Langit.FAJAR -> Color(0xFFFFB07C)
+                Langit.SENJA -> Color(0xFFEA2261)
+                Langit.MALAM -> Color(0xFF665EFD)
+            }
+            val pusat = if (langit == Langit.MALAM) Offset(c.x, size.height / 2) else c
+            val jejari = 118.dp.toPx()
+            drawCircle(Brush.radialGradient(listOf(sinar.copy(alpha = if (gelap) .75f else .9f), sinar.copy(alpha = 0f)), pusat, jejari), jejari, pusat)
             when (langit) {
-                Langit.FAJAR -> drawCircle(if (gelap) Color(0xFFFFD9A0) else Color(0xFFFFB46B), r, Offset(x, size.height))
-                Langit.SENJA -> drawCircle(Color(0xFFEA2261), r, Offset(x, size.height + 14.dp.toPx()))
+                Langit.FAJAR -> drawCircle(Color(0xFFFFF6E3), r, Offset(c.x, size.height - 8.dp.toPx()))
+                Langit.SENJA -> drawCircle(Color(0xFFFFD9A0), r, Offset(c.x, size.height + 6.dp.toPx()))
                 Langit.MALAM -> {
-                    val c = Offset(x, size.height / 2)
-                    drawCircle(Color(0xFFF3E3B0), r * .62f, c)
-                    drawCircle(latar, r * .52f, c + Offset(r * .26f, -r * .1f))
+                    val bulan = Path().apply { addOval(Rect(pusat, r * .8f)) }
+                    val potong = Path().apply { addOval(Rect(pusat + Offset(r * .38f, -r * .2f), r * .7f)) }
+                    drawPath(Path.combine(PathOperation.Difference, bulan, potong), Color(0xFFF5E9D4))
+                    for ((x, y, b) in listOf(Triple(-46, -24, 2f), Triple(-34, 22, 1.5f), Triple(36, -30, 1.5f), Triple(40, 16, 2f)))
+                        drawCircle(Color(0xFFF5E9D4), b.dp.toPx(), pusat + Offset(x.dp.toPx(), y.dp.toPx()))
                 }
             }
         }
-        Row(Modifier.fillMaxWidth().heightIn(min = 92.dp).padding(horizontal = 20.dp, vertical = 16.dp),
-            verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().heightIn(min = 104.dp).padding(horizontal = 20.dp, vertical = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(teks, Modifier.weight(1f), style = Tulisan.Tajuk, color = warnaTeks)
-            if (langit != null) Box(Modifier.width(92.dp))
+            Box(Modifier.width(92.dp))
         }
     }
 }
@@ -163,3 +181,7 @@ fun ModPaparan.gelap() = when (this) {
     ModPaparan.GELAP -> true
     ModPaparan.TELEFON -> isSystemInDarkTheme()
 }
+
+private val BULAN = ImageVector.Builder("Bulan", 24.dp, 24.dp, 24f, 24f).addPath(
+    PathParser().parsePathString("M12,3a9,9 0,1 0,9 9c0,-0.46 -0.04,-0.92 -0.1,-1.36a5.39,5.39 0,0 1,-4.4 2.26a5.4,5.4 0,0 1,-3.14 -9.8c-0.44,-0.06 -0.9,-0.1 -1.36,-0.1z").toNodes(),
+    fill = SolidColor(Color.Black)).build()

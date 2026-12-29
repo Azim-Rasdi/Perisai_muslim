@@ -8,6 +8,7 @@ import androidx.compose.ui.platform.ViewRootForTest
 import androidx.compose.ui.test.assertHeightIsAtLeast
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -85,7 +86,8 @@ class SkrinTest {
     @Test fun `sambung bacaan membuka tempat terakhir`() {
         s.ingatTempat(Tempat("petang", 4)); mula()
         gambar("utama-sambung")
-        tekan("Sambung Bacaan: Zikir Petang, doa 5")
+        r.onNodeWithText("Zikir Petang, doa 5").assertIsDisplayed()
+        tekan("Sambung bacaan")
         r.onNodeWithText("Doa 5 daripada 21").assertIsDisplayed(); gambar("petang-5")
     }
 
@@ -119,7 +121,7 @@ class SkrinTest {
     }
 
     @Test fun `tukar mod gelap dan cerah`() {
-        mula(); tekan("Tukar ke mod gelap"); gambar("gelap-utama")
+        mula(); tekan("Mod gelap"); gambar("gelap-utama")
         assertEquals(ModPaparan.GELAP, s.mod)
         tekan("Sebelum Tidur"); gambar("gelap-tidur")
         r.onNodeWithTag("bacaan").performScrollToNode(androidx.compose.ui.test.hasTestTag("kira-99")); gambar("gelap-kira")
@@ -127,18 +129,18 @@ class SkrinTest {
         r.onNodeWithText("Kembali").performClick(); tekan("Tetapan")
         tekan("Ikut tetapan telefon"); assertEquals(ModPaparan.TELEFON, s.mod)
         tekan("Gelap"); gambar("gelap-tetapan")
-        r.onNodeWithText("Kembali").performClick(); tekan("Tukar ke mod cerah")
+        r.onNodeWithText("Kembali").performClick(); tekan("Mod gelap")
         assertEquals(ModPaparan.CERAH, s.mod)
     }
 
     @Test @Config(qualifiers = "w360dp-h740dp-night-xhdpi")
     fun `ikut telefon yang dalam mod gelap`() {
-        mula(); r.onNodeWithText("Tukar ke mod cerah").assertExists()
+        mula(); r.onNodeWithText("Mod gelap").assertIsOn()
     }
 
     @Test fun `tetapan peringatan`() {
         mula(); tekan("Tetapan"); gambar("tetapan")
-        tekan("Zikir Pagi: mati")
+        tekan("Zikir Pagi")
         r.onNodeWithContentDescription("Lewatkan 15 minit").performScrollTo().performClick()
         r.onNodeWithText("6:45 pagi").assertExists(); gambar("tetapan-peringatan")
         assertEquals(Tetap(true, 405), s.peringatan[Waktu.PAGI])
@@ -153,5 +155,6 @@ class SkrinTest {
         r.onNodeWithText("Kembali").assertIsDisplayed()
         repeat(9) { r.onNodeWithContentDescription("Besarkan tulisan").performClick() }
         tatal("Dengar"); gambar("besar-bacaan")
+        r.onNodeWithText("Kembali").performClick(); tekan("Tetapan"); tekan("Zikir Pagi"); gambar("besar-tetapan")
     }
 }

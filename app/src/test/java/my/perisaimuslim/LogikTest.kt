@@ -109,8 +109,9 @@ class LogikTest {
     @Test fun `kontras tulisan sekurang-kurangnya 7 dalam mod cerah dan gelap`() {
         for (p in listOf(Palet.Cerah, Palet.Gelap)) mapOf(
             "isi" to (p.Dakwat to p.Latar), "pudar" to (p.Pudar to p.Latar), "ralat" to (p.Ralat to p.Latar),
-            "tajuk" to (p.Utama to p.Latar), "butang" to (p.AtasUtama to p.Utama), "panel" to (p.Dakwat to p.Lembut),
-            "jalur" to (Color.White to p.Jalur), "aktif" to (p.AtasAktif to p.Aktif),
+            "tajuk" to (p.Utama to p.Latar), "butang" to (p.AtasUtama to p.Utama), "kad" to (p.Dakwat to p.Kad), "pudar pada kad" to (p.Pudar to p.Kad),
+            "panel" to (p.Dakwat to p.Lembut), "butang lembut" to (p.AtasLembut to p.Lembut),
+            "aktif" to (p.AtasAktif to p.Aktif),
             "pagi" to (p.AtasFajar to p.Fajar), "petang" to (p.AtasSenja to p.Senja), "tidur" to (Color.White to p.Malam),
         ).forEach { (nama, w) ->
             val (a, b) = listOf(w.first.luminance(), w.second.luminance()).sortedDescending()

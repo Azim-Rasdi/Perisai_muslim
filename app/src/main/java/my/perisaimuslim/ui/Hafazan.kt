@@ -63,7 +63,7 @@ fun Hafazan(sesi: Sesi, s: Simpanan, p: Pemain, kembali: () -> Unit) {
             }
             if (sembunyi) {
                 Text("Baca dari ingatan. Maksudnya di bawah boleh membantu.",
-                    Modifier.fillMaxWidth().background(Warna.Lembut, RoundedCornerShape(10.dp)).padding(horizontal = 16.dp, vertical = 48.dp),
+                    Modifier.fillMaxWidth().background(Warna.Lembut, RoundedCornerShape(16.dp)).padding(horizontal = 16.dp, vertical = 48.dp),
                     style = Tulisan.Butang, textAlign = TextAlign.Center)
                 Butang("Tunjukkan teks", { sembunyi = false }, Modifier.fillMaxWidth(), penuh = false)
             } else {

@@ -24,9 +24,9 @@ import my.perisaimuslim.R
 /** Warna mengikut tugas. Setiap pasangan teks/latar sekurang-kurangnya 7:1 (lihat LogikTest). */
 data class Palet(
     val gelap: Boolean,
-    val Latar: Color, val Dakwat: Color, val Pudar: Color, val Ralat: Color,
+    val Latar: Color, val Kad: Color, val Dakwat: Color, val Pudar: Color, val Ralat: Color,
     val Utama: Color, val AtasUtama: Color,
-    val Lembut: Color, val Garis: Color, val Jalur: Color,
+    val Lembut: Color, val AtasLembut: Color, val Garis: Color,
     val Fajar: Color, val AtasFajar: Color, val Senja: Color, val AtasSenja: Color, val Malam: Color,
 ) {
     /** Doa yang sedang dimainkan dan butang pembilang. */
@@ -40,15 +40,15 @@ data class Palet(
         private val Krim = Color(0xFFF5E9D4)
 
         val Cerah = Palet(
-            gelap = false, Latar = Color.White, Dakwat = Dalam, Pudar = Color(0xFF273951), Ralat = Color(0xFFA8123F),
+            gelap = false, Latar = Color(0xFFF6F9FC), Kad = Color.White, Dakwat = Dalam, Pudar = Color(0xFF273951), Ralat = Color(0xFFA8123F),
             Utama = Color(0xFF4434D4), AtasUtama = Color.White,
-            Lembut = Color(0xFFE8E8FD), Garis = Color(0xFFA8C3DE), Jalur = Nila,
+            Lembut = Color(0xFFE8E8FD), AtasLembut = Color(0xFF2E2B8C), Garis = Color(0xFFC3D3E4),
             Fajar = Krim, AtasFajar = Dalam, Senja = Color(0xFFFFBE98), AtasSenja = Dalam, Malam = Nila,
         )
         val Gelap = Palet(
-            gelap = true, Latar = Dalam, Dakwat = Color(0xFFF6F9FC), Pudar = Color(0xFFC9D5E3), Ralat = Color(0xFFFFB3C7),
+            gelap = true, Latar = Dalam, Kad = Color(0xFF14304B), Dakwat = Color(0xFFF6F9FC), Pudar = Color(0xFFC9D5E3), Ralat = Color(0xFFFFB3C7),
             Utama = NilaPucat, AtasUtama = Dalam,
-            Lembut = Nila, Garis = Color(0xFF64748D), Jalur = Nila,
+            Lembut = Color(0xFF2A2D6B), AtasLembut = Color(0xFFDCDCFF), Garis = Color(0xFF4A6079),
             Fajar = Color(0xFF5C4520), AtasFajar = Krim, Senja = Color(0xFF7A3420), AtasSenja = Color.White, Malam = Nila,
         )
     }
